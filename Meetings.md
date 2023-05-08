@@ -7,3 +7,6 @@
    - Screenshots (if any)
    - Links to the Pull requests / Issues
 - The contributor will be expected to capture the minutes of meetings for the next week's milestones.
+
+
+<div style="width:100%;height:0;padding-bottom:75%;position:relative;" align="center"><img src="https://github.com/Code4GovTech/C4GT/blob/main/assets/meeting.gif" width="250px" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></div>
