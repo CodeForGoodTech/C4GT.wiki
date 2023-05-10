@@ -31,11 +31,6 @@ _The application platform will showcase the following criteria for standardizati
             <td class="s14" dir="ltr">Clarity of thought and vision</td>
          </tr>
          <tr style="height: 20px">            
-            <td class="s16"></td>
-            <td class="s17"></td>
-            <td class="s18"></td>
-         </tr>
-         <tr style="height: 20px">            
             <td class="s12" dir="ltr" rowspan="4">2</td>
             <td class="s13" dir="ltr" rowspan="4">Proposed Solution &amp; Implementation plan</td>
             <td class="s14" dir="ltr">Solution Scope (covering the breadth of problem statement)</td>
@@ -50,11 +45,6 @@ _The application platform will showcase the following criteria for standardizati
             <td class="s14" dir="ltr">Risks, dependencies highlighted and accounted for</td>
          </tr>
          <tr style="height: 20px">            
-            <td class="s16"></td>
-            <td class="s17"></td>
-            <td class="s18"></td>
-         </tr>
-         <tr style="height: 20px">            
             <td class="s12" dir="ltr" rowspan="2">3</td>
             <td class="s13" dir="ltr" rowspan="2">Credentials</td>
             <td class="s14" dir="ltr">Dev. of any product, experience with open source </td>
@@ -63,22 +53,12 @@ _The application platform will showcase the following criteria for standardizati
             <td class="s14" dir="ltr">Knowledge of tech stacks/languages</td>
          </tr>
          <tr style="height: 20px">            
-            <td class="s18" dir="ltr"></td>
-            <td class="s21" dir="ltr"></td>
-            <td class="s18"></td>
-         </tr>
-         <tr style="height: 20px">            
             <td class="s12" dir="ltr" rowspan="2">4</td>
             <td class="s13" dir="ltr" rowspan="2">Proposed Solution</td>
             <td class="s14" dir="ltr">Quality of the proposed solution</td>
          </tr>
          <tr style="height: 20px">            
             <td class="s14" dir="ltr">Ability to deliver on proposed timelines</td>
-         </tr>
-         <tr style="height: 20px">            
-            <td class="s18" dir="ltr"></td>
-            <td class="s21"></td>
-            <td class="s18"></td>
          </tr>
          <tr style="height: 20px">           
             <td class="s12" dir="ltr" rowspan="3">5</td>
