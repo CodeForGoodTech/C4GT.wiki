@@ -31,7 +31,7 @@ Please note that at least one proposal submission is necessary for the applicati
 Use this section to share information about yourself, previous experience in open-source development or any other key projects you have undertaken. Please also share your motivation to apply to this project & C4GT.
 
 
-<center><u> **Proposal Format** </u></center>
+## Proposal Format
 
 
 
