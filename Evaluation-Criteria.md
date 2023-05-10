@@ -1,4 +1,4 @@
-**Proposal Evaluation**
+## Proposal Evaluation
 
 This document details the criteria that will be used by mentors to
 evaluate proposals.
@@ -100,7 +100,7 @@ _The application platform will showcase the following criteria for standardizati
    </table>
 </div>
 
-**Interview Criteria**
+## Interview Criteria
 
 Interviews will be held at the discretion of the mentor for the project.
 The following guidelines will apply for interview evaluation.
