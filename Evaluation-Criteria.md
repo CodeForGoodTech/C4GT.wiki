@@ -9,7 +9,7 @@ evaluate proposals.
 
 _The application platform will showcase the following criteria for standardization:_
 
- <div class="ritz grid-container" dir="ltr">
+ <div class="grid-container" dir="ltr">
    <table class="waffle no-grid" cellspacing="0" cellpadding="0">
       <tbody>
          <tr style="height: 20px">            
@@ -90,12 +90,7 @@ _The application platform will showcase the following criteria for standardizati
          </tr>
          <tr style="height: 20px">           
             <td class="s14" dir="ltr">Oral articulation</td>
-         </tr>
-         <tr style="height: 20px">            
-            <td class="s22"></td>
-            <td class="s22"></td>
-            <td class="s23" dir="ltr">Total</td>
-         </tr>
+         </tr>         
       </tbody>
    </table>
 </div>
