@@ -18,13 +18,13 @@ Please note that at least one proposal submission is necessary for the applicati
 - Share your name, email address & links to your GitHub Profile/Portfolio
 - Please share your skills/languages known here 
 
-<u>**Title -**</u> A good title should be concise, straightforward, and captivating to entice the reader to read your summary. Avoid including your name in the title.
+<u>**Title**</u> - A good title should be concise, straightforward, and captivating to entice the reader to read your summary. Avoid including your name in the title.
 
-<u>**Summary -**</u> Start the proposal with a short summary describing your approach towards the project briefly.
+<u>**Summary**</u> - Start the proposal with a short summary describing your approach towards the project briefly.
 
-<u>**Project Details\* -**</u> To plan your project effectively, create a clear work breakdown structure that includes milestones and deadlines. Label each deliverable as either required or optional. You may choose to start the project with a white paper or follow traditional software engineering methods. Don't forget to include time for investigation in your schedule. Deliverables should cover investigation, coding, and documentation.
+<u>**Project Details**</u> - To plan your project effectively, create a clear work breakdown structure that includes milestones and deadlines. Label each deliverable as either required or optional. You may choose to start the project with a white paper or follow traditional software engineering methods. Don't forget to include time for investigation in your schedule. Deliverables should cover investigation, coding, and documentation.
 
-<u>**Availability  -**</u> How many hours per week can you dedicate to this project?
+<u>**Availability**</u> - How many hours per week can you dedicate to this project?
 
 <u>**Personal Information & Motivation**</u>
 
