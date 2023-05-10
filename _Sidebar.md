@@ -1,7 +1,7 @@
 ### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
 ### Products
-- <a href="">Digital Green/a>
+- <a href="">Digital Green</a>
 - <a href=""></a>
 
 ### Mentors
