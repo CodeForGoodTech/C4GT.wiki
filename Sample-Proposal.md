@@ -1,4 +1,4 @@
-## Proposal Guidelines & Format**
+## Proposal Guidelines & Format
 
 The goal behind the proposal is to analyse how proficient your understanding is regarding the project, along with your past work experiences and understanding of open-source development. We also wish you to understand your motivation for taking up C4GT. 
 
