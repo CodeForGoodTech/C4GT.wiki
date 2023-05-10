@@ -9,7 +9,7 @@ C4GT has been conceptualized as a summer coding program to create a community th
 
 # Interested in Application? 
 
-* Applications will be open between 20 May 2022 - 10 June 2022. Check out the website: https://www.codeforgovtech.in/apply
+* Applications will be open on 15 May 2023. Check out the website: https://www.codeforgovtech.in/apply
 * If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
 
 # Why you should apply!
