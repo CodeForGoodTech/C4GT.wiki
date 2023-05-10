@@ -7,9 +7,8 @@ C4GT has been conceptualized as a summer coding program to create a community th
  - There will be a set of diverse and engaging GovTech problem statements every year for the participants to work on
  - Shortlisted participants will receive mentorship from leading practitioners in GovTech ecosystem
 
-# Project Ideas
-
-Following is the list of project ideas for C4GT 2022:
+# Products
+Following is the list of project ideas for C4GT 2023:
 
 <ul>
   <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
