@@ -7,6 +7,29 @@ C4GT has been conceptualized as a summer coding program to create a community th
  - There will be a set of diverse and engaging GovTech problem statements every year for the participants to work on
  - Shortlisted participants will receive mentorship from leading practitioners in GovTech ecosystem
 
+# Project Ideas
+
+Following is the list of project ideas for C4GT 2022:
+
+<ul>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a></li>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/UCI-Signal-Integration">UCI Signal Integration</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Centralised-Access-Control">Centralised Access Control</a></li>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Low-code-Admin-Console">Low-code Admin Console</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Workflow-Management">Workflow Management</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Machine-Learning-Platform">Machine Learning Platform</a></li>
+  <li><a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a></li>
+  <li><a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a></li>
+  <li><a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a></li>
+</ul>
+
+
 # Interested in Application? 
 
 * Applications will be open on 15 May 2023. Check out the website: https://www.codeforgovtech.in/apply
