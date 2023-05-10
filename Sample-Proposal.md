@@ -33,5 +33,5 @@ Use this section to share information about yourself, previous experience in ope
 
 ## Proposal Format
 
-![Screenshot from 2023-05-10 16-57-14](https://github.com/Code4GovTech/C4GT23/assets/56133783/523ff55e-47d2-4f1f-b820-2ea219a4c1ee)
-![Screenshot from 2023-05-10 16-57-23](https://github.com/Code4GovTech/C4GT23/assets/56133783/dbd6733b-33d1-4ac5-9f8c-1612e0e26a6e)
+![image](https://github.com/Code4GovTech/C4GT23/assets/65057795/3d9ca206-4bee-43e6-b017-5b1eb4c57fdc)
+![image](https://github.com/Code4GovTech/C4GT23/assets/65057795/24300e35-5167-4bd9-877b-8096ab3e56b0)
