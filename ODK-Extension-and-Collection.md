@@ -1,4 +1,4 @@
-A service delivery and governance platform that enables ease of access to services for citizens, ease of coordination for employees & vendors, ease of administration for administrators & ease of policy-making for policymakers & researchers.
+ODK Collect is an open-source Android app that replaces paper forms used in survey-based data gathering. It supports a wide range of question-and-answer types and is designed to work well without network connectivity.
 
 ## Project Ideas
 
