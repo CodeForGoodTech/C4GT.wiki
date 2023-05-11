@@ -12,7 +12,7 @@ Following is the list of project ideas for C4GT 2023:
 
 - <a href="">cQube</a>
 - <a href="">Farmstack</a>
-- <a href="">Sunbird ED</a>
+- <a href="">Sunbird Ed</a>
 - <a href="">Sunbird inQuiry</a>
 - <a href="">Sunbird RC</a>
 - <a href="">UCI</a>
