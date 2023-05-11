@@ -6,7 +6,7 @@
 - <a href="">Sunbird ED</a>
 - <a href="">Sunbird inQuiry</a>
 - <a href="">Sunbird RC</a>
-- <a href="">UCI</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/UCI-(Unified-Communication-Interface)">UCI</a>
 - <a href="">ODK</a>
 - <a href="">Workflow Manager</a>
 - <a href="">DevOps Pipeline</a>
