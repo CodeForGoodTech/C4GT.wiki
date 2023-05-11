@@ -2,7 +2,7 @@ A service delivery and governance platform that enables ease of access to servic
 
 ## Project Ideas
 
-- [JWT based authentication and authorization](https://github.com/egovernments/Digit-Core/issues/77)
+- [JWT-based authentication and authorization](https://github.com/egovernments/Digit-Core/issues/77)
 <dl>
   <dd>
     <dl>
@@ -15,6 +15,26 @@ A service delivery and governance platform that enables ease of access to servic
           <tr>
             <th>Issue Link</th>
             <td><a href="https://github.com/egovernments/Digit-Core/issues/77">egovernments/Digit-Core/issues/77</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Vehicle Tracking](https://github.com/egovernments/Digit-Core/issues/79)
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Flutter, React Native</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/egovernments/Digit-Core/issues/79">egovernments/Digit-Core/issues/79</a></td>
           </tr>
         </table>
       </dd>
