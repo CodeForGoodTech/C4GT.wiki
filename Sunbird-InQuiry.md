@@ -64,4 +64,3 @@ Sunbird inQuiry is a software building block that enables setting up of question
     </dl>
   </dd>
 </dl>
-
