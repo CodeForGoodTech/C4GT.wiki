@@ -6,6 +6,27 @@ UCI is being used to create 2 ways communication channels via chatbots between l
 
 ## Project Ideas
 - [Create dashboard for bot telemetry](https://github.com/samagra-comms/inbound/issues/42)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Java, React</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td>[samagra-comms/inbound/issues/42](https://github.com/samagra-comms/inbound/issues/42)</td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+
 - [POC GraalVM for UCI BE services](https://github.com/samagra-comms/uci-apis/issues/65)
 - [Configure UI of Chatbot from json configs](https://github.com/samagra-comms/uci-web-channel/issues/97)
 - [Add Audio support to web channel](https://github.com/AmakrushAI/app/issues/15)
