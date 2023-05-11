@@ -2,7 +2,7 @@
 
 ### Products
 - <a href="">cQube</a>
-- <a href="">Digit</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Digit">Digit</a>
 - <a href="">Farmstack</a>
 - <a href="">Sunbird ED</a>
 - <a href="">Sunbird inQuiry</a>
