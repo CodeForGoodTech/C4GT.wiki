@@ -8,7 +8,8 @@
 - <a href="">Sunbird RC</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/UCI-(Unified-Communication-Interface)">UCI</a>
 - <a href="">ODK</a>
-- <a href="">Workflow Manager</a>
+- <a href="">Workflow</a>
+- <a href="">Yaus</a>
 - <a href="">DevOps Pipeline</a>
 
 ### Mentors
