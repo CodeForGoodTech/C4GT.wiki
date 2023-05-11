@@ -28,7 +28,7 @@ Following is the list of project ideas for C4GT 2023:
 # Interested in Application? 
 
 * Applications will be open on 15 May 2023. Check out the website: https://www.codeforgovtech.in/apply
-* If you are interested in trying to make contributions, see out issues with the label [good first issue](https://github.com/Samagra-Development/Code-X). Maybe you could sort out the workflow and make a first pull request.
+* If you are interested in trying to make contributions, see out issues of different projects in the wiki. Maybe you could sort out the workflow and make a first pull request.
 
 # Why you should apply!
 
