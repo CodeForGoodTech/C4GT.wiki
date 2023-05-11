@@ -2,7 +2,7 @@ ODK Collect is an open-source Android app that replaces paper forms used in surv
 
 ## Project Ideas
 
-- JWT based authentication and authorization
+- [Publish extensions as a library on maven central](https://github.com/Samagra-Development/odk-collect-extension/issues/39)
 <dl>
   <dd>
     <dl>
@@ -14,7 +14,7 @@ ODK Collect is an open-source Android app that replaces paper forms used in surv
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Samagra-Development/odk-collect-extension/issues/39">Samagra-Development/odk-collect-extension/issues/39</a></td>
           </tr>
         </table>
       </dd>
@@ -22,7 +22,7 @@ ODK Collect is an open-source Android app that replaces paper forms used in surv
   </dd>
 </dl>
 
-- Jurisdiction based workflow
+- [Get form response as JSON](https://github.com/Samagra-Development/odk-collect-extension/issues/5)
 
 <dl>
   <dd>
@@ -31,58 +31,14 @@ ODK Collect is an open-source Android app that replaces paper forms used in surv
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td></td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Samagra-Development/odk-collect-extension/issues/5">Samagra-Development/odk-collect-extension/issues/5</a></td>
           </tr>
         </table>
       </dd>
     </dl>
   </dd>
 </dl>
-
-- Redesign and rewrite of MDMS
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Java, React</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-
-- Embedding QuML player
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Java, React</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
