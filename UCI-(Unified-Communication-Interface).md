@@ -3,3 +3,14 @@ UCI is created with a vision to make the conversation flow creation configurable
 UCI aims to democratize the use of different communication channels such as WhatsApp, Telegram, SMS, email and more across all governance use cases.
 
 UCI is being used to create 2 ways communication channels via chatbots between lakhs of teachers in Uttar Pradesh & the state. These chatbots are configured from an [admin panel](https://github.com/samagra-comms/uci-admin) and trigger notifications to the teachers. Teachers then click on the notifications on their Android phones and talk to the chatbot. This is making day to day communication realtime & very effective between teachers and the state.
+
+## Project Ideas
+- [Create dashboard for bot telemetry](https://github.com/samagra-comms/inbound/issues/42)
+- [POC GraalVM for UCI BE services](https://github.com/samagra-comms/uci-apis/issues/65)
+- [Configure UI of Chatbot from json configs](https://github.com/samagra-comms/uci-web-channel/issues/97)
+- [Add Audio support to web channel](https://github.com/AmakrushAI/app/issues/15)
+
+
+
+
+
