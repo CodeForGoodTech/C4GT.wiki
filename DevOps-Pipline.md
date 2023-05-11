@@ -1,8 +1,8 @@
-A service delivery and governance platform that enables ease of access to services for citizens, ease of coordination for employees & vendors, ease of administration for administrators & ease of policy-making for policymakers & researchers.
+Samagra DevOps was made with the aim to standardize and ease the process of deploying projects on our servers. Its design majorly focuses on being a modular and lightly coupled architecture that can be used both on public cloud providers and restricted environments of government services without not internet.
 
 ## Project Ideas
 
-- JWT based authentication and authorization
+- [DevOps Pipeline](https://github.com/Samagra-Development/samagra-devops/issues/6)
 <dl>
   <dd>
     <dl>
@@ -10,79 +10,14 @@ A service delivery and governance platform that enables ease of access to servic
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Python or JS, Jenkins, Docker, Ansible</td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Samagra-Development/samagra-devops/issues/6">Samagra-Development/samagra-devops/issues/6</a></td>
           </tr>
         </table>
       </dd>
     </dl>
   </dd>
 </dl>
-
-- Jurisdiction based workflow
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Java, React</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-- Redesign and rewrite of MDMS
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Java, React</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-
-- Embedding QuML player
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Java, React</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
