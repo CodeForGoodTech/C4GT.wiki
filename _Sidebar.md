@@ -5,7 +5,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Digit">Digit</a>
 - <a href="">Sunbird ED</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Inquiry">Sunbird inQuiry</a>
-- <a href="">Sunbird RC</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-RC">Sunbird RC</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/UCI-(Unified-Communication-Interface)">UCI</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/ODK-Extension-and-Collection">ODK</a>
 - <a href="">Workflow</a>
