@@ -1,0 +1,1 @@
+The Health Claim Exchange is a communication protocol that facilitates the exchange of health claim information between payers, providers, beneficiaries, and other relevant entities. It is designed to be interoperable, machine-readable, auditable, & verifiable, which helps ensure that the information being exchanged is accurate and trustworthy.
