@@ -32,7 +32,7 @@ Sunbird Obsrv comprises several pluggable tools & microservices that enable obse
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>[Elasticsearch](https://www.elastic.co/elastic-stack/), Kafka, Kubernetes, Docker, Helm</td>
+            <td>Elasticsearch, Kafka, Kubernetes, Docker, Helm</td>
           </tr>
           <tr>
             <th>Issue Link</th>
