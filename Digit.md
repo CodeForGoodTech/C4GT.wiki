@@ -2,7 +2,7 @@ A service delivery and governance platform that enables ease of access to servic
 
 ## Project Ideas
 
-- JWT based authentication and authorization
+- [JWT based authentication and authorization](https://github.com/egovernments/Digit-Core/issues/77)
 <dl>
   <dd>
     <dl>
@@ -10,11 +10,11 @@ A service delivery and governance platform that enables ease of access to servic
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Java, Spring Boot, Redis</td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/egovernments/Digit-Core/issues/77">egovernments/Digit-Core/issues/77</a></td>
           </tr>
         </table>
       </dd>
@@ -22,7 +22,7 @@ A service delivery and governance platform that enables ease of access to servic
   </dd>
 </dl>
 
-- Jurisdiction based workflow
+- [Jurisdiction based workflow](https://github.com/egovernments/Digit-Core/issues/71)
 
 <dl>
   <dd>
@@ -31,11 +31,11 @@ A service delivery and governance platform that enables ease of access to servic
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Java, Spring Boot, Redis</td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/egovernments/Digit-Core/issues/71">egovernments/Digit-Core/issues/71</a></td>
           </tr>
         </table>
       </dd>
@@ -43,7 +43,7 @@ A service delivery and governance platform that enables ease of access to servic
   </dd>
 </dl>
 
-- Redesign and rewrite of MDMS
+- [Redesign and rewrite of MDMS](https://github.com/egovernments/Digit-Core/issues/76)
 
 <dl>
   <dd>
@@ -52,11 +52,11 @@ A service delivery and governance platform that enables ease of access to servic
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td></td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/egovernments/Digit-Core/issues/76">egovernments/Digit-Core/issues/76</a></td>
           </tr>
         </table>
       </dd>
@@ -65,7 +65,7 @@ A service delivery and governance platform that enables ease of access to servic
 </dl>
 
 
-- Embedding QuML player
+- [Embedding QuML player](https://github.com/Sunbird-inQuiry/player/issues/34)
 
 <dl>
   <dd>
@@ -74,11 +74,11 @@ A service delivery and governance platform that enables ease of access to servic
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>React Native</td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Sunbird-inQuiry/player/issues/34">Sunbird-inQuiry/player/issues/34</a></td>
           </tr>
         </table>
       </dd>
