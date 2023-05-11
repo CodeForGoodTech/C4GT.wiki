@@ -9,7 +9,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/UCI-(Unified-Communication-Interface)">UCI</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/ODK-Extension-and-Collection">ODK</a>
 - <a href="">Workflow</a>
-- <a href="">Yaus</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/DevOps-Pipline">DevOps Pipeline</a>
 
 ### Mentors
