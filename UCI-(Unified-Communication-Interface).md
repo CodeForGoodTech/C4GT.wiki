@@ -57,7 +57,7 @@ UCI is being used to create 2 ways communication channels via chatbots between l
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Javascript, Typescript, React</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -78,7 +78,7 @@ UCI is being used to create 2 ways communication channels via chatbots between l
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Javascript, Typescript, React, Minio</td>
           </tr>
           <tr>
             <th>Issue Link</th>
