@@ -18,7 +18,7 @@ UCI is being used to create 2 ways communication channels via chatbots between l
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td>[samagra-comms/inbound/issues/42](https://github.com/samagra-comms/inbound/issues/42)</td>
+            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
           </tr>
         </table>
       </dd>
