@@ -9,6 +9,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Knowlg">Sunbird Knowlg</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Obsrv">Sunbird Obsrv</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Inquiry">Sunbird inQuiry</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-DevOps">Sunbird DevOps</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Unnati">Unnati</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Health-Claims-Exchange">Health Claims Exchange</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/UCI-(Unified-Communication-Interface)">UCI</a>
