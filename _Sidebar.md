@@ -8,7 +8,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Inquiry">Sunbird inQuiry</a>
 - <a href="">Sunbird RC</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/UCI-(Unified-Communication-Interface)">UCI</a>
-- <a href="">ODK</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/ODK-Extension-and-Collection">ODK</a>
 - <a href="">Workflow</a>
 - <a href="">Yaus</a>
 - <a href="">DevOps Pipeline</a>
