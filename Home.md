@@ -12,6 +12,7 @@ Following is the list of project ideas for C4GT 2023:
 
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cQube">cQube</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Digit">DIGIT</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/QuML">QuML</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/DSEP">Beck - DSEP</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Ed">Sunbird Ed</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Lern">Sunbird Lern</a>
