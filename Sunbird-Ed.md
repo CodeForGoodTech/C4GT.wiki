@@ -21,3 +21,45 @@ Sunbird is a scalable open-source learning solution for teachers and tutors. It 
     </dl>
   </dd>
 </dl>
+
+- [Implementing content detail page as widget](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8656)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Angular</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8656">Sunbird-Ed/SunbirdEd-portal/issues/8656</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8664)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Angular</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8664">Sunbird-Ed/SunbirdEd-portal/issues/8664</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
