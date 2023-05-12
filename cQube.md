@@ -2,3 +2,22 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
 
 ## Project Ideas
 - [File Validator for cQube](https://github.com/Sunbird-cQube/InputFileValidator/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Python, Familiarity with data validation techniques</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-cQube/InputFileValidator/issues/1">Sunbird-cQube/InputFileValidator/issues/1/a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
