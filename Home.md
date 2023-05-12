@@ -1,11 +1,9 @@
 
 # Code for GovTech (C4GT)
 
-C4GT has been conceptualized as a coding program to create a community that can build and contribute to global digital public goods.
- - An opportunity for engineering students and working professionsals in India to experience the GovTech space
- - Organized annually over 2 months (mid May-Aug)
- - There will be a set of diverse and engaging GovTech problem statements every year for the participants to work on
- - Shortlisted participants will receive mentorship from leading practitioners in GovTech ecosystem
+Code for GovTech (C4GT) has been introduced as India's first dedicated mentoring program, aimed at creating a community that can build and contribute to global Digital Public Goods (DPGs). Participants selected for the program will work on live open-source projects targeted at solving population-scale governance challenges. They will receive close mentoring from experienced practitioners from Indian GovTech organizations, and a stipend of 1 Lakh for the duration of the program. Additionally, participants have the opportunity to secure a PPI and PPO after the program ends.
+
+If you're interested in making an impact using open source contribution, this is a unique opportunity to do so!
 
 # Products
 Following is the list of project ideas for C4GT 2023:
