@@ -1,7 +1,7 @@
 TrustBot and POSHpal are WhatsApp (public) and product (private) based chatbots that enable survivors to access information about domestic violence and workplace sexual harassment, so they can make informed decisions and access legal support.
 
 ## Project Ideas
-- [TrustBot and POSHpal](https://github.com/nachiketa07/C4GT2023-project-setup/issues/1)
+- [TrustBot and POSHpal](https://github.com/nachiketa07/C4GT2023-project-setup/issues/2)
 
 <dl>
   <dd>
