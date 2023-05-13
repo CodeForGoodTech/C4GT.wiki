@@ -2,7 +2,7 @@ Trustin enable safe work place through fair and effective redressal of misconduc
 With best in class legal and tech frameworks, we're bridging the escalation-adjudication gap and empowering companies to implement a culture of safety, confidentiality, and compliance.We're also integrating unbiased support structures that enable all employees to educate, escalate, and advocate for themselves.
 
 ## Project Ideas
-- [Vernacular UI of TrustIn Enterprise](https://github.com/samagra-comms/inbound/issues/42)
+- [Vernacular UI of TrustIn Enterprise](https://github.com/nachiketa07/C4GT2023-project-setup/issues/1)
 
 <dl>
   <dd>
