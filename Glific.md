@@ -3,7 +3,7 @@ We want to solve the problem of NGOs’ program delivery through this chatbot, t
 
 It enables NGOs to launch their programs in a chabot format quickly, cost-effectively and at scale.
 
-## Project ideas
+## Project Ideas
 
 - [Authentication and chat screen for the mobile app](https://github.com/glific/mobile/issues/1)
 
