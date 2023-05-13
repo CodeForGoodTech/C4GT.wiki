@@ -14,7 +14,7 @@ Sunbird RC is an open-source framework for building electronic registries, enabl
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Sunbird-RC/community/issues/666">Sunbird-RC/community/issues/666</a></td>
           </tr>
         </table>
       </dd>
