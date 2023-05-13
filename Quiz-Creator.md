@@ -2,3 +2,21 @@ The Avanti Fellows Quiz Engine (backend and frontend) is an open source assessme
 
 ## Project Ideas
  - [Interface for Quiz Session](https://github.com/avantifellows/quiz-creator/issues/1)
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>VueJs or React</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/avantifellows/quiz-creator/issues/1">avantifellows/quiz-creator/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
