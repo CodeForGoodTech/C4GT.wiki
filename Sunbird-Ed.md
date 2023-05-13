@@ -64,7 +64,7 @@ Sunbird is a scalable open-source learning solution for teachers and tutors. It 
   </dd>
 </dl>
 
-- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8664)
+- [Search / Discovery widget for sunbird ED](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8690)
 
 <dl>
   <dd>
@@ -85,7 +85,7 @@ Sunbird is a scalable open-source learning solution for teachers and tutors. It 
   </dd>
 </dl>
 
-- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8691)
+- [Review enhancements](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8691)
 
 <dl>
   <dd>
@@ -106,7 +106,7 @@ Sunbird is a scalable open-source learning solution for teachers and tutors. It 
   </dd>
 </dl>
 
-- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8692)
+- [Bulk Content creation](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8692)
 
 <dl>
   <dd>
