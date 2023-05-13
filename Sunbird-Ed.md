@@ -115,7 +115,7 @@ Sunbird is a scalable open-source learning solution for teachers and tutors. It 
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Angular</td>
+            <td>Angular/React</td>
           </tr>
           <tr>
             <th>Issue Link</th>
