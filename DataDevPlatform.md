@@ -8,7 +8,7 @@
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td></td>
           </tr>
           <tr>
             <th>Issue Link</th>
