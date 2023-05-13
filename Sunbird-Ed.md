@@ -63,3 +63,67 @@ Sunbird is a scalable open-source learning solution for teachers and tutors. It 
     </dl>
   </dd>
 </dl>
+
+- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8664)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Angular</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8690">Sunbird-Ed/SunbirdEd-portal/issues/8690</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8691)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Angular</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8691">Sunbird-Ed/SunbirdEd-portal/issues/8691</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Support for Optional Material in Course](https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8692)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Angular</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-Ed/SunbirdEd-portal/issues/8692">Sunbird-Ed/SunbirdEd-portal/issues/8692</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
