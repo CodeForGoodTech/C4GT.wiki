@@ -22,3 +22,23 @@ Sunbird RC is an open-source framework for building electronic registries, enabl
   </dd>
 </dl>
 
+- [Starter Pack for Location Master](https://github.com/Sunbird-RC/community/issues/679)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Angular, typescript, Postman API</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-RC/community/issues/679">Sunbird-RC/community/issues/679</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
