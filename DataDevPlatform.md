@@ -22,3 +22,24 @@ The DDP is a data platform for the social sector. It enables an NGO to set up on
     </dl>
   </dd>
 </dl>
+
+- [Airbyte connector for Avni](https://github.com/DevDataPlatform/airbyte/issues/36)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Django, Next.js, Airbyte</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/DevDataPlatform/airbyte/issues/36">DevDataPlatform/airbyte/issues/36</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
