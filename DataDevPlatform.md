@@ -32,7 +32,7 @@ The DDP is a data platform for the social sector. It enables an NGO to set up on
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Django, Next.js, Airbyte</td>
+            <td>Java, Python</td>
           </tr>
           <tr>
             <th>Issue Link</th>
