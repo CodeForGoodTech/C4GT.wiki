@@ -7,3 +7,22 @@ Lab Information Management Systems (LIMS) are software used by labs to manage th
 # Project Ideas
 
 - [Help Map India Lab test names to the LOINC standard](https://github.com/kiranma72/loinc-india/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Java, JSP, Javascript, HMTL</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/kiranma72/loinc-india/issues/1">kiranma72/loinc-india/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
