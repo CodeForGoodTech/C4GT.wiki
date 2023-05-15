@@ -11,7 +11,7 @@ Text2SQL is an application that allows users to interact with their data using n
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Python, Containers, SQL, LLM, Graphs, React</td>
           </tr>
           <tr>
             <th>Issue Link</th>
