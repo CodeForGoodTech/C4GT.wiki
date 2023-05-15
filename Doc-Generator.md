@@ -10,7 +10,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>HTML, Python, Typescript, NestJS</td>
           </tr>
           <tr>
             <th>Issue Link</th>
