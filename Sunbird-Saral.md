@@ -2,7 +2,7 @@ Sunbird Saral attempts to create a connection between the information that exist
 
 ## Project Ideas
 
-- [Create dashboard for bot telemetry](https://github.com/Sunbird-Saral/Project-Saral/issues/377)
+- [Saral- Layout and ROI generation](https://github.com/Sunbird-Saral/Project-Saral/issues/377)
 
 <dl>
   <dd>
