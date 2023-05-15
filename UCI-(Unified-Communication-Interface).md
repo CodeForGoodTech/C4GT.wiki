@@ -89,3 +89,25 @@ UCI is being used to create 2 ways communication channels via chatbots between l
     </dl>
   </dd>
 </dl>
+
+- [Add Audio support to web channel](https://github.com/samagra-comms/uci-web-channel/issues/107)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Javascript, Typescript, React, Minio</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/samagra-comms/uci-web-channel/issues/107">samagra-comms/uci-web-channel/issues/107</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
