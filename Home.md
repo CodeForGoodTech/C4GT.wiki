@@ -40,6 +40,7 @@ Following is the list of project ideas for C4GT 2023:
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/TrustBot-and-POSHpal">TrustBot and POSHpal</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Lonic">Lonic</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Saral">Sunbird Saral</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 
 # Interested in Application? 
 
