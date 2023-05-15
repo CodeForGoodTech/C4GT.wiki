@@ -48,7 +48,7 @@ Following is the list of project ideas for C4GT 2023:
 * If you are interested in trying to make contributions, see out issues of different projects in the wiki. Maybe you could sort out the workflow and make a first pull request.
 
 # Steps to follow:
-* Registration - Register to become part of C4GT on the Unstop registration page: https://unstop.com/o/aizF75k?ref=jIPH2TtD
+* Registration - Register to become part of C4GT on the Unstop [registration page](https://unstop.com/o/aizF75k?ref=jIPH2TtD).
 * Join Discord Channel - Click [here](https://discord.com/invite/VPrXf7Jxpr) to join the Discord channel and interact with mentors of various projects of C4GT 2023 who will be guiding the contributors through the program.
 * Select the projects - Go through all the projects for C4GT 2023 here on Github.
 * Proposal submission - To be considered for the coding program you have to submit at least one proposal for a project of your choice. You can submit a maximum of 3 proposals for three different project preferences. This submission is to be done on the Unstop platform after registration.
