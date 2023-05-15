@@ -54,7 +54,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Python, NLP</td>
+            <td>Python, NLP, Knowledge of HuggingFace Transformers</td>
           </tr>
           <tr>
             <th>Issue Link</th>
