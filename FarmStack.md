@@ -2,3 +2,46 @@ FarmStack is an open source no code data exchange platform to streamline collabo
 
 Farmstack is suite of suite of tools that help explore datasets to enable participant to pinpoint ideal dataset with smart search.It also helps create data pipelines, thereby automating movement of data across different systems that can range from DBs (SQL, postgre) or file servers or APIs. It enhances the usability of data by intuitive data categorisation builder, standardisation and click based integration.
 
+## Project Ideas
+- [Dashboard Builder](https://github.com/digitalgreenorg/farmstack-c4gt/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Python, django, reactjs, HTML, CSS</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/digitalgreenorg/farmstack-c4gt/issues/1">digitalgreenorg/farmstack-c4gt/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+
+- [API Builder](https://github.com/samagra-comms/uci-apis/issues/65)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Java</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/samagra-comms/uci-apis/issues/65">samagra-comms/uci-apis/issues/65</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
