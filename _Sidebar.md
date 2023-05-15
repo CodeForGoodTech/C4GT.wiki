@@ -1,6 +1,7 @@
 ### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
 ### Products
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/BeckN">Beckn</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cQube">cQube</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cord-network">Cord Network</a>
