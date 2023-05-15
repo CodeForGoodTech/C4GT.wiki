@@ -11,7 +11,7 @@ DIKSHA (Digital Infrastructure for Knowledge Sharing) is a national platform for
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Scala and Angular</td>
+            <td>Java, Node, Angular</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -33,7 +33,7 @@ DIKSHA (Digital Infrastructure for Knowledge Sharing) is a national platform for
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Angular</td>
+            <td>NodeJS, Angular</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -55,7 +55,7 @@ DIKSHA (Digital Infrastructure for Knowledge Sharing) is a national platform for
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td></td>
+            <td>Javascript</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -76,7 +76,7 @@ DIKSHA (Digital Infrastructure for Knowledge Sharing) is a national platform for
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td></td>
+            <td>Understanding existing Sunbird ED Editors, Bhashini, NodeJS, Angular</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -97,7 +97,7 @@ DIKSHA (Digital Infrastructure for Knowledge Sharing) is a national platform for
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>DSEP Protocol, Angular, NodeJs</td>
+            <td>Understanding existing Sunbird ED App, DSEP Protocol, NodeJS, Angular</td>
           </tr>
           <tr>
             <th>Issue Link</th>
