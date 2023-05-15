@@ -10,7 +10,7 @@ Yaus is a batteries included URL Shortener that is designed for speed and scalab
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>React.js</td>
+            <td>Typescrcipt, Nx, ReactJS, NestJS, Hasura</td>
           </tr>
           <tr>
             <th>Issue Link</th>
