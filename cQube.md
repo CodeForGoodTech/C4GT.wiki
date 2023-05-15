@@ -42,6 +42,7 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
     </dl>
   </dd>
 </dl>
+
 - [cQubeChat](https://github.com/Sunbird-cQube/cQubeChat/issues/1)
 
 <dl>
@@ -55,7 +56,7 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/Sunbird-cQube/cQubeChat/issues/1</a></td>
+            <td><a href="https://github.com/Sunbird-cQube/cQubeChat/issues/1">Sunbird-cQube/cQubeChat/issues/1</a></td>
           </tr>
         </table>
       </dd>
