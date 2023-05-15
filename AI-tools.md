@@ -1,7 +1,7 @@
 AI Toolchain is a collection of tools for quickly building and deploying machine learning models for various use cases. Currently, the toolchain includes a text translation model, and more models may be added in the future. It abstracts the dirty details of how a model works similar to Huggingface and gives a clean API that you can orchestrate at a BFF level.
 
 ## Project Ideas
-- [Create dashboard for bot telemetry](https://github.com/samagra-comms/inbound/issues/42)
+- [Neural Coref](https://github.com/samagra-comms/inbound/issues/42)
 
 <dl>
   <dd>
@@ -23,7 +23,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
 </dl>
 
 
-- [POC GraalVM for UCI BE services](https://github.com/samagra-comms/uci-apis/issues/65)
+- [Dictionary Augmented Transformers](https://github.com/samagra-comms/uci-apis/issues/65)
 
 <dl>
   <dd>
