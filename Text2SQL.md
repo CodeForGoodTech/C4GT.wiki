@@ -2,7 +2,7 @@ Text2SQL is an application that allows users to interact with their data using n
 
 
 ## Project Ideas
-- [Create dashboard for bot telemetry](https://github.com/Samagra-Development/Text2SQL/issues/28)
+- [Performance, Cost Optimization, Benchmarking](https://github.com/Samagra-Development/Text2SQL/issues/28)
 
 <dl>
   <dd>
