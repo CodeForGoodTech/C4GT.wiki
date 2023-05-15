@@ -13,7 +13,7 @@ If you're interested in making an impact using open source contribution, this is
 # Products
 Following is the list of project ideas for C4GT 2023:
 
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/BeckN">Beckn - DSEP</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/BeckN">Beckn</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cQube">cQube</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cord-network">Cord Network</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/DataDevPlatform">DataDevPlatform</a>
