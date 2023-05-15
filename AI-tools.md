@@ -1,7 +1,7 @@
 AI Toolchain is a collection of tools for quickly building and deploying machine learning models for various use cases. Currently, the toolchain includes a text translation model, and more models may be added in the future. It abstracts the dirty details of how a model works similar to Huggingface and gives a clean API that you can orchestrate at a BFF level.
 
 ## Project Ideas
-- [Neural Coref](https://github.com/samagra-comms/inbound/issues/42)
+- [Neural Coref](https://github.com/Samagra-Development/ai-tools/issues/42)
 
 <dl>
   <dd>
@@ -14,7 +14,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/42">Samagra-Development/ai-tools/issues/42</a></td>
           </tr>
         </table>
       </dd>
@@ -23,7 +23,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
 </dl>
 
 
-- [Dictionary Augmented Transformers](https://github.com/samagra-comms/uci-apis/issues/65)
+- [Dictionary Augmented Transformers](https://github.com/Samagra-Development/ai-tools/issues/81)
 
 <dl>
   <dd>
@@ -36,7 +36,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/uci-apis/issues/65">samagra-comms/uci-apis/issues/65</a></td>
+            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/81">Samagra-Development/ai-tools/issues/81</a></td>
           </tr>
         </table>
       </dd>
@@ -45,7 +45,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
 </dl>
 
 
-- [Document Uploader](https://github.com/samagra-comms/uci-web-channel/issues/107)
+- [Document Uploader](https://github.com/Samagra-Development/ai-tools/issues/78)
 
 <dl>
   <dd>
@@ -58,7 +58,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/uci-web-channel/issues/107">samagra-comms/uci-web-channel/issues/107</a></td>
+            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/78">Samagra-Development/ai-tools/issues/78</a></td>
           </tr>
         </table>
       </dd>
@@ -66,7 +66,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
   </dd>
 </dl>
 
-- [Deployment Optimizations](https://github.com/samagra-comms/uci-web-channel/issues/104)
+- [Deployment Optimizations](https://github.com/Samagra-Development/ai-tools/issues/80)
 
 <dl>
   <dd>
@@ -79,7 +79,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/uci-web-channel/issues/104">samagra-comms/uci-web-channel/issues/104</a></td>
+            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/80">Samagra-Development/ai-tools/issues/80</a></td>
           </tr>
         </table>
       </dd>
