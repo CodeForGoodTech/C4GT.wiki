@@ -30,6 +30,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Lonic">Lonic</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Saral">Sunbird Saral</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Text2SQL">Text2SQL</a>
 
 ### Mentors
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
