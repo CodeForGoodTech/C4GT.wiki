@@ -42,3 +42,23 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
     </dl>
   </dd>
 </dl>
+ - [cQubeChat](https://github.com/Sunbird-cQube/cQubeChat/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Python, Streamlit</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-cQube/cQubeChat/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
