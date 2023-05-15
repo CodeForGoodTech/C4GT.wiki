@@ -10,7 +10,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Python, NLP</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -32,7 +32,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java</td>
+            <td>Python, NLP</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -54,7 +54,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td>Python, NLP</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -75,7 +75,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td>Python, NLP</td>
           </tr>
           <tr>
             <th>Issue Link</th>
