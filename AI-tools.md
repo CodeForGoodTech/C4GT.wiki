@@ -45,7 +45,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
 </dl>
 
 
-- [Theming & Configuration](https://github.com/samagra-comms/uci-web-channel/issues/107)
+- [Document Uploader](https://github.com/samagra-comms/uci-web-channel/issues/107)
 
 <dl>
   <dd>
@@ -66,7 +66,7 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
   </dd>
 </dl>
 
-- [Refactoring Components](https://github.com/samagra-comms/uci-web-channel/issues/104)
+- [Deployment Optimizations](https://github.com/samagra-comms/uci-web-channel/issues/104)
 
 <dl>
   <dd>
