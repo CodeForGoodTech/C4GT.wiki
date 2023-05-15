@@ -90,7 +90,7 @@ UCI is being used to create 2 ways communication channels via chatbots between l
   </dd>
 </dl>
 
-- [Add Audio support to web channel](https://github.com/samagra-comms/uci-web-channel/issues/107)
+- [Theming & Configuration](https://github.com/samagra-comms/uci-web-channel/issues/107)
 
 <dl>
   <dd>
