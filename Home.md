@@ -41,7 +41,7 @@ Following is the list of project ideas for C4GT 2023:
 
 # Interested in Application? 
 
-* Applications will be open on 15 May 2023. Check out the Unstop registration page: https://unstop.com/o/aizF75k?ref=jIPH2TtD
+* Applications will be open on 15 May 2023. Check out the Unstop [registration page](https://unstop.com/o/aizF75k?ref=jIPH2TtD)
 * If you are interested in trying to make contributions, see out issues of different projects in the wiki. Maybe you could sort out the workflow and make a first pull request.
 
 # Steps to follow:
