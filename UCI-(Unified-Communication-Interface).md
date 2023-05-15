@@ -111,3 +111,24 @@ UCI is being used to create 2 ways communication channels via chatbots between l
   </dd>
 </dl>
 
+- [Refactoring Components](https://github.com/samagra-comms/uci-web-channel/issues/104)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Javascript, Typescript, React, Minio</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/samagra-comms/uci-web-channel/issues/104">samagra-comms/uci-web-channel/issues/104</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
