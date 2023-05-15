@@ -2,4 +2,23 @@ Sunbird Saral attempts to create a connection between the information that exist
 
 ## Project Ideas
 
-https://github.com/Sunbird-Saral/Project-Saral/issues/377
+- [Create dashboard for bot telemetry](https://github.com/Sunbird-Saral/Project-Saral/issues/377)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Java, React</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-Saral/Project-Saral/issues/377">Sunbird-Saral/Project-Saral/issues/377</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
