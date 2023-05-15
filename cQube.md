@@ -42,7 +42,7 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
     </dl>
   </dd>
 </dl>
- - [cQubeChat](https://github.com/Sunbird-cQube/cQubeChat/issues/1)
+- [cQubeChat](https://github.com/Sunbird-cQube/cQubeChat/issues/1)
 
 <dl>
   <dd>
