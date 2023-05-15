@@ -2,7 +2,7 @@ Text2SQL is an application that allows users to interact with their data using n
 
 
 ## Project Ideas
-- [Create dashboard for bot telemetry](https://github.com/samagra-comms/inbound/issues/42)
+- [Create dashboard for bot telemetry](https://github.com/Samagra-Development/Text2SQL/issues/28)
 
 <dl>
   <dd>
@@ -15,7 +15,7 @@ Text2SQL is an application that allows users to interact with their data using n
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/inbound/issues/42">samagra-comms/inbound/issues/42</a></td>
+            <td><a href="https://github.com/Samagra-Development/Text2SQL/issues/28">Samagra-Development/Text2SQL/issues/28</a></td>
           </tr>
         </table>
       </dd>
@@ -23,24 +23,3 @@ Text2SQL is an application that allows users to interact with their data using n
   </dd>
 </dl>
 
-
-- [POC GraalVM for UCI BE services](https://github.com/samagra-comms/uci-apis/issues/65)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Java</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/uci-apis/issues/65">samagra-comms/uci-apis/issues/65</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
