@@ -10,7 +10,7 @@ iGOT Karmayogi platform is a comprehensive online platform to guide individual c
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Scala and Angular</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -32,7 +32,7 @@ iGOT Karmayogi platform is a comprehensive online platform to guide individual c
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java</td>
+            <td>Angular</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -54,7 +54,7 @@ iGOT Karmayogi platform is a comprehensive online platform to guide individual c
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td></td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -75,7 +75,7 @@ iGOT Karmayogi platform is a comprehensive online platform to guide individual c
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td></td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -96,7 +96,7 @@ iGOT Karmayogi platform is a comprehensive online platform to guide individual c
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td>DSEP Protocol, Angular, NodeJs</td>
           </tr>
           <tr>
             <th>Issue Link</th>
