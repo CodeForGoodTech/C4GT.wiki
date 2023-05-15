@@ -25,7 +25,7 @@ Farmstack is suite of suite of tools that help explore datasets to enable partic
 </dl>
 
 
-- [API Builder](https://github.com/samagra-comms/uci-apis/issues/65)
+- [API Builder](https://github.com/digitalgreenorg/farmstack-c4gt/issues/2)
 
 <dl>
   <dd>
@@ -34,11 +34,11 @@ Farmstack is suite of suite of tools that help explore datasets to enable partic
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java</td>
+            <td>Python, Django, Reactjs, RestAPI</td>
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/samagra-comms/uci-apis/issues/65">samagra-comms/uci-apis/issues/65</a></td>
+            <td><a href="https://github.com/digitalgreenorg/farmstack-c4gt/issues/2">digitalgreenorg/farmstack-c4gt/issues/2</a></td>
           </tr>
         </table>
       </dd>
