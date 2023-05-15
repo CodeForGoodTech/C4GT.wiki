@@ -14,7 +14,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/Samagra-Development/Text2SQL/issues/28">Samagra-Development/Text2SQL/issues/28</a></td>
+            <td><a href="[https://github.com/Samagra-Development/Text2SQL/issues/28">Samagra-Development/Text2SQL/issues/28](https://github.com/Samagra-Development/Doc-Generator/issues/121)</a></td>
           </tr>
         </table>
       </dd>
