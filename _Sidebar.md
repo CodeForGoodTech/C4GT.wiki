@@ -7,7 +7,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Care">CARE</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cord-network">Cord Network</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cQube">cQube</a>
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/DataDevPlatform">DataDevPlatform</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/DataDevPlatform">DevDataPlatform</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/DevOps-Pipline">DevOps Pipeline</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Digit">DIGIT</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/Diksha">Diksha</a>
