@@ -21,7 +21,7 @@
 </dl>
 
 
-- [Consent Management](https://github.com/samagra-comms/uci-apis/issues/65)
+- [Consent Management](https://github.com/atulai-sg/abdm-sdk/issues/2">atulai-sg/abdm-sdk/issues/2)
 
 <dl>
   <dd>
@@ -43,7 +43,7 @@
 </dl>
 
 
-- [Simplify Data Transfer Workflow](https://github.com/samagra-comms/uci-web-channel/issues/107)
+- [Simplify Data Transfer Workflow](https://github.com/atulai-sg/abdm-sdk/issues/3">atulai-sg/abdm-sdk/issues/3)
 
 <dl>
   <dd>
