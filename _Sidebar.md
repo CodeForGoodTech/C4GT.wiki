@@ -32,7 +32,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Template-Creation-Portal">Template Creation Portal</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Text2SQL">Text2SQL</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/TrustBot-and-POSHpal">TrustBot and POSHpal</a>
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/TrustIn">TrustIn</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/TrustIn">TrustIn Platform</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Unnati">Unnati</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/WarpSQL">WarpSQL</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
