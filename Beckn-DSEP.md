@@ -1,5 +1,4 @@
-It is a mobile application that enables one to take up micro-improvements in a planned manner where one can define and schedule tasks and work towards achieving them in a planned trackable way. This feature is used on Diksha for improving the productivity & leadership of the education leaders of the Country.
-
+The DSEP BAP for Mentoring project aims to develop a backend system(combination of micro-services) which when plugged into any existing application that aims to provide mentoring services to its users allows the main application users to access mentors and sessions beyond the current application from various BPP(provider) on the DSEP network.
 
 ## Project Ideas
 - [Scaling and Resilience Implementation](https://github.com/ELEVATE-Project/mentoring-bap-service/issues/2)
