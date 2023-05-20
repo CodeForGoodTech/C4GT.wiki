@@ -22,4 +22,45 @@ Doc generator is a plugin-based service that will help in generating reports, do
   </dd>
 </dl>
 
+- [To be updated tonight - 20 May 2023]()
 
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated3</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td></a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+
+- [To be updated tonight - 20 May 2023]()
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated3</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td></a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
