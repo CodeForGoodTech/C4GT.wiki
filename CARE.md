@@ -1,5 +1,9 @@
 CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient records in Govt. Hospitals and also to digitise the basic workflows specifically pertaining to pandemic management and critical care delivery. Currently CARE is deployed in remote parts of the country and serves the citizen there by enabling TeleICU service
 
+
+
+
+
 ## Project Ideas
 - [Cypress Tests for CARE](https://github.com/coronasafe/care_fe/issues/54911)
 
