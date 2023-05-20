@@ -25,48 +25,6 @@ India's Open Network Digital Commerce Platform is based on the beckn protocol. H
   </dd>
 </dl>
 
-- [Reference seller app for a retail seller](https://github.com/beckn/bpp-mobility)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>To be updated</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/beckn/bpp-mobility">beckn/bpp-mobility</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-- [Seller app for mobility similar to Uber or Ola for beckn](https://github.com/beckn/bpp-mobility)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>To be updated</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/beckn/bpp-mobility">beckn/bpp-mobility</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
 - [A unified beckn protocol-enabled API for all mobility services](https://github.com/beckn/mobility)
 
 <dl>
