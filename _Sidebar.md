@@ -5,7 +5,7 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Avni">Avni</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Bahmni">Bahmni</a>
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/BeckN-DSEP">Beckn-DSEP</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/BeckN">Beckn</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Care">CARE</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cord-network">Cord Network</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/cQube">cQube</a>
