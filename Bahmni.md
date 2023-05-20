@@ -23,7 +23,7 @@ Bahmni is an easy to use, complete, open source Hospital Information System (HIS
 </dl>
 
 
-- [Standalone Document Upload Module](https://bahmni.atlassian.net/browse/BAH-3006)
+- [Standalone Document Upload Module](https://github.com/Bahmni/openmrs-module-bahmniapps/issues/571)
 
 <dl>
   <dd>
@@ -36,7 +36,7 @@ Bahmni is an easy to use, complete, open source Hospital Information System (HIS
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://bahmni.atlassian.net/browse/BAH-3006">Bamni/browse/BAH-3006</a></td>
+            <td><a href="https://github.com/Bahmni/openmrs-module-bahmniapps/issues/571">Bahmni/openmrs-module-bahmniapps/issues/571</a></td>
           </tr>
         </table>
       </dd>
