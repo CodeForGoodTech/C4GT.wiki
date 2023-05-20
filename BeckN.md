@@ -66,3 +66,214 @@ India's Open Network Digital Commerce Platform is based on the beckn protocol. H
     </dl>
   </dd>
 </dl>
+
+- [Beckn ODR Interface](https://github.com/beckn/online-dispute-resolution/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/online-dispute-resolution/issues/1">beckn/online-dispute-resolution/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Decentralized Health Protocol](https://github.com/dhp-project/DHP-Specs/issues/99)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/dhp-project/DHP-Specs/issues/99">dhp-project/DHP-Specs/issues/99</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Synapse](https://github.com/beckn/synapse/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/synapse/issues/1">beckn/synapse/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Smart Policy Infrastructure](https://github.com/beckn/policy-admin-api/issues/19)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/policy-admin-api/issues/19">beckn/policy-admin-api/issues/19</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Reputation Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/reputation-infra/issues/1">beckn/reputation-infra/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Beckn QR](https://github.com/beckn/beckn-qr-code-generator/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/beckn-qr-code-generator/issues/1">beckn/beckn-qr-code-generator/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Beckn-in-a-box](https://github.com/beckn/beckn-in-a-box/issues/9)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/beckn-in-a-box/issues/9">beckn/beckn-in-a-box/issues/9</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Beckn Certification Suite](https://github.com/beckn/certification-suite/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/certification-suite/issues/1">beckn/certification-suite/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [BAP Boilerplate](https://github.com/beckn/BAP-Boilerplate-SDK/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/BAP-Boilerplate-SDK/issues/1">beckn/BAP-Boilerplate-SDK/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+
+- [Beckn BPP Boilerplate](https://github.com/beckn/BPP-Boilerplate-SDK/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>To be updated</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/beckn/BPP-Boilerplate-SDK/issues/1">beckn/BPP-Boilerplate-SDK/issues/1</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
