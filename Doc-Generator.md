@@ -31,7 +31,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated3</td>
+            <td>To be updated</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -53,7 +53,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated3</td>
+            <td>To be updated</td>
           </tr>
           <tr>
             <th>Issue Link</th>
