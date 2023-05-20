@@ -23,7 +23,6 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
 </dl>
 
 - [Serializers for list and detail views](https://github.com/coronasafe/care_fe/issues/5492)
-
 <dl>
   <dd>
     <dl>
@@ -44,7 +43,6 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
 </dl>
 
 - [Redesign Doctor Notes](https://github.com/coronasafe/care_fe/issues/5493)
-
 <dl>
   <dd>
     <dl>
@@ -65,7 +63,6 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
 </dl>
 
 - [Live Camera Feed Enhancement](https://github.com/coronasafe/care_fe/issues/5494)
-
 <dl>
   <dd>
     <dl>
@@ -86,7 +83,6 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
 </dl>
 
 - [Type safety to Teleicu Middleware](https://github.com/coronasafe/care_fe/issues/5495)
-
 <dl>
   <dd>
     <dl>
@@ -105,3 +101,4 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
     </dl>
   </dd>
 </dl>
+
