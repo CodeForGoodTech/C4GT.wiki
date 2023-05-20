@@ -19,8 +19,8 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Health-Claims-Exchange">Health Claims Exchange</a>
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/Karmayogi">Karmayogi</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/ODK-Extension-and-Collection">ODK</a>
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/QuML">QuML</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Quiz-Creator">Quiz Creator</a>
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/QuML">QuML</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Solve-Ninja-Chatbot">Solve Ninja Chatbot</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-DevOps">Sunbird DevOps</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sunbird-Ed">Sunbird Ed</a>
