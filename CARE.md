@@ -14,7 +14,7 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="[https://github.com/coronasafe/care_fe/issues/5491])</a></td>
+            <td><a href="https://github.com/coronasafe/care_fe/issues/5491">https://github.com/coronasafe/care_fe/issues/5491</a></td>
           </tr>
         </table>
       </dd>
@@ -35,7 +35,7 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="[https://github.com/coronasafe/care_fe/issues/5492])</a></td>
+            <td><a href="https://github.com/coronasafe/care_fe/issues/5492">https://github.com/coronasafe/care_fe/issues/5492</a></td>
           </tr>
         </table>
       </dd>
@@ -56,7 +56,7 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="[https://github.com/coronasafe/care_fe/issues/5493])</a></td>
+            <td><a href="https://github.com/coronasafe/care_fe/issues/5493">https://github.com/coronasafe/care_fe/issues/5493</a></td>
           </tr>
         </table>
       </dd>
@@ -77,7 +77,7 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="[https://github.com/coronasafe/care_fe/issues/5494])</a></td>
+            <td><a href="https://github.com/coronasafe/care_fe/issues/5494">https://github.com/coronasafe/care_fe/issues/5494</a></td>
           </tr>
         </table>
       </dd>
@@ -98,7 +98,7 @@ CARE is at the centre of the 10BedICU Project. It seeks to digitise the patient 
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="[https://github.com/coronasafe/care_fe/issues/5495])</a></td>
+            <td><a href="https://github.com/coronasafe/care_fe/issues/5495")</a></td>
           </tr>
         </table>
       </dd>
