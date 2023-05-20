@@ -14,7 +14,7 @@ Solve Ninja Mentor bot is powered by Whatsapp and Glific that enables citizens t
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="[https://github.com/project-sunbird/sunbird-devops/issues/3813">project-sunbird/sunbird-devops/issues/3813](https://github.com/reapbenefit/voice_to_text/issues/1)</a></td>
+            <td><a href="[https://github.com/reapbenefit/voice_to_text/issues/1">https://github.com/reapbenefit/voice_to_text/issues/1</a></td>
           </tr>
         </table>
       </dd>
