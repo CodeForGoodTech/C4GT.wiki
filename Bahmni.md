@@ -44,3 +44,46 @@ Bahmni is an easy to use, complete, open source Hospital Information System (HIS
   </dd>
 </dl>
 
+- [Book appointments via WhatzApp](https://github.com/Bahmni/openmrs-module-bahmniapps/issues/572)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>Whatzapp API/Programming, Java, MySQL, Docker</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Bahmni/openmrs-module-bahmniapps/issues/572">Bahmni/openmrs-module-bahmniapps/issues/572</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [Patient portal to access patient records](https://github.com/Bahmni/openmrs-module-bahmniapps/issues/573)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>ReactJS / Carbon, Java/Spring Boot,Docker</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Bahmni/openmrs-module-bahmniapps/issues/573">Bahmni/openmrs-module-bahmniapps/issues/573</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+
