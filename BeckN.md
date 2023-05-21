@@ -25,7 +25,7 @@ India's Open Network Digital Commerce Platform is based on the beckn protocol. H
   </dd>
 </dl>
 
-- [A unified beckn protocol-enabled API for all mobility services](https://github.com/beckn/mobility)
+- [A unified beckn protocol-enabled API for all mobility services](https://github.com/beckn/mobility/issues/55)
 
 <dl>
   <dd>
@@ -38,7 +38,7 @@ India's Open Network Digital Commerce Platform is based on the beckn protocol. H
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/beckn/mobility">beckn/mobility</a></td>
+            <td><a href="https://github.com/beckn/mobility/issues/55">beckn/mobility/issues/55</a></td>
           </tr>
         </table>
       </dd>
@@ -46,7 +46,7 @@ India's Open Network Digital Commerce Platform is based on the beckn protocol. H
   </dd>
 </dl>
 
-- [Beckn Energy Interface](https://github.com/beckn/energy)
+- [Beckn Energy Interface](https://github.com/beckn/energy/issues/1)
 
 <dl>
   <dd>
@@ -59,7 +59,7 @@ India's Open Network Digital Commerce Platform is based on the beckn protocol. H
           </tr>
           <tr>
             <th>Issue Link</th>
-            <td><a href="https://github.com/beckn/energy">beckn/energy</a></td>
+            <td><a href="https://github.com/beckn/energy/issues/1">beckn/energy/issues/1</a></td>
           </tr>
         </table>
       </dd>
