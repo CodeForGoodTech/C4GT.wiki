@@ -34,7 +34,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, TypeScript, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -55,7 +55,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, TypeScript, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -76,7 +76,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, TypeScript, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -97,7 +97,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, TypeScript, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -118,7 +118,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>AI Prompt engineering, Open API 3.0, JSON Schema, NodeJS, JavaScript, MongoDB, MySQLd</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -139,7 +139,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>React JS, NodeJS, Open API 3.0, JSON Schema, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -160,7 +160,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, Kotlin, JavaScript, Blockchain technology (preferably PolkaDot), gRPC</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -181,7 +181,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, ReactJS, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -202,7 +202,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, ReactJS, MongoDB, MySQL</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -223,7 +223,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, ReactJS, MongoDB, MySQL, Postman</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -244,7 +244,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, React Native, MongoDB</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -266,7 +266,7 @@ Since its inception in 2019 as a set of specifications, Beckn has been adopted a
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>Open API 3.0, JSON Schema, NodeJS, JavaScript, React Native, React JS, MongoDB, MySQL</td>
           </tr>
           <tr>
             <th>Issue Link</th>
