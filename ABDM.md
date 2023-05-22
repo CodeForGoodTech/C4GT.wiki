@@ -72,7 +72,7 @@
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -93,7 +93,7 @@
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Javascript, Typescript, React, Minio</td>
+            <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
             <th>Issue Link</th>
