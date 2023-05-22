@@ -50,7 +50,7 @@
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java</td>
+            <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
             <th>Issue Link</th>
