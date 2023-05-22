@@ -28,7 +28,7 @@
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>Java, React</td>
+            <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
             <th>Issue Link</th>
