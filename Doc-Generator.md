@@ -22,7 +22,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
   </dd>
 </dl>
 
-- [To be updated tonight - 20 May 2023](https://github.com/Samagra-Development/Doc-Generator/issues/122)
+- [Plugins](https://github.com/Samagra-Development/Doc-Generator/issues/122)
 
 <dl>
   <dd>
@@ -31,7 +31,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>HTML, Python, Typescript, NestJS</td>
           </tr>
           <tr>
             <th>Issue Link</th>
@@ -44,7 +44,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
 </dl>
 
 
-- [To be updated tonight - 20 May 2023](https://github.com/Samagra-Development/Doc-Generator/issues/123)
+- [User Interface for Doc Generator](https://github.com/Samagra-Development/Doc-Generator/issues/123)
 
 <dl>
   <dd>
@@ -53,7 +53,7 @@ Doc generator is a plugin-based service that will help in generating reports, do
         <table>          
           <tr>
             <th>Tech Stack</th>
-            <td>To be updated</td>
+            <td>HTML, Python, Typescript, NestJS</td>
           </tr>
           <tr>
             <th>Issue Link</th>
