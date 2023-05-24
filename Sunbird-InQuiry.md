@@ -64,3 +64,25 @@ Sunbird inQuiry is a software building block that enables setting up of question
     </dl>
   </dd>
 </dl>
+
+- [Embedding QuML player](https://github.com/Sunbird-inQuiry/player/issues/34)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <th>Tech Stack</th>
+            <td>React Native</td>
+          </tr>
+          <tr>
+            <th>Issue Link</th>
+            <td><a href="https://github.com/Sunbird-inQuiry/player/issues/34">Sunbird-inQuiry/player/issues/34</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
