@@ -85,24 +85,3 @@ A service delivery and governance platform that enables ease of access to servic
 </dl>
 
 
-- [Embedding QuML player](https://github.com/Sunbird-inQuiry/player/issues/34)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>React Native</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/Sunbird-inQuiry/player/issues/34">Sunbird-inQuiry/player/issues/34</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
