@@ -40,6 +40,9 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 
+### Timelines
+- <a href="https://github.com/Code4GovTech/C4GT23/wiki/timelines">Timelines</a>
+
 ### Easy Discoverability
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Tech-Stack-based-Projects-classification">Tech Stack based Projects classification</a>
 
