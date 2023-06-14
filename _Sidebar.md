@@ -1,6 +1,6 @@
 ### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
-## [C4GT Community Program](https://github.com/Code4GovTech/C4GT23/C4GT-Community-Program)
+## [C4GT Community Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
 
 #### Guidelines for organisations
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-apply-as-an-organisation">How to apply as an organisation</a>   
@@ -14,7 +14,6 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR">Guidelines for a quality PR</a>
 
 #### Point System
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-DPG-Products">Point system for DPG Products</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
 
 
