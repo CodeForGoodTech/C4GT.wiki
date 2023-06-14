@@ -6,6 +6,7 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-apply-as-an-organisation">How to apply as an organisation</a>   
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples">Types of projects & examples</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxanomy">Ticket Taxanomy</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxanomy">Guidelines for ticket creation</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Issue-Template">Ticket Issue Template</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework">DPG Readiness Framework</a>
 
