@@ -1,5 +1,4 @@
-## Guidelines for a Quality PR
-
+### Refer to these guidelines to ensure that you are contributing a quality PR 
 
 
 * ****Clear and Concise Title:****
