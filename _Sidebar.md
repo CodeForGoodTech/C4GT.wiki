@@ -12,6 +12,14 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Issue-Template">Ticket Issue Template</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework">DPG Readiness Framework</a>
 
+#### Guidelines for contributors
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-apply-as-a-contributor">How to apply as a contributor</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR">Guidelines for a quality PR</a>
+
+#### Point System
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-DPG-Products">Point system for DPG Products</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
+
 
 ## C4GT Mentoring Program
 #### Products
