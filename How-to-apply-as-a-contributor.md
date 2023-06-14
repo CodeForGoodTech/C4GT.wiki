@@ -1,10 +1,30 @@
-### Expectations from Contributors 
+## Why should you participate as a contributor?
+
+* ****Professional Opportunity**** - Get PPI/PPO by working with DPG organisations through good quality PRs 
+* ****Develop Skills**** - Build technical skills by contributing to complex projects & build a portfolio
+* ****Monetary Benefits**** - Earn money through good quality & high-volume contributions 
+* ****Accumulate Points**** - Get certificates, Badges, C4GT goodie, bragging rights & community privileges
 
 
 
-* ****Explore Tickets****- You can explore tickets on the C4GT platform basis your area of interest (Integrations, PoCs, New features etc), tech skills, complexity and more!
-* ****Understand & Engage****- Reach out to the tagged mentor to get clarity on GitHub, via email or use the Discord channel. 
-* ****Contribute to the ticket****- Understand the objective and submit a good-quality PR. Refer to these guidelines on writing a good PR. 
-* ****Add value to the community**** - Help other coders by solving queries, sharing engaging content, writing blogs, conducting sessions and more!
+
+### Process to contribute to this program
+
+
+
+****Step 1: Explore Tickets -**** 
+
+You can explore tickets on the C4GT platform basis your area of interest (Integrations, PoCs, New features etc), tech skills, complexity and more!
+
+****Step 2: Understand & Engage -**** 
+
+Reach out to the tagged mentor to get clarity on GitHub, via email or use the Discord channel. 
+
+****Step 3: Contribute to the ticket-**** 
+
+Understand the objective and submit a good-quality PR. Refer to these guidelines on writing a good PR. 
+
+****Step 4: Add value to the community -****  
+Help other coders by solving queries, sharing engaging content, writing blogs, conducting sessions and more!
 
 
