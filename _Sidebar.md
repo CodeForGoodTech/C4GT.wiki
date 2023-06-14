@@ -3,14 +3,14 @@
 ## C4GT Community Program
 
 #### Guidelines for organisations
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How to apply as an organisation">How to apply as an organisation</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-apply-as-an-organisation">How to apply as an organisation</a>
       - <a href="https://github.com/Code4GovTech/C4GT/wiki/Expectations-from-DPGs">Expectations from DPGs</a>
       - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-submit-tickets-for-Community-Program">How to submit tickets for Community Program</a>
-      - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines for ticket creation">Guidelines for ticket creation</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Types of projects & examples">Types of projects & examples</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">Ticket Taxanomy</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">Ticket Issue Template</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">DPG Readiness Framework</a>
+      - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-ticket-creation">Guidelines for ticket creation</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples">Types of projects & examples</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxanomy">Ticket Taxanomy</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Issue-Template">Ticket Issue Template</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework">DPG Readiness Framework</a>
 
 
 ## C4GT Mentoring Program
