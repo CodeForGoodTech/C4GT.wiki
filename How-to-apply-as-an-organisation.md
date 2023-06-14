@@ -18,10 +18,9 @@
 * ****Incentivise Contributors**** - Consider paying contributors per ticket, and providing learning opportunities, certificates, and possible employment opportunities. 
 * ****Build Product Awareness****- Accumulate DPG points by sharing more projects and having them closed through the community. 
 
+Please refer to the [DPG Readiness Framework] (link) to understand the key requirements for a product to ensure maximum open-source contribution. 
 
 ### Submitting projects to the community program 
-
-
 
 
 ****Step 1 : Types of projects****
