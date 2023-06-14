@@ -43,9 +43,6 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 
-#### Easy Discoverability
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/Tech-Stack-based-Projects-classification">Tech Stack based Projects classification</a>
-
 #### Mentors
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Mentor-profile">Mentor profile</a>
