@@ -1,9 +1,10 @@
 ### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
-## C4GT Community Program
-## C4GT Mentoring Program
+### C4GT Community Program
 
-### Products
+### C4GT Mentoring Program
+
+## Products
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">ABDM</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Avni">Avni</a>
@@ -43,25 +44,22 @@
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 
-### Timelines
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/timelines">Timelines</a>
-
-### Easy Discoverability
+#### Easy Discoverability
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Tech-Stack-based-Projects-classification">Tech Stack based Projects classification</a>
 
-### Mentors
+#### Mentors
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Mentor-profile">Mentor profile</a>
 
-### Proposal
+#### Proposal
 
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal">What points a proposal should have?</a>
 
-### Evaluation Parameters
+#### Evaluation Parameters
 
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Evaluation-Criteria">Criteria</a>
 
-### Detailed Process 
+#### Detailed Process 
 
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/rules">Terminologies</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Meetings">Meetings</a>
