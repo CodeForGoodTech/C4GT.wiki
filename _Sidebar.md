@@ -1,6 +1,16 @@
 ### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
 ## C4GT Community Program
+- Guidelines for organisations
+  - How to apply as an organisation
+      - Expectations from DPGs
+      - How to submit tickets for Community Program
+      - Guidelines for ticket creation
+  - Types of projects & examples
+  - Ticket Taxanomy 
+  - Ticket Issue Template 
+  - DPG Readiness Framework
+
 
 ## C4GT Mentoring Program
 #### Products
