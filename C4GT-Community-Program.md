@@ -14,14 +14,14 @@
 ## ****What are the timelines & goals of the Community Program?****
 * Community Program will not have a timeline or end date as compared to DMP. 
 * It will be a running program to enable the goal of building a community. 
-* The goal of the Community Program is to build a community of 25000+ open-source contributors in the DPG ecosystem over the next 3 years.
+* The goal is to build a community of 25000+ open-source contributors in the DPG ecosystem over the next 3 years.
 
 ---
 ## How will this program work?
 
-* Organisations will contribute an array tickets across domains & skills to the C4GT Program 
-* Contributors will be able to discover a myriad of projects by different organisations and hone their skills by solving them. 
-* Contributors will receive points on the basis of tickets solved & with respect to engagement on the Discord & GitHub Repos. 
+* Organisations will contribute an array of tickets across domains & skills to the C4GT Program 
+* Contributors will be able to discover projects by different organisations and hone their skills by solving them. 
+* Contributors will receive points on the basis of tickets solved & engagement on the Discord & GitHub Repos. 
 * Contributors will get the opportunity to earn monetary and non-monetary incentives via points & tickets solved by them. 
 
 
