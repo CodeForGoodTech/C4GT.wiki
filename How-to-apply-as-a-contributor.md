@@ -8,7 +8,7 @@
 
 
 
-### Process to contribute to this program
+### Process to participate in the C4GT Community Program
 
 
 
