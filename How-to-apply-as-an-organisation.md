@@ -30,7 +30,7 @@ Go through this list of [types of projects](https://github.com/Code4GovTech/C4GT
 
 ****Step 2 : Format existing/create new issue tickets****
 
-Use this issue template to create C4GT tickets. It’s essential to use this format as it will enable us to automatically track the tickets being listed under C4GT on your repo. 
+Use this [issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md) to create C4GT tickets. It’s essential to use this format as it will enable us to automatically track the tickets being listed under C4GT on your repo. 
 
 ****Step 3 : Review Ticket Template & Guidelines****
 
