@@ -57,19 +57,19 @@ Following is the list of project ideas for C4GT 2023:
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 
-# Interested in Application? 
+### Interested in Application? 
 
 * Applications will be open on 15 May 2023. Check out the Unstop [registration page](https://unstop.com/o/aizF75k?ref=jIPH2TtD).
 * If you are interested in trying to make contributions, see out issues of different projects in the wiki. Maybe you could sort out the workflow and make a first pull request.
 
-# Steps to follow:
+### Steps to follow:
 * Registration - Register to become part of C4GT on the Unstop [registration page](https://unstop.com/o/aizF75k?ref=jIPH2TtD).
 * Join Discord Channel - Click [here](https://discord.com/invite/VPrXf7Jxpr) to join the Discord channel and interact with mentors of various projects of C4GT 2023 who will be guiding the contributors through the program.
 * Select the projects - Go through all the projects for C4GT 2023 here on Github.
 * Proposal submission - To be considered for the coding program you have to submit at least one proposal for a project of your choice. You can submit a maximum of 3 proposals for three different project preferences. This submission is to be done on the Unstop platform after registration.
 * Interviews - If your proposal is selected, you may be offered a position as a contributor or invited for an interview if the organization needs further evaluation before making a decision.
 
-# Why you should apply!
+### Why you should apply!
 
 1. Exposure to the smartest technocrats in the government ecosystem.
 2. Inputs by the best minds in the Indian GovTech ecosystem.
