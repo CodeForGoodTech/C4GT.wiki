@@ -17,7 +17,7 @@
 * The goal of the Community Program is to build a community of 25000+ open-source contributors in the DPG ecosystem over the next 3 years.
 
 ---
-# How will this program work?
+## How will this program work?
 
 * Organisations will contribute an array tickets across domains & skills to the C4GT Program 
 * Contributors will be able to discover a myriad of projects by different organisations and hone their skills by solving them. 
