@@ -1,5 +1,15 @@
-### Expectations from DPG Organizations
+## Why should you participate as an organisation?
 
+* ****High ROI**** - Minimise effort & leverage the C4GT community for quality contributions.
+* ****Community-Led Effort**** - Ensure sustainability & adoption with access to long-term contributors.
+* ****Innovate**** - Conduct PoCs, new feature development & more through the community.
+* ****Identify Talent**** - Create a talent pipeline through active contributors.
+* ****DPG Visibility****: Higher DPG visibility with a DPG Readiness Framework.
+* ****Engage with Adopters**** - Connect with potential adopters who are a part of the community.
+
+
+
+### Expectations from DPG Organizations
 
 
 * ****Link Projects**** - Share a wide variety of project types with varying levels of complexity.  
