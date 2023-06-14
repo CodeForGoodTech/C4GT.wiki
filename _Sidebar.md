@@ -7,7 +7,7 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples">Types of projects & examples</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxanomy">Ticket Taxonomy</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation">Guidelines for ticket creation</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Issue-Template">Ticket Issue Template</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md">Ticket Issue Template</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework">DPG Readiness Framework</a>
 
 #### Guidelines for contributors
