@@ -17,6 +17,8 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
 
 
+***
+
 ## [C4GT Mentoring Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Mentoring-Program)
 
 <details>
