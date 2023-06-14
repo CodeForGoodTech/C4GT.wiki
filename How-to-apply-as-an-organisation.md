@@ -37,7 +37,7 @@ Use this [issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github
 Refer to the [guidelines](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)  on our GitHub Wiki to ensure your tickets are as per the requisite format. 
 
 
-****Step 4 : View ticket on C4GT Listing****
+****Step 4 : View ticket on C4GT Platform****
 
 All projects created using this issue template will automatically get listed on our C4GT platform for contributors to discover. Platform link to be shared shortly. 
 
