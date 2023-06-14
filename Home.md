@@ -10,7 +10,13 @@ Participants selected for the program will:
 
 If you're interested in making an impact using open source contribution, this is a unique opportunity to do so!
 
-# Products
+## C4GT Community program
+
+
+***
+
+## C4GT Mentoring program
+### Products
 Following is the list of project ideas for C4GT 2023:
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">ABDM</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
