@@ -1,4 +1,4 @@
-## ****What is the Community Program?****
+## ****What is the C4GT Community Program?****
 * Community Program is focussed on building a long-term C4GT community
 * By enabling DPG organizations to list their DPG-related problem statements  
 * And, access a wide community of contributors who can solve these problem statements
