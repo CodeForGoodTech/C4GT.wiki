@@ -10,6 +10,6 @@ Participants selected for the program will:
 
 If you're interested in making an impact using open source contribution, this is a unique opportunity to do so!
 
-## C4GT Community program
+### C4GT Community program
 
-## [C4GT Mentoring Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Mentoring-Program)
+### [C4GT Mentoring Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Mentoring-Program)
