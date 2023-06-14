@@ -1,9 +1,8 @@
 ## Why should you participate as a contributor?
 
-* ****Professional Opportunity**** - Get PPI/PPO by working with DPG organisations through good quality PRs 
+* ****Professional Opportunity**** - Showcase your skills & get an opportunity to get a PPI/PPO by working with DPG organisations
 * ****Develop Skills**** - Build technical skills by contributing to complex projects & build a portfolio
-* ****Monetary Benefits**** - Earn money through good quality & high-volume contributions 
-* ****Accumulate Points**** - Get certificates, Badges, C4GT goodie, bragging rights & community privileges
+* ****Accumulate Points**** - Get certificates, Badges, C4GT goodies, bragging rights & community privileges. Opportunity to earn money for certain contributions as well!
 
 
 
