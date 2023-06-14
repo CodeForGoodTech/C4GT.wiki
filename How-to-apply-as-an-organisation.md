@@ -23,20 +23,22 @@ Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4
 ### Submitting projects to the community program 
 
 
-****Step 1 : Types of projects****
+****Step 1 : Explore types of projects****
 
-Go through this list of types of projects across complexity for reference to create tickets for C4GT. 
+Go through this list of [types of projects](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples) across complexity for reference to create tickets for C4GT. 
 
-****Step 2 : Create issue tickets****
 
-Use this issue template to create C4GT tickets. It’s essential to use this format only as it will help us automatically track the tickets being listed under C4GT on your repo. 
+****Step 2 : Format existing/create new issue tickets****
 
-****Step 3 : Follow Ticket Guidelines****
+Use this issue template to create C4GT tickets. It’s essential to use this format as it will enable us to automatically track the tickets being listed under C4GT on your repo. 
 
-Please refer to the guidelines on our GitHub Wiki to ensure your tickets are as per requisite format. 
+****Step 3 : Review Ticket Template & Guidelines****
 
-****Step 4 : Automatic Listing****
+Refer to the [guidelines](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)  on our GitHub Wiki to ensure your tickets are as per the requisite format. 
 
-All projects created using this issue template will automatically get listed on our C4GT platform for contributors to discover. 
+
+****Step 4 : View ticket on C4GT Listing****
+
+All projects created using this issue template will automatically get listed on our C4GT platform for contributors to discover. Platform link to be shared shortly. 
 
 
