@@ -18,7 +18,13 @@
 
 
 ## [C4GT Mentoring Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Mentoring-Program)
-#### Products
+
+<details>
+<summary>
+Products
+
+</summary>
+
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">ABDM</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Avni">Avni</a>
@@ -57,6 +63,8 @@
 - <a href="https://github.com/Code4GovTech/C4GT/wiki/WarpSQL">WarpSQL</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
+
+</details>
 
 #### Mentors
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
