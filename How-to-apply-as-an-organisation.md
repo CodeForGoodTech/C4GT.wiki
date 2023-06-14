@@ -24,19 +24,19 @@
 
 
 
-* ****Step 1: Types of projects****
+****Step 1: Types of projects****
 
 Go through this list of types of projects across complexity for reference to create tickets for C4GT. 
 
-* ****Step 2: Create issue tickets****- 
+****Step 2: Create issue tickets****- 
 
 Use this issue template to create C4GT tickets. It’s essential to use this format only as it will help us automatically track the tickets being listed under C4GT on your repo. 
 
-* ****Step 3:Follow Ticket Guidelines****- 
+****Step 3:Follow Ticket Guidelines****- 
 
 Please refer to the guidelines on our GitHub Wiki to ensure your tickets are as per requisite format. 
 
-* ****Step 4: Automatic Listing****- 
+****Step 4: Automatic Listing****- 
 
 All projects created using this issue template will automatically get listed on our C4GT platform for contributors to discover. 
 
