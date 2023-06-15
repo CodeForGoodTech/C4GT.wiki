@@ -79,7 +79,8 @@
 
 
 2. **Through these points, the contributors will get access to:**
-* Point Based Badges - There are 6 levels and a badge at each level that comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunity and more. We will release the points required to reach each level & exclusive benefits that can be availed very soon!
+
+* Point-Based Badges - There are 6 levels and they can be achieved basis the points you have. At each level you will get a badge that comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunity and more. We will release the points required to reach each level & exclusive benefits that can be availed very soon!
 
 
 <table>
