@@ -16,9 +16,6 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
 
 
-#### Point System
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
-
 
 ***
 
