@@ -16,30 +16,23 @@
 * It will be a running program to enable the goal of building a community. 
 * The goal is to build a community of 25000+ open-source contributors in the DPG ecosystem over the next 3 years.
 
----
-## How will this program work?
+Here, you'll find information regarding guidelines for organisations and contributors.
 
-* Organisations will contribute an array of tickets across domains & skills to the C4GT Program 
-* Contributors will be able to discover projects by different organisations and hone their skills by solving them. 
-* Contributors will receive points on the basis of tickets solved & engagement on the Discord & GitHub Repos. 
-* Contributors will get the opportunity to earn monetary and non-monetary incentives via points & tickets solved by them. 
+## Guidelines for Organisations
 
+Participating as an organisation? Here's what you need to know:
 
-## Why should you participate as an organisation?
+- [How to Participate as an Organisation](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation): A step-by-step guide on how to get involved in this Community Program as an organisation.
+- [Types of Projects & Examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples): Discover the types of projects you can participate in and see examples of projects.
+- [Ticket Taxonomy](https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxonomy): Understand the ticket taxonomy to improve project discovery by the community.
+- [Guidelines for Ticket Creation](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation): Learn how to create effective and clear tickets for your projects.
+- [Ticket Issue Template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md): Use the ticket issue template to ensure consistency and clarity in your project tickets.
+- [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework): Get familiar with the DPG Readiness Framework to understand how ready your product is for community contributions.
 
-* ****High ROI**** - Minimise effort & leverage the C4GT community for quality contributions.
-* ****Community-Led Effort**** - Ensure sustainability & adoption with access to long-term contributors.
-* ****Innovate**** - Conduct PoCs, new feature development & more through the community.
-* ****Identify Talent**** - Create a talent pipeline through active contributors.
-* ****DPG Visibility****: Higher DPG visibility with a DPG Readiness Framework.
-* ****Engage with Adopters**** - Connect with potential adopters who are a part of the community.
+## Guidelines for Contributors
 
-## Why should you participate as a contributor?
+Are you a contributor? Here are some resources to guide you:
 
-* ****Professional Opportunity**** - Get PPI/PPO by working with DPG organisations through good quality PRs 
-* ****Develop Skills**** - Build technical skills by contributing to complex projects & build a portfolio
-* ****Monetary Benefits**** - Earn money through good quality & high-volume contributions 
-* ****Accumulate Points**** - Get certificates, Badges, C4GT goodie, bragging rights & community privileges
-
-
-
+- [How to Participate as a Contributor](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor): A detailed guide on how you can contribute in the C4GT Community Program.
+- [Guidelines for a Quality PR](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR): Learn what makes a quality PR and how to create one.
+- [Point System for Contributors](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors): Understand the point system and how it rewards your contributions.
