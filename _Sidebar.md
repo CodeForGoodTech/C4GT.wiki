@@ -3,7 +3,7 @@
 ## [C4GT Community Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
 
 #### Guidelines for organisations
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-apply-as-an-organisation">How to apply as an organisation</a>   
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation">How to participate as an organisation</a>   
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples">Types of projects & examples</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxanomy">Ticket Taxonomy</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation">Guidelines for ticket creation</a>
@@ -11,7 +11,7 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework">DPG Readiness Framework</a>
 
 #### Guidelines for contributors
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-apply-as-a-contributor">How to apply as a contributor</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor">How to participate as a contributor</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR">Guidelines for a quality PR</a>
 
 #### Point System
