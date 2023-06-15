@@ -34,3 +34,5 @@ Are you a contributor? Here are some resources to guide you:
 - [How to Participate as a Contributor](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor): A detailed guide on how you can contribute in the C4GT Community Program.
 - [Guidelines for a Quality PR](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR): Learn what makes a quality PR and how to create one.
 - [Point System for Contributors](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors): Understand the point system and how it rewards your contributions.
+
+__For any specific queries regarding organizations please reach out to sukhpreet@samagragovernance.in, for contributors please reach out to bhavya@samagragovernance.in__
