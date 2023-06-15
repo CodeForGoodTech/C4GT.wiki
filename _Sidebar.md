@@ -13,6 +13,8 @@
 #### Guidelines for contributors
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor">How to participate as a contributor</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR">Guidelines for a quality PR</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
+
 
 #### Point System
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
