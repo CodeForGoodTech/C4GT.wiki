@@ -27,7 +27,7 @@ Participating as an organisation? Here's what you need to know:
 - [Ticket Taxonomy](https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxonomy): Understand the ticket taxonomy to improve project discovery by the community.
 - [Guidelines for Ticket Creation](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation): Learn how to create effective and clear tickets for your projects.
 - [Ticket Issue Template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md): Use the ticket issue template to ensure consistency and clarity in your project tickets.
-- [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework): Get familiar with this framework to understand how ready your product is for community contributions.
+- [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework): A framework to use to understand how ready your product is for community contributions.
 
 ## Guidelines for Contributors
 
