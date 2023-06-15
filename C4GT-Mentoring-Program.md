@@ -54,10 +54,10 @@ Following is the list of project ideas for C4GT 2023:
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
 
-# Interested in Application? 
+# Interested in applying to the mentoring program? 
 
-* Applications will be open on 15 May 2023. Check out the Unstop [registration page](https://unstop.com/o/aizF75k?ref=jIPH2TtD).
-* If you are interested in trying to make contributions, see out issues of different projects in the wiki. Maybe you could sort out the workflow and make a first pull request.
+Applications for C4GT 2023 closed on 12th June 2023. But don't fret, and look out for some exciting announcements on our Discord Community. 
+
 
 # Steps to follow:
 * Registration - Register to become part of C4GT on the Unstop [registration page](https://unstop.com/o/aizF75k?ref=jIPH2TtD).
