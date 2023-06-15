@@ -22,12 +22,12 @@ Here, you'll find information regarding guidelines for organisations and contrib
 
 Participating as an organisation? Here's what you need to know:
 
-- [How to Participate as an Organisation](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation): A step-by-step guide on how to get involved in this Community Program as an organisation.
+- [How to Participate as an Organisation](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation): A step-by-step guide on how to get involved as an organisation.
 - [Types of Projects & Examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples): Discover the types of projects you can participate in and see examples of projects.
 - [Ticket Taxonomy](https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxonomy): Understand the ticket taxonomy to improve project discovery by the community.
 - [Guidelines for Ticket Creation](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation): Learn how to create effective and clear tickets for your projects.
 - [Ticket Issue Template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md): Use the ticket issue template to ensure consistency and clarity in your project tickets.
-- [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework): Get familiar with the DPG Readiness Framework to understand how ready your product is for community contributions.
+- [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework): Get familiar with this framework to understand how ready your product is for community contributions.
 
 ## Guidelines for Contributors
 
