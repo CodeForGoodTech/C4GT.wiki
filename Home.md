@@ -10,4 +10,8 @@ Code for GovTech (C4GT) has been introduced as India's first program, aimed at c
 
 - [C4GT Community program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
 
+The Community Program is focused on building a long-term open-source community by enabling DPG organizations to list their DPG-related problem statements and access a wide community of contributors who can solve these problem statements. The goal is to build a community of 25000+ contributors in the next 3 years. 
+
 - [C4GT Mentoring Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Mentoring-Program)
+
+The Dedicated Mentoring Program is India's first annual mentoring & coding program focussed on Digital Public Goods where selected contributors get the opportunity to work on population-scale projects, receive 1:1 mentorship from leading practitioners & get a stipend of 1,00,000 rupees. 
