@@ -1,9 +1,7 @@
 ## ****What is the C4GT Community Program?****
-* Community Program is focussed on building a long-term C4GT community
-* By enabling DPG organizations to list their DPG-related problem statements  
-* And, access a wide community of contributors who can solve these problem statements
+The C4GT Community Program is dedicated to building a sustainable ecosystem around Digital Public Goods (DPGs). C4GT provides a platform where DPG organizations (builders and adopters) can articulate their engineering, product and design problem statements; and engage with a vibrant community of contributors eager to solve these problems. Our goal is to facilitate long-term collaboration and innovation within the fast evolving DPG ecosystem.
 
-## ****The need for a community program****
+## ****The need for a C4GT Community Program****
 * ****DPG Adoption****: Long-term contributors will promote DPGs, expanding their reach and impact.
 * ****DPG Sustainability****: Contributors can share the maintenance burden, driving long-term DPG support.
 * ****Innovation****: Contributors bring fresh ideas and collaboration for innovative solutions.
