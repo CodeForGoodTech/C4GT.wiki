@@ -53,7 +53,6 @@
    </td>
    <td>Write a blog - 50 points
 <p>
-Conduct a sessions on Discord - 50 points
    </td>
   </tr>
   <tr>
@@ -80,7 +79,8 @@ Conduct a sessions on Discord - 50 points
 
 
 2. **Through these points, the contributors will get access to:**
-* Badges (Points) - There are 6 levels and a badge at each level that comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunity and more. 
+* Point Based Badges - There are 6 levels and a badge at each level that comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunity and more. We will release the points required to reach each level & exclusive benefits that can be availed very soon!
+
 
 <table>
   <tr>
@@ -89,15 +89,11 @@ Conduct a sessions on Discord - 50 points
    </td>
    <td><strong>Level of Badges</strong>
    </td>
-   <td><strong>Recognition</strong>
-   </td>
   </tr>
   <tr>
    <td>Novice
    </td>
    <td>Level 1
-   </td>
-   <td>- C4GT Stickers & Pen
    </td>
   </tr>
   <tr>
@@ -105,17 +101,11 @@ Conduct a sessions on Discord - 50 points
    </td>
    <td>Level 2
    </td>
-   <td>- C4GT Diary
-   </td>
   </tr>
   <tr>
    <td>Wizard
    </td>
    <td>Level 3
-   </td>
-   <td>- C4GT T-shirt
-<p>
-- Recognition Ceritificate by C4GT Team
    </td>
   </tr>
   <tr>
@@ -123,23 +113,11 @@ Conduct a sessions on Discord - 50 points
    </td>
    <td>Level 4
    </td>
-   <td>- C4GT Bottle & Amazon Giftcard
-<p>
-- Recognition Ceritificate by C4GT Team
-<p>
-- Shout-out on Discord & Social Media
-   </td>
   </tr>
   <tr>
    <td>Warrior
    </td>
    <td>Level 5
-   </td>
-   <td>- C4GT Laptop Sleeve + Laptop Holder
-<p>
-- Recognition certificate by C4GT Team
-<p>
-- Can become mentor for a product where they have high contributons.
    </td>
   </tr>
   <tr>
@@ -147,21 +125,15 @@ Conduct a sessions on Discord - 50 points
    </td>
    <td>Level 6
    </td>
-   <td>- Access to exclusive events with DPG practioners
-<p>
-- Get access to contribute knolwedge sessions & content to Discord Community
-<p>
-- Recognition at the DPG Conclave from Govt & Ecosystem Leaders
-   </td>
   </tr>
 </table>
 
  
-We will release the points required to reach each level very soon!
 
 
 
-* Badges (Activities) - Some badges will be given to contributors basis of milestones achieved by them for eg: The first PR Request being accepted, Resolving a CI/CD ticket & more. 
+* Activity-based badges - Some badges will be given to contributors basis of milestones achieved by them for eg: The first PR Request being accepted, Resolving a CI/CD ticket & more. 
+
 * Leaderboard - Contributors will compete via a leaderboard wherein the topmost participants will also be rewarded & recognised at ecosystem-level events.
 
 
