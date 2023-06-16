@@ -24,7 +24,7 @@ Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4
 
 * ****Step 1: Review issue template Guidelines**** - Refer to the [guidelines](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation) on the C4GT GitHub Wiki to enable auto listing and easy discoverability of your ticket in the C4GT Community. Also please review the [project types](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples) with which you can tag your projects.
 
-* ****Step 2 : Install the C4GT GitHub App**** - Please install this [GitHub App](https://github.com/apps/c4gt-repository-monitor/installations/new/) in your product repositories so that we can access your repositories and track the C4GT community ticket to make it automatically discoverable for the community. 
+* ****Step 2 : Install the C4GT GitHub App**** - Please install this [GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories so that we can access your repositories and track the C4GT community ticket to make it automatically discoverable for the community. 
 
 * ****Step 3 : Format existing/create new issue tickets**** - Use this [issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md) to update existing or create new tickets that you want listed in the C4GT Community. The consistency of this template will improve the experience of the community to explore and comprehend your tickets.
 
