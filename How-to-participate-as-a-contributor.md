@@ -13,7 +13,7 @@
 
 ****Step 1: Explore Tickets -**** 
 
-You can explore tickets on the C4GT platform basis your area of interest (Integrations, PoCs, New features etc), tech skills, complexity and more!
+You can explore tickets on the C4GT website basis your area of interest (Integrations, PoCs, New features etc), tech skills, complexity and more!
 
 ****Step 2: Understand & Engage -**** 
 
