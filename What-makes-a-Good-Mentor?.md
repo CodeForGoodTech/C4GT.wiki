@@ -9,7 +9,7 @@
 4. **Exposure to new ideas and perspectives:** You have the urge to gain new insights and perspectives that you feel can help you to grow personally and professionally.
 5. **Paying it forward: **You may have been beneficiaries of mentorship or open-source communities yourself, and feel a sense of obligation to give back and help others.
 
-## Roles and responsibilities**
+## Roles and responsibilities
 
 **Goal: High contributor NPS at the end of the Mentoring Program**
 
