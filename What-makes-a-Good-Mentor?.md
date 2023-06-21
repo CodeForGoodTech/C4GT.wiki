@@ -1,32 +1,5 @@
-<!-- Output copied to clipboard! -->
 
-<!-----
-
-Yay, no errors, warnings, or alerts!
-
-Conversion time: 0.765 seconds.
-
-
-Using this Markdown file:
-
-1. Paste this output into your source file.
-2. See the notes and action items below regarding this conversion run.
-3. Check the rendered output (headings, lists, code blocks, tables) for proper
-   formatting and use a linkchecker before you publish this page.
-
-Conversion notes:
-
-* Docs to Markdown version 1.0β34
-* Wed Jun 21 2023 04:51:55 GMT-0700 (PDT)
-* Source doc: C4GT 2023 Mentors- Roles and Responsibilities
------>
-
-
-**Code for GovTech 2023**
-
-**Mentor - Roles and Responsibilities**
-
-**Mindset of a Mentor**
+# Mindset of a Mentor
 
 
 
