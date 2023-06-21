@@ -1,4 +1,4 @@
-## Point System for Contributors 
+## Understanding the incentivisation system for the C4GT Community Program
 
 Contributors will receive points based on some defined criteria as listed below. These points will help contributors get badges, and level up and with each level they will get rewards such as C4GT goodies, certificates, and community privileges & there is also a possibility to get monetary rewards
 
