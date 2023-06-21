@@ -69,7 +69,7 @@ Products
 </details>
 
 #### Mentors
-- <a href="https://github.com/Code4GovTech/C4GT23/wiki/What-makes-a-Good-Mentor%3F">What makes a good mentor?</a>
+- <a href="https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities">Roles & Responsibilities</a>
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Mentor-profile">Mentor profile</a>
 
 #### Proposal
