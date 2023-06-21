@@ -5,9 +5,9 @@
 
 1. **Passion for teaching and mentoring:** You are passionate about sharing your knowledge and helping others learn and grow.
 2. **Improving open-source projects:** You intend to improve the quality and functionality of open-source projects.
-3. **Building network: **You want to build network with contributors in the open-source community, which can lead to valuable connections and collaborations in the future.
+3. **Building network:** You want to build network with contributors in the open-source community, which can lead to valuable connections and collaborations in the future.
 4. **Exposure to new ideas and perspectives:** You have the urge to gain new insights and perspectives that you feel can help you to grow personally and professionally.
-5. **Paying it forward: **You may have been beneficiaries of mentorship or open-source communities yourself, and feel a sense of obligation to give back and help others.
+5. **Paying it forward:** You may have been beneficiaries of mentorship or open-source communities yourself, and feel a sense of obligation to give back and help others.
 
 ## Roles and responsibilities
 
