@@ -19,12 +19,8 @@
 
 1.  Be clear in setting expectations and reviewing contributor progress
     * Setting up a clear channels for communication 
-        1. **Facetime:** Voice/video chats on the medium of your choice
-        2. **Written communication:** C4GT Discord/ Github/ Discord or Slack channels used by your team
     * Providing context wherever required
 2. Be prompt in giving a response to the mentee on project matters
-    * **Facetime:** Spend a minimum ~2 hours weekly with contributors engaging via voice/video chats. Identify and align slot(s) weekly with contributors.
-    * **Written communication:** Daily engagement on Discord to get quick responses and allow interactive discussions is encouraged. This also helps contributors develop an ability to articulate problems.
 3. Have a continuous and iterative process of reviewing PRs to ensure all PRs are reviewed and merged by August 31.
     * Encourage contributors to submit small PRs - easier to review regularly
     * Do not wait until the mid-point check in to review progress
