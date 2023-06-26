@@ -31,5 +31,6 @@ Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4
        Note - For existing tickets that are being updated as per the format. Please create a label called 'C4GT Community' and tag all tickets 
        with that label. This is key to making the tickets automatically discoverable. 
 
-* ****Step 4 : View your ticket on the C4GT Community**** - All projects with the shared taxonomy once tagged to C4GT will be automatically listed on our C4GT Community for contributors to discover. The link where these will be listed be shared shortly. You can view the ticket and drive any communication/clarification with interested community members on your respective Discord product channel.
+* ****Step 4 : View your ticket on the C4GT Community**** - All projects with the shared taxonomy once tagged to C4GT will be automatically listed on our C4GT Community for contributors to discover on the [Community Projects Listing Page](https://www.codeforgovtech.in/community-program-projects)
+You can view the ticket and drive any communication/clarification with interested community members on your respective Discord product channel.
 
