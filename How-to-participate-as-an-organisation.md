@@ -34,3 +34,7 @@ Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4
 * ****Step 4 : View your ticket on the C4GT Community**** - All projects with the shared taxonomy once tagged to C4GT will be automatically listed on our C4GT Community for contributors to discover on the [Community Projects Listing Page](https://www.codeforgovtech.in/community-program-projects)
 You can view the ticket and drive any communication/clarification with interested community members on your respective Discord product channel.
 
+
+Note 
+* Join our Discord Channel using this [Link](https://discord.gg/s6sfBbqerq)
+* Explore Projects on the [C4GT Community Projects Listing](https://www.codeforgovtech.in/community-program-projects)
