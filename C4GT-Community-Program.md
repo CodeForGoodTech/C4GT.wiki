@@ -36,3 +36,7 @@ Are you a contributor? Here are some resources to guide you:
 - [Point System for Contributors](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors): Understand the point system and how it rewards your contributions.
 
 __For any specific queries regarding organizations please reach out to sukhpreet@samagragovernance.in, for contributors please reach out to bhavya@samagragovernance.in__
+
+
+* Join our Discord Channel using this [Link](https://discord.gg/s6sfBbqerq)
+* Explore Projects on the [C4GT Community Projects Listing](https://www.codeforgovtech.in/community-program-projects)
