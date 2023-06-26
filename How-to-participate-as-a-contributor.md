@@ -27,3 +27,6 @@ Understand the objective and submit a good-quality PR. Refer to these guidelines
 Help other coders by solving queries, sharing engaging content, writing blogs, conducting sessions and more!
 
 
+Note
+* Join our Discord Channel using this [Link](https://discord.gg/s6sfBbqerq)
+* Explore Projects on the [C4GT Community Projects Listing](https://www.codeforgovtech.in/community-program-projects)
