@@ -1,5 +1,8 @@
 ### Guidelines for ticket creation 
 
+ Please go through the Issue Ticket Template & the Ticket Taxonomy to understand the different sections of the ticket.
+ * If you are creating a new ticket, please add our Issue ticket template to your repository. 
+ * If you are updating a ticket, please use ensure that all the required fields as per the template are added to your ticket. 
 
 
 1. ****Ticket Detail Section****
