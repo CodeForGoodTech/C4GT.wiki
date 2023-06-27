@@ -75,9 +75,9 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
    </td>
    <td rowspan="3" >Level 1
    </td>
-   <td rowspan="3" >10/20/30 points
+   <td rowspan="3" > >=10 points
 <p>
-(Solve Any Ticket)
+(Solve One Ticket)
    </td>
   </tr>
   <tr>
@@ -89,7 +89,7 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
    </td>
    <td rowspan="3" >Level 2
    </td>
-   <td rowspan="3" >30
+   <td rowspan="3" >40
    </td>
   </tr>
   <tr>
