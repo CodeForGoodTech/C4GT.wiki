@@ -133,11 +133,6 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
   <tr>
   </tr>
   <tr>
-   <td rowspan="3" >Maestro
-   </td>
-   <td rowspan="3" >Level 6
-   </td>
-   <td rowspan="3" >500
    </td>
   </tr>
   <tr>
