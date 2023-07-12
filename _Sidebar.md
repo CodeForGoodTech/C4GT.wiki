@@ -8,7 +8,7 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxonomy">Ticket Taxonomy</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation">Guidelines for ticket creation</a>
   - <a href="https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md">Ticket Issue Template</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Contributor-Readiness-Framework">DPG Contributor Readiness Framework</a>
+  - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework">DPG Contribution Readiness Framework</a>
 
 #### Guidelines for contributors
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor">How to participate as a contributor</a>
