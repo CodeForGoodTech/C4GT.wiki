@@ -89,7 +89,7 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
    </td>
    <td rowspan="3" >Level 2
    </td>
-   <td rowspan="3" >40
+   <td rowspan="3" >50
    </td>
   </tr>
   <tr>
@@ -101,7 +101,7 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
    </td>
    <td rowspan="3" >Level 3
    </td>
-   <td rowspan="3" >80
+   <td rowspan="3" >100
    </td>
   </tr>
   <tr>
@@ -113,7 +113,7 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
    </td>
    <td rowspan="3" >Level 4
    </td>
-   <td rowspan="3" >150
+   <td rowspan="3" >175
    </td>
   </tr>
   <tr>
@@ -125,7 +125,7 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
    </td>
    <td rowspan="3" >Level 5
    </td>
-   <td rowspan="3" >250
+   <td rowspan="3" >275
    </td>
   </tr>
   <tr>
