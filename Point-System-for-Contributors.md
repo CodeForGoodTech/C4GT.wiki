@@ -141,7 +141,9 @@ There are 5 levels and a badge at each level that comes with multiple benefits f
   </tr>
 </table>
 
-![****Point-based rewards at each level****](https://drive.google.com/file/d/1mrAjaoIErWAjm_4vADNy463RuowcdCYw/view?usp=sharing)
+
+![****Point-based rewards at each level****](https://github.com/Code4GovTech/C4GT/assets/56133783/6c4bf7f8-a8da-48c9-bf70-256654ed7b21)
+
 
 
 2) ****Badges Based on Activities****
