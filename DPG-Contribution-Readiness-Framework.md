@@ -1,4 +1,4 @@
-## DPG Contributor Readiness Framework 
+## DPG Contribution Readiness Framework 
 
 The aim of this framework is to provide support to DPG organisations to understand where they are in terms of readiness for community contribution. Hence, we have defined it as a list which details 6 key & 16 sub-elements that need to exist for a product. 
 
