@@ -50,6 +50,9 @@ Contributors will receive points based on some defined criteria as listed below.
   </tr>
 </table>
 
+- These points will be allocated automatically to the verified contributors on the discord community 
+- Contributors can check their points by sharing this message **!my_points** with the C4GT Support Bot on Discord. 
+
 
 ****Note**** - All tickets will be tagged with the complexity level 
 
@@ -141,14 +144,15 @@ There are 5 levels and a badge at each level that comes with multiple benefits f
   </tr>
 </table>
 
-
+ ****Point-based rewards at each level**** 
 ![****Point-based rewards at each level****](https://github.com/Code4GovTech/C4GT/assets/56133783/6c4bf7f8-a8da-48c9-bf70-256654ed7b21)
-
 
 
 2) ****Badges Based on Activities****
 
 Some badges will be given to contributors basis of milestones achieved by them for eg: The first PR Request being accepted, sending messages on Discord & more. Stay tuned to know more!
+
+Contributors can check the badges they have received my sharing this message **!my_badges** with the C4GT Support Bot on Discord. 
 
 3) ****Leaderboard :****
 
