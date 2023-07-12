@@ -58,7 +58,7 @@ Contributors will receive points based on some defined criteria as listed below.
 ****Through these points, the contributors will get access to:****
 
 1) ****Badges Based on Points:**** 
-There are 6 levels and a badge at each level that comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunity and more. 
+There are 5 levels and a badge at each level that comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunity and more. 
 
 <table>
   <tr>
@@ -141,6 +141,7 @@ There are 6 levels and a badge at each level that comes with multiple benefits f
   </tr>
 </table>
 
+![****Point-based rewards at each level****](https://drive.google.com/file/d/1mrAjaoIErWAjm_4vADNy463RuowcdCYw/view?usp=sharing)
 
 
 2) ****Badges Based on Activities****
