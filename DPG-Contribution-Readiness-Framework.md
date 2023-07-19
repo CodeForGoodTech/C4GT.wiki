@@ -1,5 +1,5 @@
 
-**DPG Contribution Readiness Framework v1.0**
+## **DPG Contribution Readiness Framework v1.0**
 
 
 <table>
@@ -102,11 +102,11 @@
 <p>
 (Product description and vision)
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/shiksha-platform/shiksha-community/wiki">Link</a>
    </td>
@@ -118,11 +118,11 @@
 <p>
 (Hardware, software, libraries, tools, API references, tech skills and product installation steps)
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://uci.sunbird.org/use/developer/development-environment">Link</a>
    </td>
@@ -136,9 +136,9 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://docs.sunbirdrc.dev/learn/readme-1/high-level-architecture">Link</a>
    </td>
@@ -150,9 +150,9 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/fossology/FOSSologyUI/tree/main/.github/workflows">Link</a>
    </td>
@@ -168,7 +168,7 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td>Link
    </td>
@@ -206,11 +206,11 @@
 <p>
 (GFI pull requests should be reviewed & closed within 1-2 weeks)
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/NativeScript/NativeScript/issues?q=is%3Aissue+label%3A%22good+first+issue%22">Link</a>
    </td>
@@ -222,11 +222,11 @@
 <p>
 (eg: Discord, GitHub, Slack etc )
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td>Link
    </td>
@@ -240,9 +240,9 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/fossology/FOSSologyUI/blob/main/CONTRIBUTING.md">Link</a>
    </td>
@@ -256,9 +256,9 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/Code4GovTech/website/pull/16">Link</a>
    </td>
@@ -274,7 +274,7 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td>Link
    </td>
@@ -310,11 +310,11 @@
    </td>
    <td>Public project management boards (Eg: JIRA, GitHub) & public assigning of tickets (for internal & external team members)
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td>Link
    </td>
@@ -324,11 +324,11 @@
    </td>
    <td>Use open licenses to enable contributors to use the relevant libraries/software & allow for code re-use by adopters
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/fossology/FOSSologyUI/blob/main/LICENSE">Link</a>
    </td>
@@ -342,9 +342,9 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://github.com/Code4GovTech/website/issues/1">Link</a>
    </td>
@@ -354,13 +354,13 @@
    </td>
    <td>Public product roadmaps at a defined interval made available
 <p>
-(Product goals, milestones, planned features etc)
+(Product goals,milestones, planned features etc)
    </td>
    <td>
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td>Link
    </td>
@@ -376,10 +376,9 @@
    </td>
    <td>
    </td>
-   <td>Required
+   <td>Yes
    </td>
    <td><a href="https://cqube.sunbird.org/release-notes/cqube-release-v-5.0.3">Link</a>
    </td>
   </tr>
 </table>
-
