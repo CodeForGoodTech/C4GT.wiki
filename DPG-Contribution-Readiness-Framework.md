@@ -29,33 +29,97 @@
 
 
 
+
 <table>
   <tr>
-   <td colspan="6" ><strong>Guidelines for understanding the Framework</strong>
+   <td>
+   </td>
+   <td><strong>Guidelines for Understanding the Framework</strong>
    </td>
   </tr>
   <tr>
    <td><strong>1</strong>
    </td>
-   <td colspan="5" >The framework comprises 3 independent categories- (1) Documentation & Code (2) Community Engagement and (3) project management
+   <td>The framework comprises 3 categories- (1) Documentation & Code (2) Community Engagement and (3) Project Management
    </td>
   </tr>
   <tr>
    <td><strong>2</strong>
    </td>
-   <td colspan="5" >Within each category, the product could be at beginner, intermediate or advanced level. Each sub-point defined for a given level needs to be complied with for the DPG to be considered on that level
+   <td>Each category has 5 points which are equally valuable, and levels within the category are awarded basis of completion of the number of points within a category
    </td>
   </tr>
   <tr>
    <td><strong>3</strong>
    </td>
-   <td colspan="5" >Implementing more sub-points within each category will help the product mature on the same & get a quality contribution. A higher level across the three categories will help make the product more likely to receive high quality, high volume and sustained open-source contributions.
+   <td>Implementing more sub-points within each category will help the product mature on the same, level up & enable quality contribution.
    </td>
   </tr>
   <tr>
    <td><strong>4</strong>
    </td>
-   <td colspan="5" >The information listed in brackets under each sup-point is prescriptive and not mandatory. These details should be added depending on their relevance to the DPG.
+   <td>The overall level is the lowest level you have achieved within the 3 categories
+   </td>
+  </tr>
+  <tr>
+   <td><strong>5</strong>
+   </td>
+   <td>The information listed in brackets under each sup-point is prescriptive and not mandatory. These details should be added depending on their relevance to the DPG.
+   </td>
+  </tr>
+</table>
+
+
+**Evaluation Criteria**
+
+
+<table>
+  <tr>
+   <td><strong>#</strong>
+   </td>
+   <td><strong>Achievement Criteria (For a Category)</strong>
+   </td>
+   <td><strong>Maturity Level</strong>
+   </td>
+  </tr>
+  <tr>
+   <td>1
+   </td>
+   <td>Achieved 1/5 criteria within a category
+   </td>
+   <td>Novice
+   </td>
+  </tr>
+  <tr>
+   <td>2
+   </td>
+   <td>Achieved 2/5 criteria(s) within a category
+   </td>
+   <td>Beginner
+   </td>
+  </tr>
+  <tr>
+   <td>3
+   </td>
+   <td>Achieved 3/5 criteria(s) within a category
+   </td>
+   <td>Intermediate
+   </td>
+  </tr>
+  <tr>
+   <td>4
+   </td>
+   <td>Achieved 4/5 criteria(s) within a category
+   </td>
+   <td>Advanced
+   </td>
+  </tr>
+  <tr>
+   <td>5
+   </td>
+   <td>Achieved 5/5 criteria(s) within a category
+   </td>
+   <td>Expert
    </td>
   </tr>
 </table>
@@ -66,21 +130,9 @@
   <tr>
    <td>
    </td>
-   <td colspan="5" ><strong>DPG Contribution Readiness Framework</strong>
+   <td><strong>DPG Contribution Readiness Framework</strong>
    </td>
-  </tr>
-  <tr>
-   <td><strong>#</strong>
-   </td>
-   <td><strong>Category / Levels </strong>
-   </td>
-   <td><strong>Beginner</strong>
-   </td>
-   <td><strong>Intermediate</strong>
-   </td>
-   <td><strong>Advance</strong>
-   </td>
-   <td rowspan="2" ><strong>Benchmark Examples</strong>
+   <td>
    </td>
   </tr>
   <tr>
@@ -88,103 +140,55 @@
    </td>
    <td><strong>Documentation & Code</strong>
    </td>
-   <td><strong>Level 1</strong>
-   </td>
-   <td><strong>Level 2</strong>
-   </td>
-   <td><strong>Level 3</strong>
+   <td><strong>Benchmark Examples</strong>
    </td>
   </tr>
   <tr>
    <td>1.1
    </td>
-   <td>Product ReadMe documentation available with basic details
+   <td>Detailed product & code documentation is available
 <p>
-(Product description and vision)
+(Product - Hardware, software, libraries, API references, tech skills | Code - tutorials, blogs, videos etc.)
    </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/shiksha-platform/shiksha-community/wiki">Link</a>
+   <td><a href="https://github.com/flutter/flutter">Link</a>
    </td>
   </tr>
   <tr>
    <td>1.2
    </td>
-   <td>Product set-up documentation is available with the following details
-<p>
-(Hardware, software, libraries, tools, API references, tech skills and product installation steps)
+   <td>Product installation steps, description & vision are available as part of ReadMe
    </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://uci.sunbird.org/use/developer/development-environment">Link</a>
+   <td><a href="https://github.com/facebook/react-native#readme">Link</a>
    </td>
   </tr>
   <tr>
    <td>1.3
    </td>
-   <td>The detailed functional and technical architecture of the DPG is available
+   <td>Maximum code coverage via comprehensive test cases is available
 <p>
-(Functional - use-case PRDs, impact envisioned | Technical - diagrams, technical specifications, APIs, algorithms, frameworks)
+(It should run effectively via circle CI/GitHub actions etc)
    </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://docs.sunbirdrc.dev/learn/readme-1/high-level-architecture">Link</a>
+   <td><a href="https://github.com/facebook/react">Link</a>
    </td>
   </tr>
   <tr>
    <td>1.4
    </td>
-   <td>Ensuring code quality via CI/CD and proper comments within the code
+   <td>Readily accessible & functional sandbox environment exists
+<p>
+(via a publically available URL)
    </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/fossology/FOSSologyUI/tree/main/.github/workflows">Link</a>
+   <td><a href="http://pdfmake.org/playground.html">Link</a>
    </td>
   </tr>
   <tr>
    <td>1.5
    </td>
-   <td>Code Documentation with code coverage present
+   <td>Technical Architecture of the DPG is present with relevant details
 <p>
-(Test cases exist & run effectively via circle CI/GitHub actions etc)
+( Architecture diagrams, technical specifications, APIs, algorithms, frameworks)
    </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Link
-   </td>
-  </tr>
-  <tr>
-   <td><strong>#</strong>
-   </td>
-   <td><strong>Category / Levels</strong>
-   </td>
-   <td><strong>Beginner</strong>
-   </td>
-   <td><strong>Intermediate</strong>
-   </td>
-   <td><strong>Advance</strong>
-   </td>
-   <td rowspan="2" ><strong>Benchmark Examples</strong>
+   <td><a href="https://docs.google.com/document/d/1bCP_cudH8QEuFmtoWeoTAuiv2UoN2CsiTanhTDvVL08/edit#heading=h.qthq3vfe7lq">Link</a>
    </td>
   </tr>
   <tr>
@@ -192,75 +196,45 @@
    </td>
    <td><strong>Community Engagement</strong>
    </td>
-   <td><strong>Level 1</strong>
-   </td>
-   <td><strong>Level 2</strong>
-   </td>
-   <td><strong>Level 3</strong>
+   <td>
    </td>
   </tr>
   <tr>
    <td>2.1
    </td>
-   <td>Good First Issues listed, updated & reviewed periodically
-<p>
-(GFI pull requests should be reviewed & closed within 1-2 weeks)
+   <td>Planned use cases are listed as issues on the product repository
    </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/NativeScript/NativeScript/issues?q=is%3Aissue+label%3A%22good+first+issue%22">Link</a>
+   <td><a href="https://github.com/hasura/graphql-engine/issues?q=is%3Aissue+is%3Aopen+sort%3Aupdated-desc+label%3Ak%2Frfc">Link</a>
    </td>
   </tr>
   <tr>
    <td>2.2
    </td>
-   <td>A channel/forum for active communication with contributors should exist
+   <td>Good First Issues & contribution guidelines are listed
 <p>
-(eg: Discord, GitHub, Slack etc )
+(contribution process, preferred workflow, coding conventions, testing process, submitting PRs)
    </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Link
+   <td><a href="https://github.com/NativeScript/NativeScript/issues?q=is%3Aissue+label%3A%22good+first+issue%22">Link</a>
    </td>
   </tr>
   <tr>
    <td>2.3
    </td>
-   <td>Detailed community engagement guidelines & code of conduct for contributors available publically
+   <td>Active contribution management with timely response and closure
 <p>
-(process to contribute, preferred workflow, coding conventions, testing procedures, submitting a PR etc)
+(Pull requests should be reviewed & closed within 1-2 weeks with timely feedback/guidance)
    </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/fossology/FOSSologyUI/blob/main/CONTRIBUTING.md">Link</a>
+   <td><a href="https://github.com/kubernetes/kubernetes/issues/120142">Link</a>
    </td>
   </tr>
   <tr>
    <td>2.4
    </td>
-   <td>Active issue management with timely response and closure to enable contributors
+   <td>A channel/forum for active communication with contributors should exist
 <p>
-(Timely feedback, guidance, query responses & closure)
+(e.g.: Discord, GitHub, Slack etc.)
    </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/Code4GovTech/website/pull/16">Link</a>
+   <td><a href="https://github.com/FlowiseAI/Flowise/discussions">Link</a>
    </td>
   </tr>
   <tr>
@@ -268,29 +242,9 @@
    </td>
    <td>Working Group Meetings/Events with the community with MOM for public access
 <p>
-(scrum calls, roadmap & feature discussions etc)
+(scrum calls, roadmap & feature discussions etc. conducted at monthly/quarterly intervals)
    </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Link
-   </td>
-  </tr>
-  <tr>
-   <td><strong>#</strong>
-   </td>
-   <td><strong>Category / Levels</strong>
-   </td>
-   <td><strong>Beginner</strong>
-   </td>
-   <td><strong>Intermediate</strong>
-   </td>
-   <td><strong>Advance</strong>
-   </td>
-   <td rowspan="2" ><strong>Benchmark Examples</strong>
+   <td><a href="https://github.com/orgs/Sunbird-RC/discussions/321">Link</a>
    </td>
   </tr>
   <tr>
@@ -298,39 +252,25 @@
    </td>
    <td><strong>Project Management</strong>
    </td>
-   <td><strong>Level 1</strong>
-   </td>
-   <td><strong>Level 2</strong>
-   </td>
-   <td><strong>Level 3</strong>
+   <td>
    </td>
   </tr>
   <tr>
    <td>3.1
    </td>
-   <td>Public project management boards (Eg: JIRA, GitHub) & public assigning of tickets (for internal & external team members)
+   <td>Use of open licenses to enable usage of relevant libraries & code re-use by adopters
    </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Link
+   <td><a href="https://github.com/FlowiseAI/Flowise/blob/main/LICENSE.md">Link</a>
    </td>
   </tr>
   <tr>
    <td>3.2
    </td>
-   <td>Use open licenses to enable contributors to use the relevant libraries/software & allow for code re-use by adopters
+   <td>Public project management boards (e.g.: JIRA, GitHub) & public assigning of tickets
+<p>
+(for internal & external team members)
    </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/fossology/FOSSologyUI/blob/main/LICENSE">Link</a>
+   <td><a href="https://github.com/orgs/freeCodeCamp/projects/28/views/1">Link</a>
    </td>
   </tr>
   <tr>
@@ -340,13 +280,7 @@
 <p>
 (proper labels, tags & headers to exists | C4GT issue ticket taxonomy can be referred)
    </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://github.com/Code4GovTech/website/issues/1">Link</a>
+   <td><a href="https://github.com/freeCodeCamp/freeCodeCamp/tree/main/.github/ISSUE_TEMPLATE">Link</a>
    </td>
   </tr>
   <tr>
@@ -354,15 +288,9 @@
    </td>
    <td>Public product roadmaps at a defined interval made available
 <p>
-(Product goals,milestones, planned features etc)
+(Product goals, milestones, planned features etc.)
    </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td>Link
+   <td><a href="https://github.com/orgs/flutter/projects/20">Link</a>
    </td>
   </tr>
   <tr>
@@ -372,13 +300,8 @@
 <p>
 (sharing versioning, release plans, changelogs, upgrade instructions etc)
    </td>
-   <td>
-   </td>
-   <td>
-   </td>
-   <td>Yes
-   </td>
-   <td><a href="https://cqube.sunbird.org/release-notes/cqube-release-v-5.0.3">Link</a>
+   <td><a href="https://github.com/facebook/react-native/releases">Link</a>
    </td>
   </tr>
 </table>
+
