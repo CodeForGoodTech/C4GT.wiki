@@ -1,4 +1,3 @@
-
 ## **DPG Contribution Readiness Framework v1.0**
 
 
