@@ -16,11 +16,10 @@
 
 
 
-
-
 #### Action Items
 
 | Tasks   |      Owner      |  Status |
 |----------|:-------------:|------:|
 | Call on the Roadmap |  |  |
+| Pre-reads need to be share |  |  |
 
