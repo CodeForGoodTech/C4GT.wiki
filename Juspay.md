@@ -26,5 +26,6 @@
      - Nx
      - [GitHub repo](https://github.com/incluzza/incluzza/tree/nix) 
   - How we can create a inclusive env and get them employed 
-  - Detailed tech discussion and the why of tech stack?
+- Detailed tech discussion and the why of tech stack
+   - [GitHub repo](https://github.com/incluzza/incluzza/tree/nix) 
 
