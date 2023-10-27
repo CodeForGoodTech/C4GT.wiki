@@ -25,7 +25,7 @@ Organisations
 </summary>
 
 - [Juspay](https://github.com/Code4GovTech/C4GT/wiki/Juspay)
-- [Reap Benefit](https://github.com/Code4GovTech/C4GT/wiki/28-Sep'-2023)
+- [Reap Benefit](https://github.com/Code4GovTech/C4GT/wiki/Reap-Benefit)
 
 </details>
 
