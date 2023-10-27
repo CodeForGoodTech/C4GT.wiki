@@ -15,7 +15,7 @@
   - Community Program
 - Nama Yatri
   - Tech Stack
-- Problem Statement for Pwd
+- Problem Statement for PwD
   - NGO: Enable India
   - Portal for person with disabilities
      - React
