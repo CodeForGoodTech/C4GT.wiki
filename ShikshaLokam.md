@@ -12,7 +12,7 @@
 * College Chapters' Update
 * Conversation regarding the Incentive System
 * Obstacles in maintaining engagement
-* Shifting our attention to Bangalore Colleges in the upcoming batch of colleges
+* Suggestion: Shifting our attention to Bangalore Colleges in the upcoming batch of colleges
 
 
 
