@@ -27,6 +27,7 @@ Organisations
 - [Juspay](https://github.com/Code4GovTech/C4GT/wiki/Juspay)
 - [Reap Benefit](https://github.com/Code4GovTech/C4GT/wiki/Reap-Benefit)
 - [ShikshaLokam](https://github.com/Code4GovTech/C4GT/wiki/ShikshaLokam)
+- [Tibil](https://github.com/Code4GovTech/C4GT/wiki/Tibil)
 
 </details>
 
