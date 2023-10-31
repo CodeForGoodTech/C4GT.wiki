@@ -1,30 +1,27 @@
 `31-Oct-2023`
 
 #### Attendees
+- Manmeet Singh (Tibil)
+- Vijay P (Tibil)
+- Abhishek Yadav (C4GT)
+- Shailiza Mayal (C4GT)
+- Shruti Agarwal (C4GT)
+- Vanshika Bhatotia (C4GT)
 
 
 #### Points of Discussion
 
-- Hacktoberfest
-   - What is Hacktoberfest?
-   - How Reap benefit can create list their issues in the Hacktoberfest?
-- What are the products on which reap benefit works?
-   - Samaaja
-   - Chat bot
-- What can be the potential good first issues for the Reap Benefit?
-   - Documentation issues for the [Samaaja](https://github.com/fossunited/Samaaja)
-   - Minor UI fixes in Landscape page
-- Who can be the potential mentors?
-   - Shubhangi (C4GT Mentee' 23)
-   - Karan (EM, SamagraX)
-- C4GT Issue Ticket Template
-   - How to create a ticket?
-   - What are the broad headings in the issue ticket and their meaning?
-   - How to get your issue ticket listed in the C4GT community?
+- Problem Statement discussion 
+  - Tibil is willing to explore the possibility of integration of CQube and UCI 
+  - Samagra to host a session with the Tibil team to discuss the integration of CQube and UCI
+- College Chapters' Update 
+  - Tibil to be mapped with NIT Kurukshetra
+  - Workshop with NIT Kurukshetra tentatively scheduled for 8th November 2023
 
 
 #### Action Items
 
 | Tasks   |      Owner      |  Status |
 |----------|:-------------:|------:|
-| Creating Documentaion issue |  Shruti |  |
+| Share pre-reads with Tibil Team |  Shruti |  |
+| College workshop to be organised |        |  |    
