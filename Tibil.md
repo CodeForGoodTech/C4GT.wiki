@@ -12,8 +12,8 @@
 #### Points of Discussion
 
 - Problem Statement discussion 
-  - Tibil is willing to explore the possibility of integration of CQube and UCI 
-  - Samagra to host a session with the Tibil team to discuss the integration of CQube and UCI
+  - Tibil is willing to explore the possibility of integration of cQube and UCI 
+  - Samagra to host a session with the Tibil team to discuss the integration of cQube and UCI
 - College Chapters' Update 
   - Tibil to be mapped with NIT Kurukshetra
   - Workshop with NIT Kurukshetra tentatively scheduled for 8th November 2023
