@@ -7,12 +7,20 @@
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Java, JSP, Javascript, HMTL</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/kiranma72/loinc-india/issues/1">kiranma72/loinc-india/issues/1</a></td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/ABDM/Loinc-India/">Milestones</a></td>
+          </tr>
+          <tr>
+            <td>Demo</td>
+            <td><a href="https://youtu.be/pHGfw8pJZuQ?si=ALGP3j3YIkkx0n8v">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -27,11 +35,11 @@
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/atulai-sg/abdm-sdk/issues/1">atulai-sg/abdm-sdk/issues/1</a></td>
           </tr>
         </table>
@@ -49,11 +57,11 @@
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/atulai-sg/abdm-sdk/issues/2">atulai-sg/abdm-sdk/issues/2</a></td>
           </tr>
         </table>
@@ -71,11 +79,11 @@
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/atulai-sg/abdm-sdk/issues/3">atulai-sg/abdm-sdk/issues/3</a></td>
           </tr>
         </table>
@@ -92,11 +100,11 @@
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Java, SpringBoot, NoSQL</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/atulai-sg/abdm-sdk/issues/4">atulai-sg/abdm-sdk/issues/4</a></td>
           </tr>
         </table>
