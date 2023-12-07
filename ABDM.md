@@ -1,3 +1,6 @@
+The Ayushman Bharat Digital Mission (ABDM) aims to develop the backbone necessary to support the integrated digital health infrastructure of the country. It will bridge the existing gap amongst different stakeholders of Healthcare ecosystem through digital highways.
+
+
 ## Project Ideas
 - [Help Map India Lab test names to the LOINC standard](https://github.com/kiranma72/loinc-india/issues/1)
 
