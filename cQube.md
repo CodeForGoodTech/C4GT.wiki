@@ -1,30 +1,7 @@
 cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendable DPG solution to enable observability and action towards an effective policy implementation in education and other sectors, involving various stakeholders across govt, society, and private sectors.
 
 ## Project Ideas
-- [File Validator for cQube](https://github.com/Sunbird-cQube/InputFileValidator/issues/1)
 
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <td>Tech Stack</td>
-            <td>Python, Familiarity with data validation techniques</td>
-          </tr>
-          <tr>
-            <td>Issue Link</td>
-            <td><a href="https://github.com/Sunbird-cQube/InputFileValidator/issues/1">Sunbird-cQube/InputFileValidator/issues/1</a></td>
-          </tr>
-          <tr>
-            <td>Contributions</td>
-            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Input%20File%20Validator">Link</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
 
 - [Ingestion speedup and refactoring](https://github.com/ChakshuGautam/cQube-POCs/issues/90)
 
@@ -69,6 +46,31 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
           <tr>
             <td>Contributions</td>
             <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/cQubeChat">Link</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
+
+- [File Validator for cQube](https://github.com/Sunbird-cQube/InputFileValidator/issues/1)
+
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>          
+          <tr>
+            <td>Tech Stack</td>
+            <td>Python, Familiarity with data validation techniques</td>
+          </tr>
+          <tr>
+            <td>Issue Link</td>
+            <td><a href="https://github.com/Sunbird-cQube/InputFileValidator/issues/1">Sunbird-cQube/InputFileValidator/issues/1</a></td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Input%20File%20Validator">Link</a></td>
           </tr>
         </table>
       </dd>
