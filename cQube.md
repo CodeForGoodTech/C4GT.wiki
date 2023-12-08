@@ -9,12 +9,16 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Python, Familiarity with data validation techniques</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/Sunbird-cQube/InputFileValidator/issues/1">Sunbird-cQube/InputFileValidator/issues/1</a></td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Input%20File%20Validator">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -30,12 +34,16 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Typescrcipt, ReactJS, NestJS, Hasura</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/ChakshuGautam/cQube-POCs/issues/90">ChakshuGautam/cQube-POCs/issues/90</a></td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Ingestion%20Speedup%20and%20Refactoring/">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -51,12 +59,16 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
       <dd>
         <table>          
           <tr>
-            <th>Tech Stack</th>
+            <td>Tech Stack</td>
             <td>Python, Streamlit</td>
           </tr>
           <tr>
-            <th>Issue Link</th>
+            <td>Issue Link</td>
             <td><a href="https://github.com/Sunbird-cQube/cQubeChat/issues/1">Sunbird-cQube/cQubeChat/issues/1</a></td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/cQubeChat">Link</a></td>
           </tr>
         </table>
       </dd>
