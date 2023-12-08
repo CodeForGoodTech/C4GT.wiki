@@ -19,6 +19,10 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
                 <td>Contributions</td>
                 <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Neural%20Coref">Milestones</a></td>
               </tr>
+             <tr>
+                <td>Contributor Experience</td>
+                <td><a href="https://youtu.be/UzT9JH_w0EY?si=n34lGIYNVk2OV3wT">Link</a></td>
+              </tr>
           </table>
         </dd>
       </dl>
@@ -43,8 +47,13 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
             </tr>
             <tr>
                 <td>Contributions</td>
-                <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Dictionary%20Augmented%20Transformers">Milestones</a></td>
+                <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Dictionary%20Augmented%20Transformers">Milestones</a> 
+                </td>
             </tr>
+             <tr>
+                <td>Contributor Experience</td>
+                <td><a href="https://youtu.be/cxUB2219UUk?si=78wilELkpQhTBbVt">Link</a></td>
+              </tr>
           </table>
         </dd>
       </dl>
