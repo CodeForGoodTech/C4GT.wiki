@@ -32,7 +32,10 @@ across govt, society, and private sectors.
                         <td>Contributor Experience</td>
                         <td><a href="https://youtu.be/kDhI8hR9Gf4?si=ZBGrIwDBYmYm-ta8">Link</a></td>
                     </tr>
-                
+                </table>
+            </dd>
+        </dl>
+    </dd>
 </dl>
 
 - [cQubeChat](https://github.com/Sunbird-cQube/cQubeChat/issues/1)
@@ -65,39 +68,3 @@ across govt, society, and private sectors.
         </dl>
     </dd>
 </dl>
-
-
-- [File Validator for cQube](https://github.com/Sunbird-cQube/InputFileValidator/issues/1)
-
-<dl>
-    <dd>
-        <dl>
-            <dd>
-                <table>
-                    <tr>
-                        <td>Tech Stack</td>
-                        <td>Python, Familiarity with data validation techniques</td>
-                    </tr>
-                    <tr>
-                        <td>Issue Link</td>
-                        <td><a
-                                href="https://github.com/Sunbird-cQube/InputFileValidator/issues/1">Sunbird-cQube/InputFileValidator/issues/1</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>Contributions</td>
-                        <td><a
-                                href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Input%20File%20Validator">Milestones</a>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>Contributor Experience</td>
-                        <td><a href="https://youtu.be/SR4fcjZ7Y8w?si=Ff7-WonWPcDRgy0V">Link</a></td>
-                    </tr>
-
-                </table>
-            </dd>
-        </dl>
-    </dd>
-</dl>
-
