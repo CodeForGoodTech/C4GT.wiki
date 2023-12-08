@@ -2,88 +2,104 @@ AI Toolchain is a collection of tools for quickly building and deploying machine
 
 ## Project Ideas
 - [Neural Coref](https://github.com/Samagra-Development/ai-tools/issues/42)
-
 <dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Python, NLP</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/42">Samagra-Development/ai-tools/issues/42</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-
-- [Dictionary Augmented Transformers](https://github.com/Samagra-Development/ai-tools/issues/81)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Python, NLP</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/81">Samagra-Development/ai-tools/issues/81</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-
-- [Document Uploader](https://github.com/Samagra-Development/ai-tools/issues/78)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Python, NLP, Knowledge of HuggingFace Transformers</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/78">Samagra-Development/ai-tools/issues/78</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
-- [Deployment Optimizations](https://github.com/Samagra-Development/ai-tools/issues/80)
-
-<dl>
-  <dd>
-    <dl>
-      <dd>
-        <table>          
-          <tr>
-            <th>Tech Stack</th>
-            <td>Docker, Docker Compose</td>
-          </tr>
-          <tr>
-            <th>Issue Link</th>
-            <td><a href="https://github.com/Samagra-Development/ai-tools/issues/80">Samagra-Development/ai-tools/issues/80</a></td>
-          </tr>
-        </table>
-      </dd>
-    </dl>
-  </dd>
-</dl>
-
+    <dd>
+      <dl>
+        <dd>
+          <table>          
+            <tr>
+              <td>Tech Stack</td>
+              <td>Python, NLP</td>
+            </tr>
+            <tr>
+              <td>Issue Link</td>
+              <td><a href="https://github.com/Samagra-Development/ai-tools/issues/42">Samagra-Development/ai-tools/issues/42</a></td>
+            </tr>
+            <tr>
+                <td>Contributions</td>
+                <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Neural%20Coref">Milestones</a></td>
+              </tr>
+          </table>
+        </dd>
+      </dl>
+    </dd>
+  </dl>
+  
+  
+  - [Dictionary Augmented Transformers](https://github.com/Samagra-Development/ai-tools/issues/81)
+  
+  <dl>
+    <dd>
+      <dl>
+        <dd>
+          <table>          
+            <tr>
+              <td>Tech Stack</td>
+              <td>Python, NLP</td>
+            </tr>
+            <tr>
+              <td>Issue Link</td>
+              <td><a href="https://github.com/Samagra-Development/ai-tools/issues/81">Samagra-Development/ai-tools/issues/81</a></td>
+            </tr>
+            <tr>
+                <td>Contributions</td>
+                <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Dictionary%20Augmented%20Transformers">Milestones</a></td>
+            </tr>
+          </table>
+        </dd>
+      </dl>
+    </dd>
+  </dl>
+  
+  
+  - [Document Uploader](https://github.com/Samagra-Development/ai-tools/issues/78)
+  
+  <dl>
+    <dd>
+      <dl>
+        <dd>
+          <table>          
+            <tr>
+              <td>Tech Stack</td>
+              <td>Python, NLP, Knowledge of HuggingFace Transformers</td>
+            </tr>
+            <tr>
+              <td>Issue Link</td>
+              <td><a href="https://github.com/Samagra-Development/ai-tools/issues/78">Samagra-Development/ai-tools/issues/78</a></td>
+            </tr>
+            <tr>
+                <td>Contributions</td>
+                <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Document%20Uploader">Milestones</a></td>
+            </tr>
+          </table>
+        </dd>
+      </dl>
+    </dd>
+  </dl>
+  
+  - [Deployment Optimizations](https://github.com/Samagra-Development/ai-tools/issues/80)
+  
+  <dl>
+    <dd>
+      <dl>
+        <dd>
+          <table>          
+            <tr>
+              <td>Tech Stack</td>
+              <td>Docker, Docker Compose</td>
+            </tr>
+            <tr>
+              <td>Issue Link</td>
+              <td><a href="https://github.com/Samagra-Development/ai-tools/issues/80">Samagra-Development/ai-tools/issues/80</a></td>
+            </tr>
+            <tr>
+                <td>Contributions</td>
+                <td><a href="https://c4gt-milestones.vercel.app/docs/2023/AI%20Tools/Deployment%20Optimization">Milestones</a></td>
+            </tr>
+          </table>
+        </dd>
+      </dl>
+    </dd>
+  </dl>
+  
+  
