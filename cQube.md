@@ -32,10 +32,7 @@ across govt, society, and private sectors.
                         <td>Contributor Experience</td>
                         <td><a href="https://youtu.be/kDhI8hR9Gf4?si=ZBGrIwDBYmYm-ta8">Link</a></td>
                     </tr>
-                </table>
-            </dd>
-        </dl>
-    </dd>
+                
 </dl>
 
 - [cQubeChat](https://github.com/Sunbird-cQube/cQubeChat/issues/1)
