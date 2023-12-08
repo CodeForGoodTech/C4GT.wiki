@@ -20,7 +20,7 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Ingestion%20Speedup%20and%20Refactoring/">Link</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Ingestion%20Speedup%20and%20Refactoring/">Milestones</a></td>
           </tr>
         </table>
       </dd>
@@ -45,7 +45,7 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/cQubeChat">Link</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/cQubeChat">Milestones</a></td>
           </tr>
         </table>
       </dd>
@@ -70,7 +70,7 @@ cQube is envisioned as a ready-to-use / pre-packaged, configurable, and extendab
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Input%20File%20Validator">Link</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/cQube/Input%20File%20Validator">Milestones</a></td>
           </tr>
         </table>
       </dd>
