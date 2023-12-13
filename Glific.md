@@ -27,7 +27,7 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Glific/Glific%20Mobile/">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -62,7 +62,7 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Glific/Internal%20Dashboard%20Enhancements">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -97,7 +97,7 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Glific/Integrate%20with%20a%20subscription%20based%20billing%20system/">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
