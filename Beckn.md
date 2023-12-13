@@ -31,7 +31,7 @@ Implementation](https://github.com/ELEVATE-Project/mentoring-bap-service/issues/
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=78Nw4uE1a14&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=49">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -67,7 +67,7 @@ services](https://github.com/beckn/mobility/issues/55)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=TCDSopl-hGM&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=60">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -102,7 +102,7 @@ services](https://github.com/beckn/mobility/issues/55)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=FChfagsEOSI&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=85">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -139,7 +139,7 @@ Interface](https://github.com/beckn/online-dispute-resolution/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td>-</td>
           </tr>
         </table>
       </dd>
@@ -175,7 +175,7 @@ Protocol](https://github.com/dhp-project/DHP-Specs/issues/99)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td>-</td>
           </tr>
         </table>
       </dd>
@@ -211,7 +211,7 @@ Protocol](https://github.com/dhp-project/DHP-Specs/issues/99)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=c_72WiTO1vY&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=47">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -245,7 +245,7 @@ Infrastructure](https://github.com/beckn/policy-admin-api/issues/19)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=Xtm4YjI5cyg&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=12">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -282,7 +282,7 @@ Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=Ft53U0vPkJY&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=25">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -318,7 +318,7 @@ Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=hOonqFrQDO8&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=28">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -354,7 +354,7 @@ Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=ilr1tzB_omI&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=82">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -391,7 +391,7 @@ Suite](https://github.com/beckn/certification-suite/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=Wq25XzV9G8M&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=62">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -463,7 +463,7 @@ Suite](https://github.com/beckn/certification-suite/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=hRWlq3l3i5Y&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=13">Link</a></td>
           </tr>
         </table>
       </dd>
