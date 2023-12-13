@@ -135,7 +135,7 @@ Interface](https://github.com/beckn/online-dispute-resolution/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/BeckN%20Smart%20Policy%20Infrastructure">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
