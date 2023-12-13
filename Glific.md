@@ -31,7 +31,7 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=MuB_AIgpsfc&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=38">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -66,7 +66,7 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://drive.google.com/open?id=1iMKSV2qPz_qw0iPLmhX0H2XYQuEWK4Z-">Link</a></td>
           </tr>
         </table>
       </dd>
@@ -101,7 +101,7 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=J1k7e6IrLIE&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=66">Link</a></td>
           </tr>
         </table>
       </dd>
