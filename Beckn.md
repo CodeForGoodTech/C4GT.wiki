@@ -63,7 +63,7 @@ services](https://github.com/beckn/mobility/issues/55)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/Beckn%20Mobility%20Interface">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
