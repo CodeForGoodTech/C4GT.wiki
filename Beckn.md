@@ -27,7 +27,7 @@ Implementation](https://github.com/ELEVATE-Project/mentoring-bap-service/issues/
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Beckn/Beckn%20DSEP%20-%20Scaling%20and%20Resilience%20Implementation">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -98,7 +98,7 @@ services](https://github.com/beckn/mobility/issues/55)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Beckn/Beckn%20Energy%20Interface">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -171,7 +171,7 @@ Protocol](https://github.com/dhp-project/DHP-Specs/issues/99)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Beckn/Decentralized%20Health%20Protocol">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -207,7 +207,7 @@ Protocol](https://github.com/dhp-project/DHP-Specs/issues/99)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/Synapse">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -241,7 +241,7 @@ Infrastructure](https://github.com/beckn/policy-admin-api/issues/19)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/BeckN%20Smart%20Policy%20Infrastructure">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -278,7 +278,7 @@ Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/Beckn/Beckn-enabled-Reputation-Infrasructure">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -314,7 +314,7 @@ Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/QR%20Code%20Generation%20and%20Interpretation">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -350,7 +350,7 @@ Infrastructure](https://github.com/beckn/reputation-infra/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/Beckn%20in%20a%20box/">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -387,7 +387,7 @@ Suite](https://github.com/beckn/certification-suite/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/Beckn%20Certification%20Suite/">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -423,7 +423,7 @@ Suite](https://github.com/beckn/certification-suite/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/BAP%20Backend%20SDK%20&%20Boilerplate%20UI">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
@@ -459,7 +459,7 @@ Suite](https://github.com/beckn/certification-suite/issues/1)
           </tr>
           <tr>
             <td>Contributions</td>
-            <td><a href="">Milestones</a></td>
+            <td><a href="https://c4gt-milestones.vercel.app/docs/2023/BeckN/BPP%20Backend%20SDK%20&%20Boilerplate%20UI">Milestones</a></td>
           </tr>
           <tr>
             <td>Contributor Experience</td>
