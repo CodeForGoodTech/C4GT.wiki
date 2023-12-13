@@ -427,7 +427,7 @@ Suite](https://github.com/beckn/certification-suite/issues/1)
           </tr>
           <tr>
             <td>Contributor Experience</td>
-            <td><a href="">Link</a></td>
+            <td><a href="https://www.youtube.com/watch?v=WyI3jafkonU&list=PLwhLtm8Nz0oarBMgIYJQ6y0fG0R-t3aEi&index=3">Link</a></td>
           </tr>
         </table>
       </dd>
