@@ -7,19 +7,104 @@ It enables NGOs to launch their programs in a chatbot format quickly, cost-effec
 
 - [Authentication and chat screen for the mobile app](https://github.com/glific/mobile/issues/1)
 
-|  Tech stack | React Native, Typescript  |  
-|---|---|
-| Issue link  | https://github.com/glific/mobile/issues/1  |  
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>
+          <tr>
+            <td>Tech Stack</td>
+            <td>React Native, Typescript</td>
+          </tr>
+          <tr>
+            <td>Issue Link</td>
+            <td>
+              <a
+                href="https://github.com/glific/mobile/issues/1  "
+                >glific/mobile/issues/1</a
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="">Milestones</a></td>
+          </tr>
+          <tr>
+            <td>Contributor Experience</td>
+            <td><a href="">Link</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
 
 - [Internal dashboard enhancements](https://github.com/glific/glific/issues/2790)
 
-|  Tech stack | Elixir, Liveview |  
-|---|---|
-| Issue link  | https://github.com/glific/glific/issues/2790  |  
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>
+          <tr>
+            <td>Tech Stack</td>
+            <td>
+                Elixir, Liveview
+            </td>
+          </tr>
+          <tr>
+            <td>Issue Link</td>
+            <td>
+              <a href="https://github.com/glific/glific/issues/2790"
+                >glific/glific/issues/2790</a
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="">Milestones</a></td>
+          </tr>
+          <tr>
+            <td>Contributor Experience</td>
+            <td><a href="">Link</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
 
 - [Integrate with a subscription based billing system](https://github.com/glific/glific/issues/2794)
 
-|  Tech stack | Elixir |  
-|---|---|
-| Issue link  | https://github.com/glific/glific/issues/2794  |  
-
+<dl>
+  <dd>
+    <dl>
+      <dd>
+        <table>
+          <tr>
+            <td>Tech Stack</td>
+            <td>
+                Elixir
+            </td>
+          </tr>
+          <tr>
+            <td>Issue Link</td>
+            <td>
+              <a href="https://github.com/glific/glific/issues/2794"
+                >glific/glific/issues/2794</a
+              >
+            </td>
+          </tr>
+          <tr>
+            <td>Contributions</td>
+            <td><a href="">Milestones</a></td>
+          </tr>
+          <tr>
+            <td>Contributor Experience</td>
+            <td><a href="">Link</a></td>
+          </tr>
+        </table>
+      </dd>
+    </dl>
+  </dd>
+</dl>
