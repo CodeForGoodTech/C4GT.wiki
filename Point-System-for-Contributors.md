@@ -55,7 +55,7 @@ Contributors will receive points based on some defined criteria as listed below.
 - Contributors can check their points by sharing this message **!my_points** with the C4GT Support Bot on Discord. 
 
 
-****Note**** - All tickets will be tagged with the complexity level 
+_Note- All tickets will be tagged with the complexity level_ 
 
 
 ## Contributor Badges
@@ -129,7 +129,7 @@ These badges can be earned by collecting DPG points. There are 5 levels and a ba
 </table>
  
 
-## Point-based rewards at each level**** 
+## Point-based rewards at each level
 <img width="1094" alt="Screenshot 2023-12-27 at 16 51 33" src="https://github.com/Code4GovTech/C4GT/assets/56133783/da6e3eae-ec26-456c-bfb8-2f7af9c4b262">
 
 
