@@ -58,7 +58,7 @@ Contributors will receive points based on some defined criteria as listed below.
 ****Note**** - All tickets will be tagged with the complexity level 
 
 
-## ****Contributor Badges**** 
+## Contributor Badges
 These badges can be earned by collecting DPG points. There are 5 levels and a badge at each level comes with multiple benefits from C4GT goodies, recognition, certificates, exclusive opportunities and more.
 
 <table>
@@ -129,11 +129,13 @@ These badges can be earned by collecting DPG points. There are 5 levels and a ba
 </table>
  
 
- ****Point-based rewards at each level**** 
-![****Point-based rewards at each level****](https://github.com/Code4GovTech/C4GT/assets/119072940/1dfe466f-1cc7-4fdc-8f2a-24e2dc5e8efd)
+## Point-based rewards at each level**** 
+<img width="1094" alt="Screenshot 2023-12-27 at 16 51 33" src="https://github.com/Code4GovTech/C4GT/assets/56133783/da6e3eae-ec26-456c-bfb8-2f7af9c4b262">
 
 
-## ****Activity Badges****
+
+
+## Activity Badges
 
 Some badges will be given to contributors basis of milestones achieved by them for eg: The first PR Request being accepted, sending messages on Discord & more. 
 
