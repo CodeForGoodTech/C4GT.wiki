@@ -1,15 +1,16 @@
-
-
+Here is the updated table with the detailed roles and responsibilities for mentors during the "Coding Period":
 
 | Phase | Date | Organization Administrators Responsibilities | Mentors Responsibilities |
 |-------|------|----------------------------------------------|-------------------------|
-| Mentor Finalization & Projects Listing | 31st Jan | 1.Select and finalize mentors. <br>2.Discuss projects ideas with mentors. | 1. Review issue template guidelines on the [GitHub Wiki](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation).<br>2. Install the [C4GT GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories.<br>3. Format existing or create new issue tickets using the [provided template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_form.yml).<br>4. Create a label 'DMP 2024' and tag all tickets.<br>5. Submit your issue tickets to C4GT team.|
-| Peer Review of Projects | 15th Feb | - | 1. Review and provide feedback on project submissions which is alotted to you by C4GT team by commenting there. |
-| Final Review of Projects and Feedback Incorporation | 15th Mar | Oversee feedback incorporation. Ensure projects meet standards. | 1. Need to update the tickets basis on the feedbacks. |
+| Mentor Finalization & Projects Listing | 31st Jan | 1. Select and finalize mentors.<br>2. Discuss project ideas with mentors. | 1. Review issue template guidelines on the [GitHub Wiki](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation).<br>2. Install the [C4GT GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories.<br>3. Format existing or create new issue tickets using the [provided template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_form.yml).<br>4. Create a 'DMP 2024' label and tag all tickets.<br>5. Submit your issue tickets to the C4GT team. |
+| Peer Review of Projects | 15th Feb | - | 1. Review and provide feedback on project submissions allotted to you by the C4GT team by commenting there. |
+| Final Review of Projects and Feedback Incorporation | 15th Mar | Oversee the incorporation of feedback. Ensure projects meet standards. | 1. Update the tickets based on the feedback received. |
+| Projects Open for Interested Contributors | 1st – 15th Apr | - | 1. Guide contributors and answer their questions.<br>2. Help them understand the projects and their scope. |
 | Submission of Proposals by the Contributors | 16th – 30th Apr | - | - |
 | Announcement of Selected Contributors | 25th May | Review proposals and select contributors. Announce selections. | - |
-| Project Setup, Inauguration & Bootcamp | 1st – 10th Jun | - | Aid in development setup. Conduct orientation and bootcamp. |
-| Coding Period | 11th Jun to 11th Sep | - | Provide guidance and code reviews. Ensure timeline adherence. |
-| DPG Dialogues | 10th Oct | Facilitate DPG dialogues. Provide program feedback. | Present and discuss project outcomes. |
-| Closure of the Program | 20th Sep | Evaluate program success. Provide certificates and acknowledgments. | Submit final reports. Discuss future involvement. |
+| Project Setup, Inauguration & Bootcamp | 1st – 10th Jun | - | 1. Ensure students can set up the complete project on their local machine.<br>2. Collaborate with students to break down the project into weekly milestones.<br>3. Instruct students to list their milestones on [C4GT Milestones](https://c4gt-milestones.vercel.app/).<br>4. Review and provide feedback on their milestone submissions.<br>5. Merge their milestone PRs on the [DMP Documentation repo](https://github.com/Code4GovTech/dmp-documentation). |
+| Coding Period | 11th Jun to 11th Sep | - | 1. Communicate availability and interaction expectations to contributors.<br>2. Inform the admin team as early as possible when mentoring capacity will be reduced (e.g., family, health, vacation).<br>3. Notify the admin team about issues with a contributor such as lack of communication, activity, visibility, or progress, as well as any Participant Agreement violations or if a mentor needs to step down.<br>4. Formally evaluate contributor participation and communicate with the admin team and the contributor before deciding on their continuation in the program.<br>5. Timely review of contributors' code to ensure quality parameters are met and merge their PRs in a timely manner. |
+| DPG Dialogues | 10th Oct | Facilitate DPG dialogues. Offer feedback on the program. | Present and engage in discussions on project outcomes. |
+| Closure of the Program | 20th Sep | Evaluate the program's success. Provide certificates and acknowledgments. | Submit final reports. Discuss potential for future involvement. |
 
+The "Coding Period" now includes comprehensive responsibilities for mentors, covering communication, mentorship capacity, issue resolution, formal evaluations, and code review processes.
