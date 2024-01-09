@@ -2,7 +2,7 @@
 | Phase | Date | Organization Administrators Responsibilities | Mentors Responsibilities |
 |-------|------|----------------------------------------------|-------------------------|
 | Mentor Finalization & Projects Listing | 31st Jan | 1. Select and finalize mentors.<br>2. Discuss project ideas with mentors. | 1. Review issue template guidelines on the [GitHub Wiki](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation).<br>2. Install the [C4GT GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories.<br>3. Format existing or create new issue tickets using the [provided template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_form.yml).<br>4. Create a 'DMP 2024' label and tag all tickets.<br>5. Submit your issue tickets to the C4GT team. |
-| Peer Review of Projects | 15th Feb | - | 1. Review and provide feedback on project submissions allotted to you by the C4GT team by commenting there. |
+| Peer Review of Projects | 15th Feb | - | 1. Review and provide feedback on project submissions allotted to you by the C4GT team by commenting on the tickets. |
 | Final Review of Projects and Feedback Incorporation | 15th Mar | Oversee the incorporation of feedback. Ensure projects meet standards. | 1. Update the tickets based on the feedback received. |
 | Projects Open for Interested Contributors | 1st – 15th Apr | - | 1. Guide contributors and answer their questions.<br>2. Help them understand the projects and their scope. |
 | Submission of Proposals by the Contributors | 16th – 30th Apr | - | - |
