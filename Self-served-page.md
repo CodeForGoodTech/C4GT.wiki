@@ -8,13 +8,13 @@ To kick off your contributions to C4GT community tickets, follow the steps below
 
 Refer to the following links to read about the Open Source world & become acquainted with GitHub, the tool that makes Open Source possible:
 
-[Introduction to Open Source](https://www.digitalocean.com/community/tutorials/what-is-open-source)
+* [Introduction to Open Source](https://www.digitalocean.com/community/tutorials/what-is-open-source)
 
-[Introduction to GitHub & Open Source Projects ](https://www.digitalocean.com/community/tutorial_series/an-introduction-to-open-source)
+* [Introduction to GitHub & Open Source Projects ](https://www.digitalocean.com/community/tutorial_series/an-introduction-to-open-source)
 
-[How to contribute to Open Source](https://opensource.guide/how-to-contribute/)
+* [How to contribute to Open Source](https://opensource.guide/how-to-contribute/)
 
-[How to use Git](https://www.digitalocean.com/community/cheatsheets/how-to-use-git-a-reference-guide)
+* [How to use Git](https://www.digitalocean.com/community/cheatsheets/how-to-use-git-a-reference-guide)
 
 ## Step 2: Let’s get started with C4GT issue tickets
 
@@ -24,34 +24,28 @@ Once you've honed your basics, learn how to solve projects listed in the C4GT co
 
 ## Step 3: Explore issue tickets on the C4GT website
 
-Go to the C4GT [website](https://www.codeforgovtech.in/community-program-projects)to explore the list of issue tickets posted by various organizations. The page will give a comprehensive outlook of the nature of the project & tech skills required to accomplish the project. Click on a ticket to learn more about it.
+Go to the C4GT [website](https://www.codeforgovtech.in/community-program-projects) to explore the list of issue tickets posted by various organizations. The page will give a comprehensive outlook of the nature of the project & tech skills required to accomplish the project. Click on a ticket to learn more about it.
 
 
 <img width="1308" alt="Screenshot 2024-01-12 at 13 56 37" src="https://github.com/Code4GovTech/C4GT/assets/56133783/16b2f642-e571-406a-a005-220f322befcf">
 
 <div align="center"><i><b>Figure:</b> Listed Issue Tickets</i></div>
 
-## Step 4: Let’s deep dive into a ticket**
+## Step 4: Let’s deep dive into a ticket
 
 Once you click on the issue ticket hyperlink, you’ll be directed to GitHub. GitHub is the actual interface for contributing. Understanding the ticket is vital to your contribution journey.
 
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.png). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.png "image_tooltip")
+<img width="1440" alt="Screenshot 2024-01-12 at 14 00 37" src="https://github.com/Code4GovTech/C4GT/assets/56133783/70344766-18c7-4753-affe-f23dc027ff38">
 
 <div align="center"><i><b>Figure:</b> Issue Ticket Description</i></div>
 
-## Step 5: Comment on the ticket to show interest**
+## Step 5: Comment on the ticket to show interest
 
 Once you’re done reading the ticket, you can comment on the ticket tagging [Shruti](https://github.com/Shruti3004) from the C4GT team & the respective mentor to show your interest. The mentors will respond & assign the ticket for you to work on.
 
-![alt_text](images/image3.png "image_tooltip")
+<img width="1440" alt="Screenshot 2024-01-12 at 14 02 36" src="https://github.com/Code4GovTech/C4GT/assets/56133783/c2a49f3d-e18b-4e1a-8f5e-87cb5a62330a">
 
-
-**Figure: **Commenting on a PR
+<div align="center"><i><b>Figure:</b> Commenting on a PR</i></div>
 
 ## Step 6: Watch the sessions taken by the organizations to better understand the ticket**
 
