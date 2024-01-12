@@ -103,3 +103,4 @@ We’ll be organizing weekly catch-ups with the mentors who are mentoring the is
 ## Step 8: Join C4GT discord server & link your GitHub
 
 Click [here](https://discord.com/invite/kUpcDHt3RK) to join the discord server & link your GitHub account. Linking is of paramount importance because your contributions are only tracked through the link. We follow a DPG Points-based model for incentives.  Read more about the DPG Points system & associated rewards [here](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors).
+
