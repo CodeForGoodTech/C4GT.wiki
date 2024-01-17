@@ -47,7 +47,7 @@ Once you’re done reading the ticket, you can comment on the ticket tagging [Sh
 
 <div align="center"><i><b>Figure:</b> Commenting on a PR</i></div>
 
-## Step 6: Watch the sessions taken by the organizations to better understand the ticket**
+## Step 6: Watch the sessions taken by the organizations to better understand the ticket
 
 Now you’re all set to dive deep into the world of C4GT community tickets. To contribute to these tickets, you can refer to the introductory videos by the relevant DPG / DPI builder & adopter organizations. The first video explains the organization’s background and the nature of the products they work on and the second video dives deep into the tickets that have been posted on the C4GT community.
 
