@@ -19,10 +19,10 @@ _Note: Please refer to the [DPG Readiness Framework](https://github.com/Code4Gov
 ## Example from Last Year's Projects 📃 
 
 
-| S.NO | Product Name               | Project                                      |
+| S.No | Product Name               | Project                                      |
 |------|----------------------------|----------------------------------------------|
 | 1    | ABDM        | [Help Map India Lab test names to the LOINC standard](https://github.com/kiranma72/loinc-india/issues/1)   |
-| 2    | Data Visualization Dashboard | Scope: 240 hours, Meta Data, Documentation   |
+| 2    | Avni | [Canned Analytics](https://github.com/avniproject/avni-product/issues/1334)   |
 | 3    | Community Chat Platform     | Scope: 240 hours, Meta Data, Documentation   |
 
 ***
