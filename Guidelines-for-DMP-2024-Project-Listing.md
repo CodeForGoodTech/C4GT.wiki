@@ -17,7 +17,7 @@ _Note: Please refer to the [DPG Readiness Framework](https://github.com/Code4Gov
 ***
 
 
-## Example from Last Year's Projects
+## Example from Last Year's Projects 📃 
 
 Here are some examples of successfully listed projects from last year:
 
