@@ -12,7 +12,7 @@ Projects are listed in the form of GitHub issue tickets. Your ticket should incl
 ### 3. **Documentation** 📝 
 Proper documentation of your project is essential. Make sure to include clear instructions, project outcomes, and guidance on getting started.
 
-_Note:Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework) to understand the key requirements for a product to ensure maximum open-source contributions._
+_Note: Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework) to understand the key requirements for a product to ensure maximum open-source contributions._
 
 
 ***
