@@ -37,8 +37,10 @@ Here are some examples of successfully listed projects from last year:
    - **Meta Data:** Project Name, Product Name, Organisation, GovTech Domain, Tech Skills, Mentor, Complexity, Category & Sub-category
    - **Documentation:** Wiki with detailed project architecture and API documentation.
 
-## Important Note
+***
 
-Ensure that your project adheres to the mentioned guidelines for a seamless listing process. If you have any queries or require assistance, feel free to reach out.
+## Important Note ℹ️ 
+
+Ensure that your project adheres to the mentioned guidelines for a seamless listing process. If you have any queries or require assistance, feel free to reach out to [C4GT Team](mailto:shruti@samagragovernance.in).
 
 Happy coding!
