@@ -16,25 +16,14 @@ _Note: Please refer to the [DPG Readiness Framework](https://github.com/Code4Gov
 
 ***
 
-
 ## Example from Last Year's Projects 📃 
 
-Here are some examples of successfully listed projects from last year:
 
-1. **Project Name:** XYZ Automation Tool
-   - **Scope:** 240 hours
-   - **Meta Data:** Product Name, Organisation, Tech Skills, Mentor, Complexity, Category & Sub-category
-   - **Documentation:** Comprehensive documentation on GitHub Wiki.
-
-2. **Project Name:** Data Visualization Dashboard
-   - **Scope:** 240 hours
-   - **Meta Data:** Project Name, Organisation, GovTech Domain, Tech Skills, Mentor, Complexity, Category & Sub-category
-   - **Documentation:** README.md with installation instructions and contribution guidelines.
-
-3. **Project Name:** Community Chat Platform
-   - **Scope:** 240 hours
-   - **Meta Data:** Project Name, Product Name, Organisation, GovTech Domain, Tech Skills, Mentor, Complexity, Category & Sub-category
-   - **Documentation:** Wiki with detailed project architecture and API documentation.
+| S.NO | Product Name               | Project                                      |
+|------|----------------------------|----------------------------------------------|
+| 1    | ABDM        | [Help Map India Lab test names to the LOINC standard](https://github.com/kiranma72/loinc-india/issues/1)   |
+| 2    | Data Visualization Dashboard | Scope: 240 hours, Meta Data, Documentation   |
+| 3    | Community Chat Platform     | Scope: 240 hours, Meta Data, Documentation   |
 
 ***
 
