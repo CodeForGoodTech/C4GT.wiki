@@ -23,7 +23,7 @@ _Note: Please refer to the [DPG Readiness Framework](https://github.com/Code4Gov
 |------|----------------------------|----------------------------------------------|
 | 1    | ABDM        | [Help Map India Lab test names to the LOINC standard](https://github.com/kiranma72/loinc-india/issues/1)   |
 | 2    | Avni | [Canned Analytics](https://github.com/avniproject/avni-product/issues/1334)   |
-| 3    | Community Chat Platform     | Scope: 240 hours, Meta Data, Documentation   |
+| 3    | Quiz Creator     | [An interface to create quiz session for the Avanti Fellows Quiz Engine](https://github.com/avantifellows/quiz-creator/issues/1)   |
 
 ***
 
