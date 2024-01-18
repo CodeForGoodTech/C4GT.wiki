@@ -1,4 +1,3 @@
-# Guidelines for DMP 2024 Project Listing
 
 Welcome to C4GT! To ensure consistency and clarity in project listings, please adhere to the following guidelines.
 
