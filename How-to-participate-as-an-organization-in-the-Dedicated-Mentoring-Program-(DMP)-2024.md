@@ -10,4 +10,6 @@
 | Coding Period | `11th Jun - 11th Sep` | 1. Maintain regular communication with mentors during the coding period.<br>2. Ensure adequate and appropriate mentoring coverage, throughout the coding period. | 1. Communicate availability and set interaction expectations with contributors.<br>2. Communicate regularly, at least twice a week, providing constructive feedback.<br>3. Monitor contributors' progress and keep them informed of their status.<br>4. Re-evaluate the project scope with contributors if significantly ahead of or behind schedule.<br>5. Review contributor code, ensure it meets quality standards, and merge PRs as in when raised.<br><br>**Mid-point & End-point Reviews**<br>1. Attend the mid-point and end-point reviews conducted by external reviewers for assessing the progress on the projects.<br>2. Provide the feedback for the contributor basis on its quality of contributions and overall performance.|
 | Closure of the Program | `20th Sep` | 1. Ensure that all PRs have been reviewed and merged and the evaluation of the contributor has been done so that their final stipend payment can be released. | 1. Merge all PRs after review. |
 
-_Note: Projects are listed in the form of issue tickets on GitHub_
+_Note: Projects are listed in the form of issue tickets on GitHub._
+
+
