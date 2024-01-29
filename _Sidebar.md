@@ -64,8 +64,8 @@
     - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
 
 ## Open Community Projects
-  - Orgnaization & Mentors
-    - How to participate as an organisation
+  - Organization & Mentors
+    - How to participate as an organization
     - [Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
     - [Guidelines for project listing](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)
   - Contributors
@@ -73,14 +73,16 @@
     - [Get started with your open-source contributions](https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions)
     - [Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
-
       - Update our frequency *(30th of every month we’ll look at a leaderboard)*
   - College Chapters
     - What is College Chapter
     - What is the structre
     - (Same content as College Chapter page)
+
 ## Standards and Frameworks
-    -
+  - [DPG Contribution Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework)
+
+
 
 ## [C4GT Community Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
 
@@ -90,7 +92,6 @@
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Ticket-Taxonomy">Ticket Taxonomy</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation">Guidelines for ticket creation</a>
   - <a href="https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt.md">Ticket Issue Template</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework">DPG Contribution Readiness Framework</a>
 
 #### Guidelines for contributors
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor">How to participate as a contributor</a>
