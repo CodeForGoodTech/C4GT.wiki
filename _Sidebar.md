@@ -57,7 +57,7 @@
     - Demo Videos
   - Orgnaisation & Mentors
     - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
-    - Project Evaluation Parameters
+    - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
   - Contributors
     - Process of participating in mentoring program
        - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
