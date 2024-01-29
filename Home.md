@@ -6,7 +6,8 @@ World’s first open-source community of communities around Digital Public Goods
 As defined by the Digital Public Goods Alliance, Digital Public Goods are open-source software, data, AI models, standards, and content that adhere to privacy standards, other applicable laws, tech best practices, do no harm by design, and help attain the Sustainable Development Goals.
 
 
-### Examples of DPGs (logos below to be shown followed by a brief description. If a user hovers over the logo, a detailed description to be shown)
+### Examples of DPGs 
+(logos below to be shown followed by a brief description. If a user hovers over the logo, a detailed description to be shown)
 
 DIVOC 
 Brief - Open source platform for large-scale vaccination credentialing
