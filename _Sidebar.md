@@ -49,13 +49,13 @@
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
     </details>
 
-    - Milestones
+    - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
-    - Bootcamp
+    - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
   - 2022
     - Timeline
     - Projects
-    - Milestones
+    - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
   - Orgnaisation & Mentors
     - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
@@ -65,7 +65,7 @@
        - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
     - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
 
-### **Open Community Projects**
+### Open Community Projects
   - Orgnaization & Mentors
     - How to participate as an organisation
     - [Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
