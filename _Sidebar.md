@@ -59,13 +59,11 @@
     - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024)
     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
   - Contributors
-    - Process of participating in mentoring program
-       - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
-    - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
+    - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
 
 ## Open Community Projects
   - Organization & Mentors
-    - How to participate as an organization
+    - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation">How to participate as an organization</a>   
     - [Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
     - [Guidelines for project listing](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)
   - Contributors
