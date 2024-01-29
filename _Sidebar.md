@@ -3,7 +3,6 @@
 ## **Dedicated Mentoring Program**
   - 2024 (Website)
   - 2023
-    - Timeline
     - <details>
         <summary>
           Products
@@ -53,7 +52,6 @@
     - Demo Videos
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
   - 2022
-    - Timeline
     - Projects
     - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
