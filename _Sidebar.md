@@ -46,7 +46,8 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/WarpSQL">WarpSQL</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
-    </details><br>
+    </details>
+
     - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
@@ -70,11 +71,9 @@
     - [Get started with your open-source contributions](https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions)
     - [Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
-      - Update our frequency *(30th of every month we’ll look at a leaderboard)*
   - College Chapters
     - What is College Chapter
     - What is the structre
-    - (Same content as College Chapter page)
 
 ## Standards and Frameworks
   - [DPG Contribution Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework)
