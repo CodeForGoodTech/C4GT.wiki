@@ -87,3 +87,4 @@ The following guidelines will apply for interview evaluation.
   **Criteria No.**  | **Main Bucket** |**Sub-Bucket to consider** |
   ------------| ------------------------------ |-----------------------------
   1           | Mentor interaction qualitative feedback  |Cultural fit - Comfort of working with the project<br>Technical knowledge and expertise<br>Depth of thinking - Quality of questions asked/Oral articulation
+
