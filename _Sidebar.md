@@ -7,7 +7,6 @@
         <summary>
           Products
         </summary>
-     
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">ABDM</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Avni">Avni</a>
@@ -51,12 +50,13 @@
     - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
+
   - 2022
     - Projects
     - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
   - Orgnaisation & Mentors
-    - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024)
+    - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024">Roles & Responsibilities</a>   
     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
   - Contributors
     - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
