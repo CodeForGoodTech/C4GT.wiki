@@ -1,26 +1,11 @@
 # Code for GovTech (C4GT)
 
-World’s first open-source community of communities around Digital Public Goods (DPG) and Digital Public Infrastructure (DPI) 
+World’s first open-source community of communities around Digital Public Goods (DPG) and Digital Public Infrastructure (DPI). Code for GovTech (C4GT) has been introduced as India's first program, aimed at creating a community that can build and contribute to global Digital Public Goods (DPGs). 
+
 
 ### What are Digital Public Goods?
 As defined by the Digital Public Goods Alliance, Digital Public Goods are open-source software, data, AI models, standards, and content that adhere to privacy standards, other applicable laws, tech best practices, do no harm by design, and help attain the Sustainable Development Goals.
 
-
-### Examples of DPGs 
-(logos below to be shown followed by a brief description. If a user hovers over the logo, a detailed description to be shown)
-
-DIVOC 
-Brief - Open source platform for large-scale vaccination credentialing
-
-MOSIP 
-Brief - Open-source mobile biometric authentication platform 
-
-Beckn
-Brief - Protocol enabling creation of open, peer-to-peer, decentralized networks for economic transactions.
-
-
-
-Code for GovTech (C4GT) has been introduced as India's first program, aimed at creating a community that can build and contribute to global Digital Public Goods (DPGs). 
 
 <div align="Center"><img src="https://static.wixstatic.com/media/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png/v1/fill/w_2266,h_2168,al_c,q_95,usm_0.66_1.00_0.01,enc_auto/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png" height ="500" align="Center"/><br>
 </div>
