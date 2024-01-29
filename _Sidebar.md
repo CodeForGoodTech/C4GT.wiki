@@ -57,18 +57,18 @@
           Projects
         </summary>
 
-        - <a href="https://github.com/Samagra-Development/Code-X/wiki/UCI-Web-Channel">UCI Web Channel</a>
-        - <a href="https://github.com/Samagra-Development/Code-X/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/UCI-Signal-Integration">UCI Signal Integration</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Centralised-Access-Control">Centralised Access Control</a>
-        - <a href="https://github.com/Samagra-Development/Code-X/wiki/Competency-Passbook">Competency Passbook</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Low-code-Admin-Console">Low-code Admin Console</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Workflow-Management">Workflow Management</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Machine-Learning-Platform">Machine Learning Platform</a>
-        - <a href="https://github.com/Samagra-Development/Code-X/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Doc-Generator">Doc Generator</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Web-Channel">UCI Web Channel</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Signal-Integration">UCI Signal Integration</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Centralised-Access-Control">Centralised Access Control</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Competency-Passbook">Competency Passbook</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Low-code-Admin-Console">Low-code Admin Console</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Workflow-Management">Workflow Management</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Machine-Learning-Platform">Machine Learning Platform</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Yet-Another-URL-Shortener-(YAUS)">URL Shortener (YAUS)</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Doc-Generator">Doc Generator</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a>
         - <a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a>
         - <a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a>
