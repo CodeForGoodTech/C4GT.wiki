@@ -1,5 +1,44 @@
 ### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
+- **Dedicated Mentoring Program**
+    - 2024 (Website)
+        - *Note: will be updated on 1st Apr*
+    - 2023
+        - Timeline
+        - Projects
+        - Milestones
+        - Demo Videos
+        - Bootcamp
+    - 2022
+        - Timeline
+        - Projects
+        - Milestones
+        - Demo Videos
+    - Orgnaisation & Mentors
+        - [[Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
+        - Project Evaluation Parameters
+    - Contributors
+        - Process of participating in mentoring program
+            - [[What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
+        - [[Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
+    - Bootcamp
+- **Open Community Projects**
+    - Orgnaization & Mentors
+        - How to participate as an organisation
+        - [[Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
+        - [[Guidelines for](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation) project listing
+    - Contributors
+        - Community Platform for ticket exploration
+        - Process for contribution (Video) self served page
+        - Leaderboard & Point System (How to get incentive)
+            - Update our frequency *(30th of every month we’ll look at a leaderboard)*
+- College Chapters
+    - What is College Chapter
+    - What is the structre
+    - (Same content as College Chapter page)
+- **Standards and Frameworks**
+    -
+
 ## [C4GT Community Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
 
 #### Guidelines for organisations
