@@ -1,12 +1,13 @@
 ## [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
-## **Dedicated Mentoring Program**
+## Dedicated Mentoring Program
   - 2024 (Website)
   - 2023
     - <details>
         <summary>
           Products
         </summary>
+
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">ABDM</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/AI-tools">AI Tools</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Avni">Avni</a>
@@ -45,18 +46,15 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/WarpSQL">WarpSQL</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
-    </details>
-
+    </details><br>
     - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
-
   - 2022
     - Projects
     - [Milestones](https://c4gt-milestones.vercel.app/)
     - Demo Videos
-
-  - Orgnaisation & Mentors
+  - Organization & Mentors
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024">Roles & Responsibilities</a>   
     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
   - Contributors
