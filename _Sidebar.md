@@ -2,7 +2,6 @@
 
 ### **Dedicated Mentoring Program**
   - 2024 (Website)
-    - *Note: will be updated on 1st Apr*
   - 2023
     - Timeline
     - <details>
