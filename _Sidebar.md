@@ -71,9 +71,11 @@
     - [Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
     - [Guidelines for project listing](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)
   - Contributors
-    - Community Platform for ticket exploration
+    - [Community Platform](https://www.codeforgovtech.in/community-program-projects)
     - Process for contribution (Video) self served page
-    - Leaderboard & Point System (How to get incentive)
+    - [Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)
+    - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
+
       - Update our frequency *(30th of every month we’ll look at a leaderboard)*
   - College Chapters
     - What is College Chapter
@@ -95,8 +97,6 @@
 #### Guidelines for contributors
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-a-contributor">How to participate as a contributor</a>
   - <a href="https://github.com/Code4GovTech/C4GT/wiki/Guidelines-for-a-quality-PR">Guidelines for a quality PR</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors">Point System for contributors</a>
-  - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
 
 #### MoM
 
