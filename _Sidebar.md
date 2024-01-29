@@ -69,8 +69,8 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Doc-Generator">Doc Generator</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Shiksha-Postgres-Adapter">Shiksha Postgres Adapter</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/CMS-and-Announcements-Module-for-Shiksha">Shiksha CMS and Announcements Module</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a>
-        - <a href="https://github.com/Samagra-Development/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a>
+        - <a href="https://github.com/Code4GovTech/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a>
     </details>
 
