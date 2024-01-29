@@ -81,7 +81,7 @@
 ## Standards and Frameworks
   - [DPG Contribution Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework)
 
-
+<! --
 
 ## [C4GT Community Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
 
@@ -142,4 +142,6 @@ Organisations
 - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Meetings">Meetings</a>
 
 ### <a href="mailto:admin@samagragovernance.in">Contact and Information</a>
+
+ -- !>
     
