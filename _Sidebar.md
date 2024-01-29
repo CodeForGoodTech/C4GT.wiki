@@ -1,6 +1,6 @@
-### [Home](https://github.com/Code4GovTech/C4GT23/wiki)
+## [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
-### **Dedicated Mentoring Program**
+## **Dedicated Mentoring Program**
   - 2024 (Website)
   - 2023
     - Timeline
@@ -65,7 +65,7 @@
        - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
     - [Roles & Responsibilities](https://github.com/Code4GovTech/C4GT/wiki/Mentor:-Roles-&-Responsibilities)
 
-### Open Community Projects
+## Open Community Projects
   - Orgnaization & Mentors
     - How to participate as an organisation
     - [Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
@@ -81,7 +81,7 @@
     - What is College Chapter
     - What is the structre
     - (Same content as College Chapter page)
-### Standards and Frameworks
+## Standards and Frameworks
     -
 
 ## [C4GT Community Program](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Program)
