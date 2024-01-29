@@ -72,7 +72,7 @@
     - [Guidelines for project listing](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)
   - Contributors
     - [Community Platform](https://www.codeforgovtech.in/community-program-projects)
-    - Process for contribution (Video) self served page
+    - [Get started with your open-source contributions](https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions)
     - [Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
 
