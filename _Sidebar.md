@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
 ## Dedicated Mentoring Program
-  - 2024 (Website)
+  - 2024 (_To be Updated_)
   - 2023
     - <details>
         <summary>
@@ -49,7 +49,6 @@
     </details>
 
     - [Milestones](https://c4gt-milestones.vercel.app/)
-    - Demo Videos
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
   - 2022
     - <details>
@@ -75,7 +74,6 @@
     </details>
 
     - [Milestones](https://c4gt-milestones.vercel.app/)
-    - Demo Videos
   - Organization & Mentors
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024">Roles & Responsibilities</a>   
     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
