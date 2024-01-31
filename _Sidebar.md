@@ -48,7 +48,7 @@
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
     </details>
 
-    - [Milestones](https://c4gt-milestones.vercel.app/)
+    - [Milestones](https://c4gt-milestones.vercel.app/docs/2023/)
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
   - 2022
     - <details>
@@ -73,7 +73,7 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a>
     </details>
 
-    - [Milestones](https://c4gt-milestones.vercel.app/)
+    - [Milestones](https://c4gt-milestones.vercel.app/docs/2022/)
   - Organization & Mentors
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024">Roles & Responsibilities</a>   
     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
