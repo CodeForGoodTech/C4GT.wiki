@@ -104,4 +104,4 @@ We’ll be organizing weekly catch-ups with the mentors who are mentoring the is
 
 Click [here](https://discord.com/invite/kUpcDHt3RK) to join the discord server & link your GitHub account. Linking is of paramount importance because your contributions are only tracked through the link. We follow a DPG Points-based model for incentives.  Read more about the DPG Points system & associated rewards [here](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors).
 
-https://komarev.com/ghpvc/?username=Code4GovTech
+<img src="https://komarev.com/ghpvc/?username=Code4GovTech" />
