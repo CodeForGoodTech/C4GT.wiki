@@ -98,7 +98,7 @@ Now you’re all set to dive deep into the world of C4GT community tickets. To c
 
 ## Step 7: Join the weekly connects conducted by organizations with mentors
 
-We’ll be organizing weekly catch-ups with the mentors who are mentoring the issue tickets. Do join these calls to interact with the mentors & clarify your doubts. We’ll keep you notified about the weekly connects on our discord server. Here’s the[ channel](https://discord.gg/Zd25HsBE) for it.
+We’ll be organizing weekly catch-ups with the mentors who are mentoring the issue tickets. Do join these calls to interact with the mentors & clarify your doubts. We’ll keep you notified about the weekly connects on our discord server. Here’s the[ channel](https://discord.gg/bXk7DQ83bm) for it.
 
 ## Step 8: Join C4GT discord server & link your GitHub
 
