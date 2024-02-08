@@ -11,8 +11,7 @@ C4GT is a one-of-its-kind initiative that aims to build a sustainable ecosystem 
 
 C4GT has conducted two rounds of the Dedicated Mentoring Program (DMP) since 2022. The DMP is India's first annual mentoring & coding program focussed on Digital Public Goods / Digital Public Infrastructure. The selected contributors (can be students or working professionals) get an opportunity to contribute to critical tech building blocks while receiving 1:1 mentorship from a dedicated mentor. They work closely with DPG / DPI builders or adopter organizations on real-world problem statements that have a population-scale social impact and receive a monetary stipend. Participants also receive a one lakh stipend for 240 hours of coding over three months. The program grew tenfold in 2023. 
 
-#### Ongoing Community
+#### Open Community Projects
 
 The Community Program is focused on building a long-term open-source community by enabling DPG organizations to list their DPG-related problem statements and access a wide community of contributors who can solve these problem statements. The goal is to build a community of 25000+ contributors in the next 3 years. 
 
-#### College Chapters
