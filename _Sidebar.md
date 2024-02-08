@@ -92,7 +92,7 @@
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
   - College Chapters
     - What is College Chapter
-    - What is the structre
+    - [Structure](https://github.com/Code4GovTech/C4GT/wiki/Structure-of-College-Chapter)
 
 ## Standards and Frameworks
   - [DPG Contribution Readiness Framework](https://docs.google.com/document/d/1ze6zwJFOuS8F33kiFa6surFu_iPlC1hFNj5_G01mmjA/edit?usp=sharing)
