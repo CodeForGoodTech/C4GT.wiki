@@ -91,7 +91,7 @@
     - [Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
   - College Chapters
-    - What is College Chapter
+    - [What is College Chapter](https://github.com/Code4GovTech/C4GT/wiki/College-Chapter)
     - [Structure](https://github.com/Code4GovTech/C4GT/wiki/Structure-of-College-Chapter)
 
 ## Standards and Frameworks
