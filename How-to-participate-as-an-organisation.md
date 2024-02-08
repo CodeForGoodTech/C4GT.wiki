@@ -22,16 +22,13 @@ Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4
 
 ### Submitting projects to the community program 
 
-* ****Step 1: Review issue template Guidelines**** - Refer to the [guidelines](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation) on the C4GT GitHub Wiki to enable auto listing and easy discoverability of your ticket in the C4GT Community. Also please review the [project types](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples) with which you can tag your projects.
+* ****Step 1 : Install the C4GT GitHub App**** - Please install this [GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories so that we can access your repositories and track the C4GT community ticket to make it automatically discoverable for the community. 
 
-* ****Step 2 : Install the C4GT GitHub App**** - Please install this [GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories so that we can access your repositories and track the C4GT community ticket to make it automatically discoverable for the community. 
-
-* ****Step 3 : Format existing/create new issue tickets**** - Use this [issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_form.yml) to update existing or create new tickets that you want listed in the C4GT Community. The consistency of this template will improve the experience of the community to explore and comprehend your tickets. Please refer to the [Ticket Creation Guidelines](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation) while creating/updating tickets
-
+* ****Step 2 : Format existing/create new issue tickets**** - Use this [issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_form.yml) to update existing or create new tickets that you want listed in the C4GT Community. The consistency of this template will improve the experience of the community to explore and comprehend your tickets. 
        Note - For existing tickets that are being updated as per the format. Please create a label called 'C4GT Community' and tag all tickets 
        with that label. This is key to making the tickets automatically discoverable. 
 
-* ****Step 4 : View your ticket on the C4GT Community**** - All projects with the shared taxonomy once tagged to C4GT will be automatically listed on our C4GT Community for contributors to discover on the [Community Projects Listing Page](https://www.codeforgovtech.in/community-program-projects)
+* ****Step 3 : View your ticket on the C4GT Community**** - All projects with the shared taxonomy once tagged to C4GT will be automatically listed on our C4GT Community for contributors to discover on the [Community Projects Listing Page](https://www.codeforgovtech.in/community-program-projects)
 You can view the ticket and drive any communication/clarification with interested community members on your respective Discord product channel.
 
 
