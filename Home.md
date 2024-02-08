@@ -15,7 +15,7 @@ C4GT has conducted two rounds of the Dedicated Mentoring Program (DMP) since 202
 
 The Community Program is focused on building a long-term open-source community by enabling DPG organizations to list their DPG-related problem statements and access a wide community of contributors who can solve these problem statements. 
 
-### Standards & Frameworks
+#### Standards & Frameworks
 
 C4GT aims to leverage a deep standard’s first approach to provide a platform for continuous collaboration between organizations and contributors that enhances contribution readiness for organizations, better aligns incentives for contributors with those of organizations, and eases cross-platform discovery through standard issue templates for issues. 
 
