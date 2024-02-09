@@ -17,4 +17,3 @@ C4GT is a one-of-its-kind initiative that aims to build a sustainable ecosystem 
 #### Standards & Frameworks
 
 C4GT aims to leverage a deep standard’s first approach to provide a platform for continuous collaboration between organizations and contributors that enhances contribution readiness for organizations, better aligns incentives for contributors with those of organizations, and eases cross-platform discovery through standard issue templates for issues. 
-
