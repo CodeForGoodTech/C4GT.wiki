@@ -19,7 +19,7 @@
 
 - <details>
         <summary>
-          <a>How can you boost your chances of getting selected as a contributor to Dedicated Mentoring Program (DMP) 2024 by 25%?</a>
+          <a>How can you boost your chances of getting selected as a contributor to DMP 2024?</a>
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions">Contribute to tickets in C4GT's open community to boost selection chances to DMP 2024 as a contributor by 25%</a>   
         </summary>
   - 2023
