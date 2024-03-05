@@ -6,9 +6,9 @@
         <summary>
           What is Code for GovTech's Dedicated Mentoring Program (DMP) 2024?
 
-- <a href="https://www.codeforgovtech.in/c4gt-2024">C4GT's DMP 2024</a>  </summary> is an experiential learning opportunity for technology enthusiasts across the globe who are passionate about technology. Participants will solve population-scale problems, work on live open-source projects and drive impact, while being mentored closely by experienced industry practitioners.
-       
-- Timeline 
+- <a href="https://www.codeforgovtech.in/c4gt-2024">C4GT's DMP 2024</a>  </summary> 
+ <summary>
+- Timeline  </summary> 
   - Applications open for contributors on Unstop on April 8, 2024
   - Applications close for contributors on Unstop on May 1, 2024
   - Results declared for selected contributors on Unstop on May 25, 2024
@@ -18,9 +18,7 @@
 
 - <details>
         <summary>
-          <a>How can you boost your chances of getting selected as a contributor to DMP 2024?</a>
-    
-- Contribute to tickets in <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions"> C4GT's open community </a> to boost selection chances to DMP 2024 by 25%  
+          <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions"> Boost selection chances by 25% </a>
         </summary>
   - 2023
     - <details>
