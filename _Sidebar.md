@@ -9,17 +9,17 @@
         </summary>
 
   <summary>
-## Timeline
+Timeline <a>
   - [Applications for contributors to submit project proposals open on Unstop on April 8, 2024]
   - [Applications for contributors to submit project proposals close on Unstop on May 1, 2024]
   - [Results declared for selected cohort of contributors on Unstop on May 25, 2024]
   - [Coding period kick-starts on June 11, 2024 ]
-  - [Coding period ends on September 11, 2024 ]
+  - [Coding period ends on September 11, 2024 ]</a>
  </summary>
 
 - <details>
         <summary>
-          How can you boost your chances of getting selected as a contributor to Dedicated Mentoring Program (DMP) 2024 by 25%?
+          <a>How can you boost your chances of getting selected as a contributor to Dedicated Mentoring Program (DMP) 2024 by 25%?</a>
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions">Contribute to tickets in C4GT's open community to boost selection chances to DMP 2024 as a contributor by 25%</a>   
         </summary>
   - 2023
