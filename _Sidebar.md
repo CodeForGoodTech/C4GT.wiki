@@ -3,9 +3,7 @@
 ## Dedicated Mentoring Program
   - 2024 
   - <details>
-        <summary>
-  <a href="https://www.codeforgovtech.in/c4gt-2024">What is C4GT's DMP 2024</a>  </summary> 
-
+      <a href="https://www.codeforgovtech.in/c4gt-2024">What is C4GT's DMP 2024</a>  
  - Timeline  
    - Applications open for contributors on Unstop on April 8, 2024
    - Applications close for contributors on Unstop on May 1, 2024
