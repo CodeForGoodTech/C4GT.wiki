@@ -20,7 +20,7 @@
         <summary>
           <a>How can you boost your chances of getting selected as a contributor to DMP 2024?</a>
     
-- Contribute to tickets in <a> href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions"> C4GT's open community </a> to boost selection chances to DMP 2024 by 25%  
+- Contribute to tickets in <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions"> C4GT's open community </a> to boost selection chances to DMP 2024 by 25%  
         </summary>
   - 2023
     - <details>
