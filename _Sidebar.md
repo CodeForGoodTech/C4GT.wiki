@@ -5,7 +5,7 @@
     - <details>
         <summary>
            - <a href="https://www.codeforgovtech.in/c4gt-2024">About C4GT's DMP 2024</a>  
-       
+       </summary>
       
 
            - Timeline  
@@ -15,6 +15,7 @@
              - Coding period kick-starts on June 11, 2024 
              - Coding period ends on September 11, 2024 
    
+           <summary>
            - <a href="https://github.com/Code4GovTech/C4GT/wiki/Boost-Selection-Chances-by-25%">Boost selection chances by 25%</a>
          </summary>  
      
