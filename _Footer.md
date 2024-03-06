@@ -1,1 +1,1 @@
-<p align="center">Copyright &copy; 2023 | All Rights Reserved</p>
+<p align="center">Copyright &copy; 2024 | All Rights Reserved</p>
