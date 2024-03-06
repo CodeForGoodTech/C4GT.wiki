@@ -10,10 +10,9 @@
        - Coding period kick-starts on June 11, 2024 
        - Coding period ends on September 11, 2024 
 
-- <details>
-        <summary>
+   - <details>
           <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions"> Boost selection chances by 25% </a>
-        </summary>
+        
 
   - 2023
     - <details>
