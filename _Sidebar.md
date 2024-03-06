@@ -4,9 +4,9 @@
  - 2024
     - <details>
         <summary>
-           - <a href="https://www.codeforgovtech.in/c4gt-2024">About C4GT's DMP 2024</a>  
+           <a href="https://www.codeforgovtech.in/c4gt-2024">About C4GT's DMP 2024</a>  
           </summary>
-   
+   </details>
            - Timeline  
              - Applications open for contributors on Unstop on April 8, 2024
              - Applications close for contributors on Unstop on May 1, 2024
@@ -16,7 +16,7 @@
  
            - <a href="https://github.com/Code4GovTech/C4GT/wiki/Boost-Selection-Chances-by-25%">Boost selection chances by 25%</a>
         
-</details>
+
 
   - 2023
     - <details>
