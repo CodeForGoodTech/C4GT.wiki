@@ -5,8 +5,8 @@
     - <details>
         <summary>
            - <a href="https://www.codeforgovtech.in/c4gt-2024">What is C4GT's DMP 2024</a>  
-        </summary>
-        <summary>
+        
+        
   
            - Timeline  
              - Applications open for contributors on Unstop on April 8, 2024
@@ -14,8 +14,8 @@
              - Results declared for selected contributors on Unstop on May 25, 2024
              - Coding period kick-starts on June 11, 2024 
              - Coding period ends on September 11, 2024 
-   </summary>
-   <summary>
+  
+ 
           <a href="https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions"> Boost selection chances by 25% </a>
 </summary>
         
