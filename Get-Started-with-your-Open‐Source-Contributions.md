@@ -30,7 +30,7 @@ You’ll be able to see the “Verified Contributor” badge _(check on Roles & 
 
 ## Step 3: Let’s get started with C4GT issue projects
 
-Once you've honed your basics, learn how to solve projects listed in the C4GT community in the form of issue projects on GitHub by our partner organizations. Gain clarity on everything you need to know about how to contribute to the projects by watching the hands-on GitHub workshop below:
+Once you've honed your basics, learn how to solve projects listed in the C4GT community in the form of issue projects on GitHub by our partner organizations. _Please note that the video is only for a tutorial on how the process of PR merger is executed. There's no need to create a beginner ticket._ Gain clarity on everything you need to know about how to contribute to the projects by watching the hands-on GitHub workshop below:
 
 [How to get started on C4GT issue projects?](https://drive.google.com/file/d/1F8Wh7g24GPkfRKLZYOx4te3nfrZUMOkK/view?usp=sharing)
 
