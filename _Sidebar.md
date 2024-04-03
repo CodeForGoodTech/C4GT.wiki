@@ -60,6 +60,7 @@
     </details>
 
     - [Milestones](https://c4gt-milestones.vercel.app/docs/2023/)
+    - [Projects List](https://github.com/Code4GovTech/C4GT/wiki/2024-DMP-Projects)
     - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
   - 2022
     - <details>
