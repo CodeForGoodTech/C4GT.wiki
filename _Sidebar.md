@@ -2,7 +2,7 @@
 
 ## Dedicated Mentoring Program
  - 2024
-    - <a href="https://github.com/Code4GovTech/C4GT/wiki/2024-DMP-Projects">Project List</a>
+    - <a href="https://github.com/Code4GovTech/C4GT/wiki/Dedicated-Mentoring-Program-%E2%80%90-2024-Project-List">Project List</a>
     - <a href="https://www.codeforgovtech.in/c4gt-2024">About C4GT's DMP 2024</a>  
     - Timeline  
       - Applications open for contributors on Unstop on April 8, 2024
