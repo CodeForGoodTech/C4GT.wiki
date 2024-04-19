@@ -77,3 +77,4 @@ Do you want to turbocharge your career by contributing to **live open-source pro
 | 69 | Mojaloop    |  Mojaloop   | PISP demo app for Mojaloop  | [Link](https://github.com/mojaloop/project/issues/3859)  |Angular, JavaScript, Microservices, Node.js, React, TypeScript, UI/UX/Design | Sam Kummary, James Bush | @elnyry-sam-k | 
 | 70 | Mojaloop    |  Mojaloop   | Mojaloop participation tools enhancement  | [Link](https://github.com/mojaloop/project/issues/3861)  |CI/CD, DevOps, Docker, JavaScript, Microservices, Node.js, React | Sam Kummary, James Bush | @elnyry-sam-k | 
 | 71 | Mojaloop    |  Mojaloop   | Mojaloop GitHub metrics  | [Link](https://github.com/mojaloop/project/issues/3862)  |ACI/CD, DevOps, JavaScript, Node.js | Sam Kummary, James Bush | @elnyry-sam-k | 
+| 72 | Sugar Labs   |  Sugar   | Sugar on Raspberry Pi  | [Link](https://github.com/sugarlabs/DMP/issues/15)  |Debugging, Python | Walter Bender | @walterbender | 
