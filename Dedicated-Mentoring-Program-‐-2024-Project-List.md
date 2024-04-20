@@ -78,3 +78,14 @@ Do you want to turbocharge your career by contributing to **live open-source pro
 | 70 | Mojaloop    |  Mojaloop   | Mojaloop participation tools enhancement  | [Link](https://github.com/mojaloop/project/issues/3861)  |CI/CD, DevOps, Docker, JavaScript, Microservices, Node.js, React | Sam Kummary, James Bush | @elnyry-sam-k | 
 | 71 | Mojaloop    |  Mojaloop   | Mojaloop GitHub metrics  | [Link](https://github.com/mojaloop/project/issues/3862)  |ACI/CD, DevOps, JavaScript, Node.js | Sam Kummary, James Bush | @elnyry-sam-k | 
 | 72 | Sugar Labs   |  Sugar   | Sugar on Raspberry Pi  | [Link](https://github.com/sugarlabs/DMP/issues/15)  |Debugging, Python | Walter Bender | @walterbender | 
+| 73 | eGovernments Foundation  |  Digit  | Voice-Based Form Filling Component for Flutter to Enhance Digital Access to Public Services   | [Link](https://github.com/egovernments/Digit-Core/issues/371)  |Flutter, Java Spring Boot | Ramkrishna Sahoo | @Taherabharmal | 
+| 74 | eGovernments Foundation  |  Digit  | QR Code-Enabled Form Submission Component for Flutter: Simplifying Digital Interactions   | [Link](https://github.com/egovernments/Digit-Core/issues/372)  |Flutter, Java Spring Boot | Naveen J | @Taherabharmal |
+| 75 | eGovernments Foundation  |  Digit  | Open source GIS tool for planning of water harvesting/recharging zones and appropriate structures in Indian cities    | [Link](https://github.com/egovernments/Digit-Core/issues/373)  |Creative and Innovative mindset
+Proficient knowledge of Geographic Information Systems (GIS)
+Programming Languages Python, JavaScript/Java
+Spatial Database Management like PostGIS, SQLite etc
+Data Integration and Analysis
+UI/UX design skills for creating user-friendly interfaces
+Documentation, Communication
+Scalability and Performance Optimization
+Security and Privacy Considerations | Aniket Talele| @Taherabharmal |
