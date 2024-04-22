@@ -92,3 +92,6 @@ Do you want to turbocharge your career by contributing to **live open-source pro
 | 84 | Tattle  |  Uli | Uli | [Link](https://github.com/tattle-made/Uli/issues/544)  |DExpress.js, Jest, JavaScript, React, RESTful APIs| Denny | @dennyabrain |
 | 85 | Project Tech4Dev |  Dalgo | Admin Console for Dalgo | [Link](https://github.com/DalgoT4D/DDP_backend/issues/561)  |Python, Django, JavaScript, NextJS| Rohit Chatterjee | @fatchat |
 | 86 | Samagra X  |  Stencil | Stencil - CMS Integration | [Link](https://github.com/SamagraX-Stencil/ui-templates/issues/83)  |ReactJS, TypeScript| Chakshu Gautam | @ChakshuGautam @prtkjakhar|
+| 87 | Samagra X  |  WrapSQL | Support for Dynamically Built Images | [Link](https://github.com/Samagra-Development/WarpSQL/issues/141)  |Docker,Github Actions| Chakshu Gautam | @ChakshuGautam @prtkjakhar|
+| 88 | Samagra X  |  Bharat SahAIyak | Pen Testing Framework | [Link](https://github.com/BharatSahAIyak/security/issues/1)  |Linux - Internals, Networking, Github Actions| Chakshu Gautam | @ChakshuGautam @singhalkarun|
+| 89 | Samagra X  |  Bharat SahAIyak | Knowledge Graph Visualisation | [Link](https://github.com/BharatSahAIyak/kg-markdown-enhancer/issues/13)  |React, TypeScript, Docker, Frontend Development, Graph Database, Neo4J| Chakshu Gautam | @ChakshuGautam @KDwevedi|
