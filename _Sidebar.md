@@ -108,7 +108,7 @@
     - [Structure](https://github.com/Code4GovTech/C4GT/wiki/Structure-of-College-Chapter)
 
 ## Standards and Frameworks
-  - [DPG Contribution Readiness Framework](https://docs.google.com/document/d/1ze6zwJFOuS8F33kiFa6surFu_iPlC1hFNj5_G01mmjA/edit?usp=sharing)
+  - [DPG Contribution Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework)
 
 
 
