@@ -104,3 +104,4 @@ Do you want to turbocharge your career by contributing to **live open-source pro
 | 96 | MeitY | Karmayogi  |  Chat Interface for iGOT | [Link](https://github.com/Code4GovTech/DMP-2024-Coding-Projects/issues/1 )  |  Tech stack agnostic | Deepdarshan | @deepdarshan21 |
 | 97 | MeitY | Karmayogi  |  SCORM, xAPI, Tincan Player and Telemetry | [Link](https://github.com/Code4GovTech/DMP-2024-Coding-Projects/issues/2)  |  Tech stack agnostic | Rajnish Kumar |  |
 | 98 | MeitY | Karmayogi  |  Content Management System for iGOT Karmayogi | [Link](https://github.com/Code4GovTech/DMP-2024-Coding-Projects/issues/3)  |  Tech stack agnostic | Anushka Bhandari | @Anushkabh |
+| 99 | MeitY | Karmayogi  |  Communications Console for SMS, WhatsApp, and Emails | [Link](https://github.com/Code4GovTech/DMP-2024-Coding-Projects/issues/4)  |  Tech stack agnostic | Mohit Bhat | @mbcse |
