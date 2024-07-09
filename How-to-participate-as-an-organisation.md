@@ -26,14 +26,12 @@ Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4
 
 * ****Step 2 : Format existing/create new issue tickets**** - Use this [issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_community.yml) to update existing or create new tickets that you want listed in the C4GT Community. The consistency of this template will improve the experience of the community to explore and comprehend your tickets. 
 Note - For all tickets that are being updated/added as per the format. Please create a label called `C4GT Community` and tag all tickets with that label. This is key to making the tickets automatically discoverable. In addition to this label, kindly also add one or more of `C4GT Bounty`, `C4GT Coding`, `C4GT Design`, `C4GT Mentorship` and/or `C4GT Advisory` depending on the kind of ticket for this. For example, if you wish to upload a coding related ticket that has a bounty amount attached to it, add the labels `C4GT Community`, `C4GT Coding` & `C4GT Bounty` to it.
-
 For design, mentorship and advisory tickets we require a 1 to 1 mapping for tickets and contributors. For the same, we request you to make a copy of this [google form](https://docs.google.com/forms/d/18EPdoqBUFS6lRoQQbRKKjTvzA711nNTdmU8jinKTXWs/edit) in your own drive and attach a link to it in the issue ticket for contributors to fill in. This way you will be able to see all the applications that come in and assign it to the selected contributor. 
 
 * ****Step 3 : View your ticket on the C4GT Community**** - All projects with the shared taxonomy once tagged to C4GT will be automatically listed on our C4GT Community for contributors to discover on the [Community Projects Listing Page](https://www.codeforgovtech.in/community-program-projects)
 You can view the ticket and drive any communication/clarification with interested community members on your respective Discord product channel.
 
 * ****Step 4 : Ensuring the correct contributor gets C4GT points**** - C4GT Community Coding Projects work on the concept of "first merge gets the points". What this means is that the ticket is free for all - anyone can raise Pull Requests (PRs). The points are automatically given to the first person whose PR gets merged by the organization.
-
 C4GT Community Design, Mentorship and Advisory Tickets have 1 to 1 mapping of project to contributor. After going through the applications received in the google form attached to the ticket, you will have to assign the ticket to the selected contributor on Github and close the ticket. Please inform the C4GT team of who has been chosen and if they successfully complete the project, we will award them the points.
 
 
