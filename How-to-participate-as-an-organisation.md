@@ -16,7 +16,7 @@
 * ****Update Documentation****- Ensure product documentation is up to date & easy to comprehend
 * ****Engage Contributors****- Be proactive, and engage on tickets & the community 
 * ****Incentivise Contributors**** - Consider paying contributors per ticket, and providing learning opportunities, certificates, and possible employment opportunities. 
-* ****Build Product Awareness****- Accumulate DPG points by sharing more projects and having them closed through the community. 
+* ****Build Product Awareness****- Feel free to use our [Discord channel](https://discord.gg/5q2S8PWUdh) to build awareness around your product so that contributors can connect with your vision. This will lead to a higher number of contributions. 
 
 Please refer to the [DPG Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Readiness-Framework) to understand the key requirements for a product to ensure maximum open-source contributions. 
 
