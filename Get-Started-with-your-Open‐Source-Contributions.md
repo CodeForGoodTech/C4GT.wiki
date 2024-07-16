@@ -58,7 +58,7 @@ Once you click on the issue ticket hyperlink, you’ll be directed to GitHub. Gi
 
 ## Step 6: Comment on the ticket to show interest and raise a PR or draft PR directly
 
-Once you’re done reading the ticket, you can comment on the ticket tagging [Amit ](https://github.com/amit-s19/)or [Abhishek](https://github.com/Y3ABHISHEK) from the C4GT team & the respective mentor to show your interest. If you’re confident about the solution, please raise a draft PR directly to showcase your solution. _It's always better to coordinate with the mentors on Discord before beginning work on the projects._
+Once you’re done reading the ticket, you can comment on the ticket tagging [Vedant](https://github.com/VedantKhairnar) from the C4GT team & the respective mentor to show your interest. If you’re confident about the solution, please raise a draft PR directly to showcase your solution. _It's always better to coordinate with the mentors on Discord before beginning work on the projects._
 
 <p align="center">
 <image src="https://github.com/Code4GovTech/C4GT/assets/148191191/db68df42-2750-46c4-9586-20cbcd313368" width="500"></image>
