@@ -1,7 +1,3 @@
-### Augtoberfest: A Month-Long Open Source Challenge 🎉
-
-------------------------------------------------
-
 ### What is #Augtoberfest24? 🌟
 
 Augtoberfest is a month-long initiative designed to energize our open source community and drive contributions to Digital Public Goods (DPG) and Digital Public Infrastructure (DPI) projects. Inspired by the popular Hacktoberfest, this event aims to increase contribution volume, expand our developer community, and enhance partner engagement.
