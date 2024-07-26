@@ -109,7 +109,7 @@
     - [Structure](https://github.com/Code4GovTech/C4GT/wiki/Structure-of-College-Chapter)
 
 ## Augtoberfest
-    - <a href="">Augtoberfest Contributor Guide</a>
+    - <a href="https://github.com/Code4GovTech/C4GT/wiki/Augtoberfest:-A-Month%E2%80%90Long-Open-Source-Challenge">Augtoberfest Contributor Guide</a>
 
 
 ## Standards and Frameworks
