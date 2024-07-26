@@ -108,6 +108,10 @@
     - [What is College Chapter](https://github.com/Code4GovTech/C4GT/wiki/College-Chapter)
     - [Structure](https://github.com/Code4GovTech/C4GT/wiki/Structure-of-College-Chapter)
 
+## Augtoberfest
+    - <a href="">Augtoberfest Contributor Guide</a>
+
+
 ## Standards and Frameworks
   - [DPG Contribution Readiness Framework](https://github.com/Code4GovTech/C4GT/wiki/DPG-Contribution-Readiness-Framework)
 
