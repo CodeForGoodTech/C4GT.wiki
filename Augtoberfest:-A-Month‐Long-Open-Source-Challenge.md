@@ -15,7 +15,7 @@ We're offering a range of exciting prizes to reward your contributions:
 -   **Low-tier contributions:** Tee/Mug + Stickers 👕☕️
 -   **Medium-tier contributions:** Bottle + Stickers 🥤
 -   **High-tier contributions:** Gaming Mouse/Mechanical Keyboard + Stickers 🖱️⌨️
--   **Special Recognition:** Top contributors (considering total points earned during the competition period) will receive additional rewards and recognition. 🌟
+-   **Special Recognition:** Top contributors (considering total points earned during the competition period) will receive a free ticket to DPG Dialogues. 🌟
 
 ### Why Participate? 🤔
 
