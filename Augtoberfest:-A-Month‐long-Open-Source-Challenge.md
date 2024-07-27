@@ -1,28 +1,28 @@
 ### What is #Augtoberfest24? 🌟
 
-Augtoberfest is a month-long initiative designed to energize our open source community and drive contributions to Digital Public Goods (DPG) and Digital Public Infrastructure (DPI) projects. Inspired by the popular Hacktoberfest, this event aims to increase contribution volume, expand our developer community, and enhance partner engagement.
+Augtoberfest is a month-long initiative designed to energize the C4GT open source community and drive contributions to Digital Public Goods (DPG) and Digital Public Infrastructure (DPI)--projects that are creating population scale impact. Inspired by the popular Hacktoberfest, this challenge aims to increase contribution volume, expand the C4GT developer community, and enhance partner engagement.
 
 ### How it Works 🤔
 
--   **Contribute:** Dive into open issues within our partner organizations' DPG and DPI projects. 💻
--   **Earn Rewards:** Every contribution earns you some goodies based on complexity. 🎁
--   **Climb the Leaderboard:** Compete with other developers, get points, and top the leaderboard. 📈
+-   **Contribute:** Dive into open issues listed by the DPG/DPI builders organizations 💻
+-   **Earn Rewards:** Every contribution earns you some goodies based on complexity of the issues 🎁
+-   **Climb the Leaderboard:** Compete with other developers, get points, and top the leaderboard 📈
 
 ### Prizes 🏆
 
 We're offering a range of exciting prizes to reward your contributions:
 
--   **Low-tier contributions:** Tee/Mug + Stickers 👕☕️
--   **Medium-tier contributions:** Bottle + Stickers 🥤
--   **High-tier contributions:** Gaming Mouse/Mechanical Keyboard + Stickers 🖱️⌨️
--   **Special Recognition:** Top contributors (considering total points earned during the competition period) will receive a free ticket to [DPG Dialogues](https://youtu.be/gomsMcSIeMo?feature=shared). 🌟
+-   **Low complexity contributions:** Tee/Mug + Stickers 👕☕️
+-   **Medium complexity contributions:** Bottle + Stickers 🥤
+-   **High complexity contributions:** Gaming Mouse/Mechanical Keyboard + Stickers 🖱️⌨️
+-   **Special Recognition:** Top contributors (considering total points earned during the challenge period) will receive a free ticket to [DPG Dialogues](https://youtu.be/gomsMcSIeMo?feature=shared). 🌟
 
 ### Why Participate? 🤔
 
--   **Learn and Grow:** Expand your skillset and gain valuable experience. 📚
--   **Give Back:** Contribute to projects that make a positive impact. ❤️
--   **Connect:** Collaborate with fellow developers and build your network. 🤝
--   **Win Prizes:** Earn cool swag for your efforts. 🎁
+-   **Learn and Grow:** Expand your skillset and gain valuable experience 📚
+-   **Give Back:** Contribute to projects that make a positive impact ❤️
+-   **Connect:** Collaborate with fellow developers and build your network 🤝
+-   **Win Prizes:** Earn cool swag for your efforts 🎁
 
 ### Join Us! 🎉
 
@@ -60,4 +60,4 @@ We invite developers of all levels to participate in Augtoberfest. Let's come to
 
 -   **Can I participate if I'm not a professional developer?** Absolutely! Contributors of all skill levels are welcome. 🎉
 -   **Can I form a team with other participants?** No, individual contribution is expected, however if you want to form a team and contribute, reach out to C4GT team. 👥
--   **How will the winners be contacted?** Winners will be contacted via the issue thread or via mail/discord and announced on the event platform. 📧
+-   **How will the winners be contacted?** Winners will be contacted via the issue thread or via mail/Discord and announced on the event platform. 📧
