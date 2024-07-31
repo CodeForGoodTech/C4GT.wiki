@@ -33,7 +33,7 @@ We invite developers of all levels to participate in Augtoberfest. Let's come to
 ### Important Links 🔗
 
 - [Issue List](https://www.codeforgovtech.in/community-program-projects/) 📋
-- [Leaderboard - To be updated]() 🏆
+- [Leaderboard](https://dashboard.c4gt.samagra.io/public/dashboard/7666af71-2283-4d7c-8a55-f7ebc031e670) 🏆
 - [Discord](https://discord.gg/jsBssSNZzN) 💬
 
 ### FAQ ❓
