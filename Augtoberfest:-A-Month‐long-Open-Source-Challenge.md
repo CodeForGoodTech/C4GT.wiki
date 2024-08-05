@@ -4,6 +4,7 @@ Augtoberfest is a month-long initiative designed to energize the C4GT open sourc
 
 ### How it Works 🤔
 
+-   **Register:** Register for the event by authorising yourself on [C4GT Discord Server](https://discord.gg/jsBssSNZzN)
 -   **Contribute:** Dive into open issues listed by the DPG/DPI builders organizations 💻
 -   **Earn Rewards:** Every contribution earns you some goodies based on complexity of the issues 🎁
 -   **Climb the Leaderboard:** Compete with other developers, get points, and top the leaderboard 📈
