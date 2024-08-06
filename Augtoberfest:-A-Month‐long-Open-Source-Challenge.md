@@ -17,6 +17,7 @@ We're offering a range of exciting prizes to reward your contributions:
 -   **Medium complexity contributions:** Bottle + Stickers 🥤
 -   **High complexity contributions:** Gaming Mouse/Mechanical Keyboard + Stickers 🖱️⌨️
 -   **Special Recognition:** Top contributors (considering total points earned during the challenge period) will receive a free ticket to [DPG Dialogues](https://youtu.be/gomsMcSIeMo?feature=shared). 🌟
+-  **Certificate** for every contribution.🏆
 
 ### Why Participate? 🤔
 
