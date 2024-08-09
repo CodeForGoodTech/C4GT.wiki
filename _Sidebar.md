@@ -11,7 +11,7 @@
       - Results declared for selected contributors on Unstop on May 25, 2024
       - Coding period kick-starts on June 11, 2024 
       - Coding period ends on September 11, 2024 
-    - <a href="https://github.com/Code4GovTech/C4GT/wiki/Boost-Selection-Chances-by-25%">Boost selection chances by 25%</a>
+    - <a href="https://milestones.c4gt.samagra.io/docs/2024/">Milestones</a>
         
 
 
