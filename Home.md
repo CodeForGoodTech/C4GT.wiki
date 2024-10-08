@@ -9,7 +9,7 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 
 #### Dedicated Mentoring Program
 
-Code for GovTech (C4GT) has conducted three rounds of its Dedicated Mentoring Program (DMP) since 2022, providing students and professionals the chance to work on population-scale tech projects with the guidance of expert mentors. Participants tackle real-world problems with DPG builders and adopters. In 2024, C4GT introduced a product usability and design track, focused on enhancing product accessibility, open to design students or those with 0-2 years of professional experience. 
+Code for GovTech (C4GT) has conducted three rounds of its [Dedicated Mentoring Program (DMP)](https://codeforgovtech.in/dedicated_mentoring_program/) since 2022, providing students and professionals the chance to work on population-scale tech projects with the guidance of expert mentors. Participants tackle real-world problems with DPG builders and adopters. In 2024, C4GT introduced a product usability and design track, focused on enhancing product accessibility, open to design students or those with 0-2 years of professional experience. 
 
 #### Open Community Projects
 The C4GT Community Projects Listing page offers a diverse selection of projects focused on Digital Public Goods (DPGs), Digital Public Infrastructure (DPI), and Tech for Good, catering to various domains, complexities, and skill levels. Individuals can explore these opportunities to contribute meaningfully while advancing their technical skills. By joining the community on Discord and visiting the website, contributors can engage with projects and participate in a gamified, incentives-based platform designed to encourage impactful contributions through technology.
