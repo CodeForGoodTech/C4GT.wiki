@@ -89,7 +89,8 @@
     - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
 
 ## C4GT Community Campaigns
-> hi
+* [Community Campaign 1](https://docs.google.com/document/d/1TfF6Mp8zuznZ-LBzXJCcxqC1XtiTpNYXxbog1ByYA-E/edit?tab=t.0)
+
 
 ## Open Community Projects
   - Organization & Mentors
