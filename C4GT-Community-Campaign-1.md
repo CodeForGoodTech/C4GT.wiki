@@ -1,1 +1,7 @@
 The Application Form for this community campaign can be found [here](https://forms.gle/8xJtt1LMCfVuQdYk9).
+
+# Project List
+
+| #   | Organization                               | Product                                  | Project                                                                                     | Ticket Link                                                                                     | Tech Skills Required                                                                                                                  | Bounty Amount (in INR)     | Expected Duration      |
+|-----|--------------------------------------------|------------------------------------------|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------|---------------------|-----------------------|
+| 1  | ONDC    | ONDC compliant adaptors for Shopify ecommerce platform | ONDC compliant adaptors for Shopify ecommerce platform  | [Link](https://github.com/ONDC-Official/shopify-adaptor/issues/2)  | Angular, CI/CD, DevOps, Django, Docker, GraphQL, JavaScript, JWT, Node.js, OAuth, React, RESTful APIs, SQL, Testing Library, UI/UX/Design | 50,000  | 3 months   |
