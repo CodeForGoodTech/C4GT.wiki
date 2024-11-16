@@ -1,0 +1,1 @@
+The Application Form for this community campaign can be found [here](https://forms.gle/8xJtt1LMCfVuQdYk9).
