@@ -5,15 +5,15 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 <div align="Center"><img src="https://static.wixstatic.com/media/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png/v1/fill/w_2266,h_2168,al_c,q_95,usm_0.66_1.00_0.01,enc_auto/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png" height ="500" align="Center"/><br>
 </div>
 
-How It Works 🛠️
-1. Join the Community: Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 (Link to discord)
-2. Choose Your Project: Find a project that matches your skill level and interests from our Open community projects list. 🔍(link to projects page)
-3. Contribute & Collaborate: Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
-4. Earn & Learn: Gain experience, earn swag, and make an impact with every contribution! 🏆
+##How It Works 🛠️
+1. ##Join the Community: Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 (Link to discord)
+2. ##Choose Your Project: Find a project that matches your skill level and interests from our Open community projects list. 🔍(link to projects page)
+3. ##Contribute & Collaborate: Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
+4. ##Earn & Learn: Gain experience, earn swag, and make an impact with every contribution! 🏆
 
-Initiatives by C4GT
+##Initiatives by C4GT
 
-- >Dedicated Mentoring Program (DMP): An annual internship program pairing contributors with mentors for high-impact DPG projects, designed to accelerate learning while contributing to high-impact projects 🤝
+- >##Dedicated Mentoring Program (DMP): An annual internship program pairing contributors with mentors for high-impact DPG projects, designed to accelerate learning while contributing to high-impact projects 🤝
   
 - >DPG Dialogues: A yearly forum that gathers the DPG/DPI ecosystem to celebrate achievements, share insights, and align on future directions for impactful collaboration. 🎉
 
