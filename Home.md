@@ -8,8 +8,8 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 **How It Works 🛠️**
 1. **[Join the Community: ](https://discord.com/invite/V3Aa9qk4Wt):** Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 (Link to discord)
 2. **[Choose Your Project: ](https://codeforgovtech.in/community-program-projects/)** Find a project that matches your skill level and interests from our Open community projects list. 🔍(link to projects page)
-3. **Contribute & Collaborate: ** Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
-4. **Earn & Learn: ** Gain experience, earn swag, and make an impact with every contribution! 🏆
+3.**Contribute & Collaborate:** Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
+4. **Earn & Learn:** Gain experience, earn swag, and make an impact with every contribution! 🏆
 
 **Initiatives by C4GT**
 
@@ -23,13 +23,13 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 
 - >**City Chapters & Community Meetups:** Tailored events in key cities like Delhi and Bengaluru to facilitate professional networking, peer learning, and project engagement among community members. 🌆
 
-Why Contribute to C4GT? 🌟
+**Why Contribute to C4GT?** 🌟
 
-- >Learn & Grow: Enhance your technical skills and gain exposure to impactful DPG projects. 📚
-- >Network & Connect: Collaborate with a diverse community of developers, mentors, and industry leaders. 🤝
-- >Make an Impact: Contribute to open-source projects that make a difference at a population scale. 🌍
+- >**Learn & Grow:** Enhance your technical skills and gain exposure to impactful DPG projects. 📚
+- >**Network & Connect:** Collaborate with a diverse community of developers, mentors, and industry leaders. 🤝
+- >**Make an Impact:** Contribute to open-source projects that make a difference at a population scale. 🌍
 
-Ready to Start? 🚀
+**Ready to Start?** 🚀
 
 Sign up, explore our projects, and make your mark on the future of open-source for public good! Join us on Discord and start contributing today. 🎉
 
