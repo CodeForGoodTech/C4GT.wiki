@@ -6,22 +6,22 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 </div>
 
 **How It Works 🛠️**
-1. **[Discord Invite](https://discord.com/invite/V3Aa9qk4Wt):** Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 (Link to discord)
-2. **[Projects Page](https://codeforgovtech.in/community-program-projects/)** Find a project that matches your skill level and interests from our Open community projects list. 🔍(link to projects page)
-3. **Contribute & Collaborate:** Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
-4. **Earn & Learn:** Gain experience, earn swag, and make an impact with every contribution! 🏆
+1. **[Join the Community: ](https://discord.com/invite/V3Aa9qk4Wt):** Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 (Link to discord)
+2. **[Choose Your Project: ](https://codeforgovtech.in/community-program-projects/)** Find a project that matches your skill level and interests from our Open community projects list. 🔍(link to projects page)
+3. **Contribute & Collaborate: ** Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
+4. **Earn & Learn: ** Gain experience, earn swag, and make an impact with every contribution! 🏆
 
 **Initiatives by C4GT**
 
-- >[DMP](https://codeforgovtech.in/dedicated_mentoring_program/) An annual internship program pairing contributors with mentors for high-impact DPG projects, designed to accelerate learning while contributing to high-impact projects 🤝
+- >**Dedicated Mentoring Program (DMP):** An annual internship program pairing contributors with mentors for high-impact DPG projects, designed to accelerate learning while contributing to high-impact projects 🤝
   
-- >[DPG-D](https://codeforgovtech.in/dpg-dialogues/) A yearly forum that gathers the DPG/DPI ecosystem to celebrate achievements, share insights, and align on future directions for impactful collaboration. 🎉
+- >**DPG Dialogues:** A yearly forum that gathers the DPG/DPI ecosystem to celebrate achievements, share insights, and align on future directions for impactful collaboration. 🎉
 
-- >[CLP](https://codeforgovtech.in/home/campus-leaders-program/) A vibrant network of student leaders from top universities dedicated to growing the C4GT community and promoting engagement with DPG contributions. 📚
+- >**Campus Leader Program:** A vibrant network of student leaders from top universities dedicated to growing the C4GT community and promoting engagement with DPG contributions. 📚
 
-- >Community Managers Program: A volunteering opportunity that offers hands-on experience in Developer Relations and Community Management.🌟
+- >**Community Managers Program:** A volunteering opportunity that offers hands-on experience in Developer Relations and Community Management.🌟
 
-- >City Chapters & Community Meetups: Tailored events in key cities like Delhi and Bengaluru to facilitate professional networking, peer learning, and project engagement among community members. 🌆
+- >**City Chapters & Community Meetups:** Tailored events in key cities like Delhi and Bengaluru to facilitate professional networking, peer learning, and project engagement among community members. 🌆
 
 Why Contribute to C4GT? 🌟
 
