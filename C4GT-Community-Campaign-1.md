@@ -8,6 +8,8 @@ Who can apply?
 
 The **Application Form** for this community campaign can be found **[here](https://forms.gle/8xJtt1LMCfVuQdYk9)**. The application form has a link to the proposal template which you can use to construct a well-thought out project proposal (compulsory).
 
+**Applications shut on the 25th of November.**
+
 You can apply to upto 3 projects as Preference 1, Preference 2 & Preference 3 - however, you will be selected for at max one project. You will be assigned your project basis your preference order in case you are selected for multiple projects.
 
 **Do not ask process related questions about how to apply and who to contact in the above ticket. The only questions allowed are about technical aspects of the project itself.**
