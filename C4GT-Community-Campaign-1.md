@@ -1,4 +1,14 @@
-The Application Form for this community campaign can be found [here](https://forms.gle/8xJtt1LMCfVuQdYk9).
+If you're interested in creating **population-scale impact** while earning a stipend of **upto INR 50,000** then the C4GT Community Campaign is the fit for you!
+
+Who can apply?
+1. ex-Dedicated Mentoring Program Contributors, whether it's from the 2022, 2023 or 2024 edition.
+2. C4GT Open Community Contributors who have scored more than 20 C4GT points.
+3. C4GT Campus Leaders.
+4. Contributors from Tech Communities that have a partnership with C4GT.
+
+The **Application Form** for this community campaign can be found **[here]**(https://forms.gle/8xJtt1LMCfVuQdYk9). The application form has a link to the proposal template which you can use to construct a well-thought out project proposal (compulsory).
+
+You can apply to upto 3 projects as Preference 1, Preference 2 & Preference 3 - however, you will be selected for at max one project. You will be assigned your project basis your preference order in case you are selected for multiple projects.
 
 # Project List
 
