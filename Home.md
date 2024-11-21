@@ -17,6 +17,7 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 </div>
 
 
+
 **How It Works 🛠️**
 1. **[Join the Community:](https://discord.com/invite/V3Aa9qk4Wt)** Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 
 2. **[Choose Your Project:](https://codeforgovtech.in/community-program-projects/)** Find a project that matches your skill level and interests from our Open community projects list. 🔍
