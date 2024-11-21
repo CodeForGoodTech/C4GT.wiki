@@ -35,3 +35,7 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 
 Sign up, explore our projects, and make your mark on the future of open-source for public good! Join us on Discord and start contributing today. 🎉
 
+Checkout our DPG State of the Community Report (DPG SCoRe) 👉🏻 https://github.com/Code4GovTech/DPG-SCoRe
+
+Visit our Website🌐 👉🏻 https://www.codeforgovtech.in/
+
