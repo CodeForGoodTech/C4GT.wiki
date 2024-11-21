@@ -1,16 +1,23 @@
 ## [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
 ## Dedicated Mentoring Program
- - 2024
+ - <details>
+    <summary>
+      2024
+    </summary>
+    
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/Dedicated-Mentoring-Program-%E2%80%90-2024-Project-List">Coding Projects List</a>
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/Dedicated-Mentoring-Program-2024-%E2%80%90-Design-Projects-List">Design Projects List</a>
     - <a href="https://www.codeforgovtech.in/c4gt-2024">About C4GT's DMP 2024</a>  
     - <a href="https://milestones.c4gt.samagra.io/docs/2024/">Milestones</a>
-        
+   </details> 
 
+  - <details>
+     <summary>
+       2023
+     </summary>
 
-  - 2023
-    - <details>
+     - <details>
         <summary>
           Products
         </summary>
@@ -53,17 +60,21 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/WarpSQL">WarpSQL</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Workflow">Workflow</a>
         - <a href="https://github.com/Code4GovTech/C4GT23/wiki/Yaus">Yaus</a>
-    </details>
+       </details>
 
-    - [Milestones](https://c4gt-milestones.vercel.app/docs/2023/)
-    - [Projects List](https://github.com/Code4GovTech/C4GT/wiki/2024-DMP-Projects)
-    - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
-  - 2022
-    - <details>
-        <summary>
-          Projects
-        </summary>
+      - [Milestones](https://c4gt-milestones.vercel.app/docs/2023/)
+      - [Projects List](https://github.com/Code4GovTech/C4GT/wiki/2024-DMP-Projects)
+      - [Bootcamp](https://github.com/Code4GovTech/C4GT/wiki/Bootcamp-Sessions)
+   </details>
 
+  - <details>
+     <summary>
+       2022
+     </summary>
+         <details>
+          <summary>
+            Projects
+          </summary> 
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Web-Channel">UCI Web Channel</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Signal-Integration">UCI Signal Integration</a>
@@ -79,33 +90,54 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a>
+      </details>
+
+     - [Milestones](https://c4gt-milestones.vercel.app/docs/2022/)
     </details>
 
-    - [Milestones](https://c4gt-milestones.vercel.app/docs/2022/)
-  - Organization & Mentors
-    - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program-(DMP)-2024">Roles & Responsibilities</a>   
-    - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
-  - Contributors
-    - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
+   - <details>
+     <summary>
+       Organization & Mentors
+     </summary>
+     
+     - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program- 
+      (DMP)-2024">Roles & Responsibilities</a>
 
+     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
+     </details>
+   - <details>
+     <summary>
+       Contributors
+     </summary>
+     
+      - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
+     </details>
 ## C4GT Community Campaigns
 * [Community Campaign 1](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Campaign-1)
 
 
 ## Open Community Projects
-  - Organization & Mentors
-    - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation">How to participate as an organization</a>   
-    - [Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)
-    - [Guidelines for project listing](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)
-  - Contributors
-    - [Community Platform](https://www.codeforgovtech.in/community-program-projects)
-    - [Get started with your open-source contributions](https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions)
-    - [Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)
-    - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
-  - College Chapters
-    - [What is College Chapter](https://github.com/Code4GovTech/C4GT/wiki/College-Chapter)
-    - [Structure](https://github.com/Code4GovTech/C4GT/wiki/Structure-of-College-Chapter)
-
+  - <details>
+     <summary>
+       Organization & Mentors
+     </summary>
+      
+      - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organisation">How to participate as an organization</a>   
+      - <a>[Types of projects & examples](https://github.com/Code4GovTech/C4GT/wiki/Types-of-projects-&-examples)</a>
+      - <a>[Guidelines for project listing](https://github.com/Code4GovTech/C4GT/wiki/Guidelines-Ticket-Creation)</a>
+    
+    </details> 
+  - <details>
+     <summary>
+       Contributors
+     </summary>
+       
+       - <a>[Community Platform](https://www.codeforgovtech.in/community-program-projects)</a>
+       - <a>[Get started with your open-source contributions](https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions)</a>
+       - <a>[Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)</a>
+       - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
+  
+    </details> 
 ## Augtoberfest
 
   - [Augtoberfest Contributor Guide](https://github.com/Code4GovTech/C4GT/wiki/Augtoberfest:-A-Month%E2%80%90Long-Open-Source-Challenge)
