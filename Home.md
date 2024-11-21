@@ -1,6 +1,11 @@
 # Code for GovTech (C4GT)
 
 World’s first active open-source community around DPGs for sustainable DPI implementations.
+
+
+<div align="Center"><img src="https://static.wixstatic.com/media/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png/v1/fill/w_2266,h_2168,al_c,q_95,usm_0.66_1.00_0.01,enc_auto/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png" height ="500" align="Center"/><br>
+</div>
+
 <div align="center">
   <a href="https://discord.com/invite/V3Aa9qk4Wt" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
@@ -11,9 +16,6 @@ World’s first active open-source community around DPGs for sustainable DPI imp
   </a>
 </div>
 
-
-<div align="Center"><img src="https://static.wixstatic.com/media/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png/v1/fill/w_2266,h_2168,al_c,q_95,usm_0.66_1.00_0.01,enc_auto/060b0c_8029055ce0074bfaa4bb6d9f1c2c33d2~mv2.png" height ="500" align="Center"/><br>
-</div>
 
 **How It Works 🛠️**
 1. **[Join the Community:](https://discord.com/invite/V3Aa9qk4Wt)** Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 
@@ -48,15 +50,5 @@ Sign up, explore our projects, and make your mark on the future of open-source f
 Checkout our DPG State of the Community Report (DPG SCoRe) 👉🏻 https://github.com/Code4GovTech/DPG-SCoRe
 
 Visit our Website🌐 👉🏻 https://www.codeforgovtech.in/
-
-<div align="center">
-  <a href="https://discord.com/invite/V3Aa9qk4Wt" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-
-<a href="https://www.linkedin.com/company/code-for-govtech/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-</div>
 
 
