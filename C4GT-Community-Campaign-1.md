@@ -8,7 +8,7 @@ Who can apply?
 
 The **Application Form** for this community campaign can be found **[here](https://forms.gle/8xJtt1LMCfVuQdYk9)**. The application form has a link to the proposal template which you can use to construct a well-thought out project proposal (compulsory).
 
-**Applications for projects marked as "Applications Open" shut on 1st December and Applications for projects marked as "Applications Closed" are shut as of 26th November. The Coding Period starts in the second week of December.**
+**Applications for projects marked as "Applications Open" shut on 1st December and Applications for projects marked as "Applications Closed" have shut as of 26th November. The Coding Period starts in the second week of December.**
 
 You can apply to upto 3 projects as Preference 1, Preference 2 & Preference 3 - however, you will be selected for at max one project. You will be assigned your project basis your preference order in case you are selected for multiple projects.
 
