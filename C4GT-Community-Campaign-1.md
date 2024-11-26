@@ -36,8 +36,9 @@ You can apply to upto 3 projects as Preference 1, Preference 2 & Preference 3 - 
 
 Collaborate with Government is an initiative that empowers students and coding enthusiasts to contribute their skills to real-world government projects. By collaborating on key digital initiatives, participants play a vital role in shaping the future of e-governance in India. The mission is to bridge the gap between education and practical application, allowing young developers to work on impactful projects that directly improve public services and infrastructure.
 
-* Join the movement to revolutionize e-governance.
-* Contribute your skills to real government projects, earn recognition, and become a Digital Champion of India.
+* Open for Students, Developers, and Coding Enthusiasts
+* Contribute your skills to real government projects like DigiLocker, UMANG, Diksha, MyScheme & UX4G.
+* Earn recognition and become a Digital Champion of India!
 * Have an opportunity to get selected for internships with NeGD basis your contributions.
 
 Check out the projects [here](https://openforge.gov.in/collabwithgov/)!
