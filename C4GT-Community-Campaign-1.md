@@ -12,7 +12,7 @@ The **Application Form** for this community campaign can be found **[here](https
 
 You can apply to upto 3 projects as Preference 1, Preference 2 & Preference 3 - however, you will be selected for at max one project. You will be assigned your project basis your preference order in case you are selected for multiple projects.
 
-**Do not ask process related questions about how to apply and who to contact in the above ticket. The only questions allowed are about technical aspects of the project itself.**
+**Do not ask process related questions about how to apply and who to contact in the below tickets. The only questions allowed are about technical aspects of the project itself.**
 
 # Project List
 
@@ -29,4 +29,15 @@ You can apply to upto 3 projects as Preference 1, Preference 2 & Preference 3 - 
 | 9   | Piramal Swasthya Management Research Institute | AMRIT                                   | Set up comprehensive local development environment for AMRIT with updated developer documentation | [Link](https://github.com/PSMRI/AMRIT/issues/18)                                               | Applications Closed   | Angular, Database, Debugging, DevOps, Docker, Spring Boot                                                                             | 10,000                 | 1.5 months           |
 | 10  | Piramal Swasthya Management Research Institute | AMRIT                                   | Set Up Fastlane and CI/CD Pipelines for AMRIT's Android Projects                            | [Link](https://github.com/PSMRI/AMRIT/issues/19)                                               | **Applications Open**   | DevOps, Mobile                                                                                                                        | 10,000                 | 1.5 months           |
 
-The National eGovernance Division (NeGD) has also launched a new campaign where contributors get to work directly with the government on project tickets that impact billions of Indians. In case you are interested in contributing to these projects, you can check them out [here](https://openforge.gov.in/collabwithgov/contributionaltasklist). There is an opportunity to get internships under the NeGD on solving these tickets!
+**End of C4GT's Community Campaign Projects List, the following is information about a campaign being run by the National eGovernance Division (NeGD).**
+
+
+**Collaborate with Government: Empower India's Digital Future**
+
+Collaborate with Government is an initiative that empowers students and coding enthusiasts to contribute their skills to real-world government projects. By collaborating on key digital initiatives, participants play a vital role in shaping the future of e-governance in India. The mission is to bridge the gap between education and practical application, allowing young developers to work on impactful projects that directly improve public services and infrastructure.
+
+* Join the movement to revolutionize e-governance.
+* Contribute your skills to real government projects, earn recognition, and become a Digital Champion of India.
+* Have an opportunity to get selected for internships with NeGD basis your contributions.
+
+Check out the projects [here](https://openforge.gov.in/collabwithgov/)!
