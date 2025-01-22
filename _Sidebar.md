@@ -70,10 +70,12 @@
      <summary>
        2022
      </summary>
-         <details>
-          <summary>
-            Projects
-          </summary> 
+
+    - <details>
+       <summary>
+         Products
+       </summary> 
+
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Web-Channel">UCI Web Channel</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Admin-for-Sunbird-RC">Admin for Sunbird RC</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Signal-Integration">UCI Signal Integration</a>
@@ -89,7 +91,8 @@
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Restructuring-of-the-frontend-module-federation">Shiksha Frontend Restructuring</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Shiksha-Design-System">Shiksha Design System</a>
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/Sunbird-QUML-Player">Sunbird QUML Player</a>
-      </details>
+
+       </details>
 
      - [Milestones](https://c4gt-milestones.vercel.app/docs/2022/)
     </details>
