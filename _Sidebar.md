@@ -19,7 +19,7 @@
 
      - <details>
         <summary>
-          Products
+          Projects
         </summary>
 
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/ABDM">ABDM</a>
@@ -73,7 +73,7 @@
 
     - <details>
        <summary>
-         Products
+         Projects
        </summary> 
 
         - <a href="https://github.com/Code4GovTech/C4GT/wiki/UCI-Web-Channel">UCI Web Channel</a>
