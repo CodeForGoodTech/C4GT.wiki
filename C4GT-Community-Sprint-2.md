@@ -7,7 +7,7 @@ Who can apply?
 - C4GT Open Community Contributors with more than 20 C4GT points.
 - C4GT Campus Leaders.
 - Contributors from partner tech communities.
-The Application Form for Sprint 2 can be found [here](https://forms.gle/8xJtt1LMCfVuQdYk9). The form includes a proposal template to help you craft a compelling project plan (mandatory).
+The Application Form for Sprint 2 can be found [here](https://forms.gle/BLdgkJgiu13GJcpU9). The form includes a proposal template to help you craft a compelling project plan (mandatory).
 
 You may apply to up to 3 projects, ranked by preference. While you can only be selected for one project, your preference order will guide the allocation process.
 
