@@ -1,6 +1,6 @@
 C4GT’s first-ever Community Sprint, launched on Dec 10, was a huge success with 3 orgs (ONDC, Piramal Swasthya, OpenNyAI), 10 high-impact tickets, 100+ proposals, and top contributors from the community onboarded to all projects.
 
-Now, it’s your chance to continue this momentum in Sprint 2! If you’re interested in creating population-scale impact while earning a *stipend of up to INR 40,000*, then *Sprint 2* is the perfect fit for you!
+Now, it’s your chance to continue this momentum in **Sprint 2**! If you’re interested in creating population-scale impact while earning a **stipend of up to INR 40,000**, then the sprint is the perfect fit for you!
 
 Who can apply?
 - Ex-Dedicated Mentoring Program Contributors (2022, 2023, or 2024 editions).
@@ -17,7 +17,7 @@ Note: Please restrict questions in the provided tickets to the technical aspects
 |-----|-------------|-------------|---------|-------------|---------------------|-----------------------|-------------------------|-------------------|
 | 1   | MOSIP        | Inji Certify | Implementation of Revocation Mechanism for Verifiable Credentials | [Link](https://github.com/mosip/inji-certify/issues/1) | Applications Open | Java, Data Wrangling | 40,000 | 3 months |
 
-
+**End of C4GT's Community Campaign Projects List, the following is information about a campaign being run by the National eGovernance Division (NeGD).**
 
 **Collaborate with Government: Empower India's Digital Future**
 
