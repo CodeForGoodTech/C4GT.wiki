@@ -114,8 +114,9 @@
      
       - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
      </details>
-## C4GT Community Campaigns
-* [Community Campaign 1](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Campaign-1)
+## C4GT Contribution Sprints
+* [Community Sprint 1](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Sprint-1)
+* [Community Sprint 2](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Sprint-2)
 
 
 ## Open Community Projects
