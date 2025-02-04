@@ -1,4 +1,4 @@
-C4GT’s first-ever [Community Sprint](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Sprint-1), launched on Dec 10, was a huge success with 3 orgs (ONDC, Piramal Swasthya, OpenNyAI), 10 high-impact tickets, 100+ proposals, and top contributors from the community onboarded to all projects.
+C4GT’s first-ever [Contribution Sprint](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Community-Sprint-1), launched on Dec 10, was a huge success with 3 orgs (ONDC, Piramal Swasthya, OpenNyAI), 10 high-impact tickets, 100+ proposals, and top contributors from the community onboarded to all projects.
 
 Now, it’s your chance to continue this momentum in **Sprint 2**! If you’re interested in creating population-scale impact while earning a **stipend of up to INR 50,000**, then the sprint is the perfect fit for you!
 
