@@ -10,8 +10,6 @@ Who can apply?
 
 The Application Form for Sprint 2 can be found [here](https://forms.gle/BLdgkJgiu13GJcpU9). The form includes a proposal template to help you craft a compelling project plan (mandatory).
 
-P.S. Projects from IIT-B will be posted within 2 days. Stay tuned!
-
 You may apply to up to 3 projects, ranked by preference. While you can only be selected for one project, your preference order will guide the allocation process.
 
 Note: Please restrict questions in the provided tickets to the technical aspects of the projects and not operational queries.
