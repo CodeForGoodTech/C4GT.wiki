@@ -24,9 +24,6 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 
 - >**Campus Leader Program:** A vibrant network of student leaders from top universities dedicated to growing the C4GT community and promoting engagement with DPG contributions. 📚
 
-- >**Community Managers Program:** A volunteering opportunity that offers hands-on experience in Developer Relations and Community Management.🌟
-
-- >**City Chapters & Community Meetups:** Tailored events in key cities like Delhi and Bengaluru to facilitate professional networking, peer learning, and project engagement among community members. 🌆
 
 **Why Contribute to C4GT?** 🌟
 
