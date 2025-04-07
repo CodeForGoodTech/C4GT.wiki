@@ -10,7 +10,7 @@
     - <a href="https://codeforgovtech.in/dedicated_mentoring_program/">About C4GT's DMP 2025</a>
    </details> 
  
- - <details>
+- <details>
     <summary>
       2024
     </summary>
