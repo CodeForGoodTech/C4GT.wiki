@@ -1,7 +1,7 @@
 ## [Home](https://github.com/Code4GovTech/C4GT23/wiki)
 
 ## Dedicated Mentoring Program
-- <details>
+ - <details>
     <summary>
       2025
     </summary>
@@ -10,13 +10,14 @@
     - <a href="https://codeforgovtech.in/dedicated_mentoring_program/">About C4GT's DMP 2025</a>  
    </details> 
 
-- <details>
+ - <details>
     <summary>
       2024
     </summary>
     
     - <a href="https://github.com/Code4GovTech/C4GT/wiki/Dedicated-Mentoring-Program-%E2%80%90-2024-Project-List">Coding Projects List</a>
-    - <a href="https://github.com/Code4GovTech/C4GT/wiki/Dedicated-Mentoring-Program-2024-%E2%80%90-Design-Projects-List">Design Projects List</a>
+    - <a href="https://github.com/Code4GovTech/C4GT/wiki/Dedicated-Mentoring-Program-2024-%E2%80%90-Design-Projects-List">Design Projects 
+ List</a>
     - <a href="https://www.codeforgovtech.in/c4gt-2024">About C4GT's DMP 2024</a>  
     - <a href="https://milestones.c4gt.samagra.io/docs/2024/">Milestones</a>
     - <a href="https://codeforgovtech.in/dedicated-mentoring-program-2024-impact-report/">DMP 2024 Impact Report</a>
