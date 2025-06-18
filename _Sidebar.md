@@ -128,6 +128,8 @@
 ## C4GT Contribution Sprints
 * [Contribution Sprint 1](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-1)
 * [Contribution Sprint 2](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-2)
+* [Contribution Sprint 3](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-3)
+
 
 
 ## Open Community Projects
