@@ -1,9 +1,8 @@
 
 
-Building on the momentum from C4GT’s early sprints, our past [Contribution Sprints](https://github.com/Code4GovTech/C4GT/wiki) saw active participation from 6 mission-driven organizations — including ONDC, Piramal Swasthya, OpenNyAI, MOSIP, and PlanetRead. Together, they scoped nearly 15 impactful open-source projects, with 20+ contributors from diverse backgrounds delivering meaningful tech solutions across domains.
+After the success of two sprints — with participation from 6 organizations, ~15 high-complexity, impact-driven projects, and 20+ dedicated contributors — we’re back with Contribution Sprint 3!
 
-
-Now, it’s your chance to continue this momentum in **Sprint 3**! If you’re interested in creating population-scale impact while earning a **stipend of up to INR 50,000**, then the sprint is the perfect fit for you!
+Now, it’s your chance to continue this momentum! If you’re interested in creating population-scale impact while earning a **stipend of up to INR 50,000**, then the sprint is the perfect fit for you!
 
 Who can apply?
 - Ex-Dedicated Mentoring Program Contributors (2022, 2023, or 2024 editions).
