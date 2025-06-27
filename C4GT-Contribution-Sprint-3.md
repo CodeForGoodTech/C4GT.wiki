@@ -10,7 +10,7 @@ Who can apply?
 - C4GT Campus Leaders.
 - Contributors from partner tech communities.
 
-The Application Form for Sprint 3 can be found [here](https://docs.google.com/forms/d/e/1FAIpQLScqItJDL3ApHALei0V955za8e30MJ7lBCYdjzhE-79xAQft8A/viewform?usp=sharing&ouid=111801279829991750100). The form includes a proposal template to help you craft a compelling project plan (mandatory).
+The Application Form for Sprint 3 can be found [here](https://docs.google.com/forms/d/e/1FAIpQLScqItJDL3ApHALei0V955za8e30MJ7lBCYdjzhE-79xAQft8A/viewform?usp=header). The form includes a proposal template to help you craft a compelling project plan (mandatory).
 
 You may apply to up to 3 projects, ranked by preference. While you can only be selected for one project, your preference order will guide the allocation process.
 
