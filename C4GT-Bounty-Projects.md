@@ -1,8 +1,8 @@
-After successfully running 4 editions of DMP and several sprints, we’re excited to start posting bounty tickets whenever an organization has a requirement.
+After successfully running 4 editions of DMP and 3 sprints, we’re excited to start posting bounty tickets whenever an organization has a requirement.
 
 If you’re interested, please fill out the application form: [Application Form](https://docs.google.com/forms/d/e/1FAIpQLScqItJDL3ApHALei0V955za8e30MJ7lBCYdjzhE-79xAQft8A/viewform?usp=dialog)
 
-Bounty Amount: ₹20,000–₹25,000
+Bounty Amount: ₹20,000
 Who can apply: Ex-Dedicated Mentoring Program Contributors and Ex-Sprint contributors (2024 & 2025 editions)
 
 ✨ Stay tuned, grab these opportunities, and continue your journey with C4GT!
