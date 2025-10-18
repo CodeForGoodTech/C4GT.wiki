@@ -131,8 +131,8 @@
 * [Contribution Sprint 3](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-3)
 
 
-
-
+## C4GT Bounty projects 
+* [C4GT-Bounty-Projects](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Bounty-Projects)
 
 ## Open Community Projects
   - <details>
