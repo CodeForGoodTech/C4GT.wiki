@@ -11,7 +11,13 @@ Note: Please restrict questions in the provided tickets to the technical aspects
 
 | #   | Organization      | Product                      | Project                                               | Ticket Link | Application Status | Tech Skills Required                                         | Bounty Amount (in INR) | Expected Duration |
 |-----|------------------|-----------------------------|------------------------------------------------------|-------------|---------------------|-------------------------------------------------------------|-------------------------|-------------------|
-| *   |PlanetRead      |PlanetRead Video Watch Timer Version 2.0          |Implement a few new features and fix some bugs to PlanetReads' mobile app (BIRD) | [Link](https://github.com/PlanetRead/Video-Watch-Timer/issues/7) | Applications Open | React Native, JavaScript/TypeScript, SQLite, Expo, Android Development | 20,000  |2 months |
+| *   |Piramal Swasthya      | Elasticsearch-Based Beneficiary Search for AMRIT        |Implement an Elasticsearch-based search system for beneficiary demographic data to enable healthcare providers to quickly find patient records using natural language queries | [Link](https://github.com/PSMRI/AMRIT/issues/109) | Applications Open | Backend: Java, Spring Boot, REST API
+Search Engine: Elasticsearch (basic knowledge)
+Scheduling: Spring @scheduled annotation
+Database: MySQL (basic queries)
+DevOps: Docker (basic)
+Testing: JUnit, Mockito, Testcontainers
+Security: JWT, Role-Based Access Control | 20,000  |2 months |
 
 
 
