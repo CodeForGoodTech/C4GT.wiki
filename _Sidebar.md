@@ -1,4 +1,8 @@
 ## [Home](https://github.com/Code4GovTech/C4GT23/wiki)
+## Steps to Submit the Project
+Step 1 : Install the C4GT GitHub App - Please install this [GitHub App](https://github.com/apps/c4gt-community-support/installations/new/) in your product repositories so that we can access your repositories and track the C4GT tickets to make it automatically discoverable for the contributors.
+
+Step 2 : Format existing/create new issue tickets - Use this [COMMUNITY issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_community.yml) Or [DMP issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/DMP_2026.yml) to update existing or create new tickets that you want listed in the C4GT Community And DMP. The consistency of this template will improve the experience of the contributors to explore and comprehend your tickets. Note - For all tickets that are being updated/added as per the format. Please create a label called C4GT Community or DMP 2026 and tag all tickets with that label. This is key to making the tickets automatically discoverable.
 
 ## Dedicated Mentoring Program
 - <details>
