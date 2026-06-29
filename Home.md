@@ -12,8 +12,6 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 1. **[Join the Community:](https://discord.com/invite/V3Aa9qk4Wt)** Join the C4GT Discord server and sign up via GitHub  for collaboration and project updates. 👥 
 2. **[Choose Your Project:](https://pl-app.iiit.ac.in/c4gt/projects)** Find a project that matches your skill level and interests from our Open community projects list on Badal Platform. 🔍
 3. **Contribute & Collaborate:** Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
-4. **Earn & Learn:** Gain experience, earn swag, and make an impact with every contribution! 🏆
-
 
 
 **Initiatives by C4GT**
@@ -34,8 +32,6 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 **Ready to Start?** 🚀
 
 Sign up, explore our projects, and make your mark on the future of open-source for public good! Join us on Discord and start contributing today. 🎉
-
-Checkout our DPG State of the Community Report (DPG SCoRe) 👉🏻 https://github.com/Code4GovTech/DPG-SCoRe
 
 Visit our Website🌐 👉🏻 https://codeforgoodtech.in/
 
