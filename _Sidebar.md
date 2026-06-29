@@ -169,7 +169,7 @@
      </summary>
        
        - <a>[Community Platform](https://www.codeforgovtech.in/community-program-projects)</a>
-       - <a>[Get started with your open-source contributions](https://github.com/Code4GovTech/C4GT/wiki/Get-Started-with-your-Open%E2%80%90Source-Contributions)</a>
+       - <a>[Get Started on the Badal Platform](https://github.com/CodeForGoodTech/C4GT/wiki/Get%20Started%20on%20the%20Badal%20Platform)</a>
        - <a>[Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)</a>
        - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
   
