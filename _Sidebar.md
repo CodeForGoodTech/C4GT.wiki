@@ -6,7 +6,7 @@
 **Note:** It is mandatory to use the DMP 2026 issue template. Additionally, Create a label named **DMP 2026** and tag all relevant tickets with this label to make them automatically discoverable.
 
 **Step 3 (Community):** Format existing or create new issue tickets using the [Community issue template](https://github.com/Code4GovTech/C4GT/blob/main/.github/ISSUE_TEMPLATE/c4gt_community.yml) for all projects you want listed under the C4GT Community.
-**Note:**  It is mandatory to use the DMP 2026 issue template. Additionally, Create a label named **C4GT Community** and tag all relevant tickets with this label to make them automatically discoverable.
+**Note:**  It is mandatory to use the Community issue template. Additionally, Create a label named **C4GT Community** and tag all relevant tickets with this label to make them automatically discoverable.
 
 ## Dedicated Mentoring Program
 - <details>
