@@ -9,7 +9,7 @@ World’s first active open-source community around DPGs for sustainable DPI imp
 
 
 **How It Works 🛠️**
-1. **[Join on Badal Platform:](https://pl-app.iiit.ac.in/c4gt/signup)** Sign up on C4GT Badal using GitHub and Discord, complete your profile, and start exploring projects to contribute to the Tech for Good ecosystem.✨
+1. **[Join the Badal Platform:](https://pl-app.iiit.ac.in/c4gt/signup)** Sign up on C4GT Badal using GitHub and Discord, complete your profile, and start exploring projects to contribute to the Tech for Good ecosystem.✨
 2. **[Choose Your Project:](https://pl-app.iiit.ac.in/c4gt/projects)** Find a project that matches your skill level and interests from our Open community projects list on Badal Platform. 🔍
 3. **Contribute & Collaborate:** Dive into solving issues, submit pull requests, work with mentors to merge pull requests and create impact!  💻
 
