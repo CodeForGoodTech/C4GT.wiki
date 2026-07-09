@@ -1,6 +1,6 @@
 # Code for Good Tech (C4GT)
 
-World’s first active open-source community around DPGs for sustainable DPI implementations.
+We are an active open-source community around DPGs for sustainable DPI implementations.
 
 
 <div align="Center"><img src="https://occasional-brown-axlez0lc.edgeone.dev/CFGT_Map_Color_Logo.png" height ="500" align="Center"/><br>
