@@ -3,7 +3,7 @@
 We are an active open-source community around DPGs for sustainable DPI implementations.
 
 
-<div align="Center"><img src="https://img.sanishtech.com/u/fb96ab8e25b23ac86154fbecc8c473bb.png" height ="500" align="Center"/><br>
+<div align="Center"><img src="https://res.cloudinary.com/dliyyixxu/image/upload/v1785752022/CFGT_Map_Color_Logo_qi4wup.png" height ="500" align="Center"/><br>
 </div>
 
 
