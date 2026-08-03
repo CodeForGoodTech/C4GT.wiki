@@ -16,9 +16,9 @@ C4GT is an ecosystem initiative that bridges the gap between Digital Public Good
 
 **Initiatives by C4GT**
 
-- >**Dedicated Mentoring Program (DMP):** An annual internship program pairing contributors with mentors for high-impact DPG projects, designed to accelerate learning while contributing to high-impact projects 🤝
+- >**Dedicated Mentoring Program (DMP):** The Dedicated Mentoring Program (DMP) is C4GT's flagship structured mentorship initiative that connects talented contributors with Tech-for-Good organizations to build production-ready solutions for real-world challenges under the guidance of experienced mentors from partner organizations and the C4GT mentor network. Over three months, contributors gain hands-on open-source experience while earning a stipend, and participating organizations benefit from dedicated contributor capacity, structured project support and monitoring, and 50% stipend co-funding from C4GT to accelerate the delivery of their product roadmaps.
   
-- >**C4GT Hubs:** A hub-and-spoke initiative by RCTS, IIIT Hyderabad, that equips students with tech-for-good skills, open-source experience, and industry-ready opportunities. 🌱
+- >**C4GT Hubs:** A multi-year talent development initiative that builds a sustainable pipeline from learning to employment - following a hub-and-spoke model with IIIT Hyderabad as the anchor hub and partner colleges as regional spokes.
 
 
 **Why Contribute to C4GT?** 🌟
