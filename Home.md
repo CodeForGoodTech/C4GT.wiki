@@ -1,6 +1,6 @@
 # Code for Good Tech (C4GT)
 
-We are an active open-source community around DPGs for sustainable DPI implementations.
+C4GT is an ecosystem initiative that bridges the gap between Digital Public Goods and Tech-for-Good builder organizations and talent, particularly students and young professionals. The program creates structured pathways for meaningful development contributions to technology products built for social good.
 
 
 <div align="Center"><img src="https://res.cloudinary.com/dliyyixxu/image/upload/v1785752022/CFGT_Map_Color_Logo_qi4wup.png" height ="500" align="Center"/><br>
