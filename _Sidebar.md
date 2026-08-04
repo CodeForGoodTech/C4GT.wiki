@@ -124,33 +124,15 @@
      - [Milestones](https://c4gt-milestones.vercel.app/docs/2022/)
     </details>
 
-   - <details>
-     <summary>
-       Organization & Mentors
-     </summary>
-     
-     - <a href="https://github.com/Code4GovTech/C4GT/wiki/How-to-participate-as-an-organization-in-the-Dedicated-Mentoring-Program- 
-      (DMP)-2024">Roles & Responsibilities</a>
-
-     - [Project Evaluation Parameters](https://github.com/Code4GovTech/C4GT/wiki/Evaluation-Criteria)
-     </details>
-   - <details>
-     <summary>
-       Contributors
-     </summary>
-     
-      - [What points a proposal should have?](https://github.com/Code4GovTech/C4GT23/wiki/Sample-Proposal)
-     </details>
+   
 ## C4GT Contribution Sprints
 * [Contribution Sprint 1](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-1)
 * [Contribution Sprint 2](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-2)
 * [Contribution Sprint 3](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Contribution-Sprint-3)
+* [Contribution Sprint 4](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Bounty-Projects)
 
 
-## C4GT Bounty projects 
-* [C4GT-Bounty-Projects](https://github.com/Code4GovTech/C4GT/wiki/C4GT-Bounty-Projects)
-
-## Open Community Projects
+## Onboarding Guidelines
   - <details>
      <summary>
        Organization & Mentors
@@ -168,13 +150,8 @@
        
        - <a>[Community Platform](https://pl-app.iiit.ac.in/c4gt/projects)</a>
        - <a>[Get Started on the Badal Platform](https://github.com/CodeForGoodTech/C4GT/wiki/Get%20Started%20on%20the%20Badal%20Platform)</a>
-       - <a>[Leaderboard](https://www.codeforgovtech.in/leaderboard) & [Point System](https://github.com/Code4GovTech/C4GT/wiki/Point-System-for-Contributors)</a>
-       - <a href="https://github.com/Code4GovTech/C4GT/wiki/C4GT-Badges">C4GT Badges</a>
   
     </details> 
-## Augtoberfest
-
-  - [Augtoberfest Contributor Guide](https://github.com/Code4GovTech/C4GT/wiki/Augtoberfest:-A-Month%E2%80%90Long-Open-Source-Challenge)
 
 
 ## Standards and Frameworks
